@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="790" viewBox="0 0 1280 790" role="img" aria-labelledby="title desc">
+<title id="title">Empirical elliptic-curve scaling</title>
+<desc id="desc">Two panels compare measured native group additions for synthetic toy-group and secp256k1 interval discrete logarithms. Only complete all-success parameter cells are plotted; failed or incomplete cells appear on a separate exclusion rail. No asymptotic fit or production attack is claimed.</desc>
+<style>text{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#15263b}.title{font-size:29px;font-weight:700}.subtitle{font-size:15px;fill:#475569}.panel{font-size:20px;font-weight:650}.body{font-size:13px}.tick{font-size:12px;fill:#475569}.axis{font-size:14px;font-weight:550}.note{font-size:12px;fill:#475569}.rail{font-size:11px;fill:#64748b}</style>
+<rect width="1280" height="790" fill="#f8fafc"/>
+<text x="50.00" y="48.00" class="title" text-anchor="start">Empirical elliptic-curve scaling</text>
+<text x="50.00" y="77.00" class="subtitle" text-anchor="start">Native group additions, including setup · complete successful cells only · lower is better</text>
+<rect x="53.00" y="104.00" width="10.00" height="10.00" rx="1" fill="#b45309" stroke="#fff" stroke-width="1.3"></rect>
+<text x="72.00" y="114.00" class="body" text-anchor="start">Brute force</text>
+<circle cx="252.00" cy="109.00" r="5.00" fill="#2563eb" stroke="#fff" stroke-width="1.3"></circle>
+<text x="266.00" y="114.00" class="body" text-anchor="start">Baby-step giant-step</text>
+<polygon points="533.00,103.00 527.00,114.00 539.00,114.00" fill="#7c3aed" stroke="#fff" stroke-width="1.3"></polygon>
+<text x="547.00" y="114.00" class="body" text-anchor="start">Pollard rho</text>
+<path d="M 784 104 L 794 114 M 784 114 L 794 104" stroke="#64748b" stroke-width="2"/>
+<text x="804.00" y="114.00" class="note" text-anchor="start">Excluded cell (separate rail)</text>
+<rect x="49.0" y="138" width="552" height="510" rx="12" fill="#fff" stroke="#e2e8f0"/>
+<text x="87.00" y="166.00" class="panel" text-anchor="start">Toy prime-order curves</text>
+<text x="87.00" y="187.00" class="note" text-anchor="start">Ordinary y² = x³ + 7; exact subgroup orders</text>
+<path d="M 87.00 543.00 H 557.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="77.00" y="547.00" class="tick" text-anchor="end">3</text>
+<path d="M 87.00 474.00 H 557.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="77.00" y="478.00" class="tick" text-anchor="end">6</text>
+<path d="M 87.00 405.00 H 557.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="77.00" y="409.00" class="tick" text-anchor="end">9</text>
+<path d="M 87.00 336.00 H 557.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="77.00" y="340.00" class="tick" text-anchor="end">12</text>
+<path d="M 87.00 267.00 H 557.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="77.00" y="271.00" class="tick" text-anchor="end">15</text>
+<path d="M 87.00 198.00 H 557.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="77.00" y="202.00" class="tick" text-anchor="end">18</text>
+<path d="M 87.00 198.00 V 543.00" stroke="#eef2f7" stroke-width="1"/>
+<text x="87.00" y="562.00" class="tick" text-anchor="middle">6</text>
+<path d="M 181.00 198.00 V 543.00" stroke="#eef2f7" stroke-width="1"/>
+<text x="181.00" y="562.00" class="tick" text-anchor="middle">9</text>
+<path d="M 275.00 198.00 V 543.00" stroke="#eef2f7" stroke-width="1"/>
+<text x="275.00" y="562.00" class="tick" text-anchor="middle">12</text>
+<path d="M 369.00 198.00 V 543.00" stroke="#eef2f7" stroke-width="1"/>
+<text x="369.00" y="562.00" class="tick" text-anchor="middle">15</text>
+<path d="M 463.00 198.00 V 543.00" stroke="#eef2f7" stroke-width="1"/>
+<text x="463.00" y="562.00" class="tick" text-anchor="middle">18</text>
+<path d="M 557.00 198.00 V 543.00" stroke="#eef2f7" stroke-width="1"/>
+<text x="557.00" y="562.00" class="tick" text-anchor="middle">21</text>
+<path d="M 87.00 198.00 V 543.00 H 557.00" fill="none" stroke="#94a3b8" stroke-width="1.2"/>
+<text transform="translate(47.00,370.50) rotate(-90)" class="axis" text-anchor="middle">log₂(mean group additions)</text>
+<text x="322.00" y="622.00" class="axis" text-anchor="middle">log₂(actual subgroup order n)</text>
+<path d="M 87.00 585.00 H 557.00" stroke="#cbd5e1" stroke-dasharray="3 4"/>
+<text x="87.00" y="600.00" class="rail" text-anchor="start">exclusions (no y-value)</text>
+<rect x="117.06" y="458.97" width="10.00" height="10.00" rx="1" fill="#b45309" stroke="#fff" stroke-width="1.3"><title>Brute force: ecdlp-toy, bits=8; 86.60 mean group additions; 5/5 trials solved</title></rect>
+<path d="M 122.06 463.97 L 245.72 382.00" fill="none" stroke="#b45309" stroke-width="1.6" opacity="0.65"/>
+<rect x="240.72" y="377.00" width="10.00" height="10.00" rx="1" fill="#b45309" stroke="#fff" stroke-width="1.3"><title>Brute force: ecdlp-toy, bits=12; 1,024.00 mean group additions; 5/5 trials solved</title></rect>
+<path d="M 245.72 382.00 L 369.53 289.83" fill="none" stroke="#b45309" stroke-width="1.6" opacity="0.65"/>
+<rect x="364.53" y="284.83" width="10.00" height="10.00" rx="1" fill="#b45309" stroke="#fff" stroke-width="1.3"><title>Brute force: ecdlp-toy, bits=16; 16,469.40 mean group additions; 5/5 trials solved</title></rect>
+<path d="M 369.53 289.83 L 494.58 205.56" fill="none" stroke="#b45309" stroke-width="1.6" opacity="0.65"/>
+<rect x="489.58" y="200.56" width="10.00" height="10.00" rx="1" fill="#b45309" stroke="#fff" stroke-width="1.3"><title>Brute force: ecdlp-toy, bits=20; 208,729.40 mean group additions; 5/5 trials solved</title></rect>
+<circle cx="122.06" cy="508.25" r="5.00" fill="#2563eb" stroke="#fff" stroke-width="1.3"><title>Baby-step giant-step: ecdlp-toy, bits=8; 22.80 mean group additions; 5/5 trials solved</title></circle>
+<path d="M 122.06 508.25 L 245.72 467.61" fill="none" stroke="#2563eb" stroke-width="1.6" opacity="0.65"/>
+<circle cx="245.72" cy="467.61" r="5.00" fill="#2563eb" stroke="#fff" stroke-width="1.3"><title>Baby-step giant-step: ecdlp-toy, bits=12; 77.60 mean group additions; 5/5 trials solved</title></circle>
+<path d="M 245.72 467.61 L 369.53 424.51" fill="none" stroke="#2563eb" stroke-width="1.6" opacity="0.65"/>
+<circle cx="369.53" cy="424.51" r="5.00" fill="#2563eb" stroke="#fff" stroke-width="1.3"><title>Baby-step giant-step: ecdlp-toy, bits=16; 284.40 mean group additions; 5/5 trials solved</title></circle>
+<path d="M 369.53 424.51 L 494.58 381.84" fill="none" stroke="#2563eb" stroke-width="1.6" opacity="0.65"/>
+<circle cx="494.58" cy="381.84" r="5.00" fill="#2563eb" stroke="#fff" stroke-width="1.3"><title>Baby-step giant-step: ecdlp-toy, bits=20; 1,028.80 mean group additions; 5/5 trials solved</title></circle>
+<polygon points="122.06,467.59 116.06,478.59 128.06,478.59" fill="#7c3aed" stroke="#fff" stroke-width="1.3"><title>Pollard rho: ecdlp-toy, bits=8; 64.80 mean group additions; 5/5 trials solved</title></polygon>
+<path d="M 122.06 473.59 L 245.72 437.37" fill="none" stroke="#7c3aed" stroke-width="1.6" opacity="0.65"/>
+<polygon points="245.72,431.37 239.72,442.37 251.72,442.37" fill="#7c3aed" stroke="#fff" stroke-width="1.3"><title>Pollard rho: ecdlp-toy, bits=12; 193.00 mean group additions; 5/5 trials solved</title></polygon>
+<path d="M 245.72 437.37 L 369.53 391.17" fill="none" stroke="#7c3aed" stroke-width="1.6" opacity="0.65"/>
+<polygon points="369.53,385.17 363.53,396.17 375.53,396.17" fill="#7c3aed" stroke="#fff" stroke-width="1.3"><title>Pollard rho: ecdlp-toy, bits=16; 776.80 mean group additions; 5/5 trials solved</title></polygon>
+<path d="M 369.53 391.17 L 494.58 350.95" fill="none" stroke="#7c3aed" stroke-width="1.6" opacity="0.65"/>
+<polygon points="494.58,344.95 488.58,355.95 500.58,355.95" fill="#7c3aed" stroke="#fff" stroke-width="1.3"><title>Pollard rho: ecdlp-toy, bits=20; 2,610.40 mean group additions; 5/5 trials solved</title></polygon>
+<rect x="678.0" y="138" width="552" height="510" rx="12" fill="#fff" stroke="#e2e8f0"/>
+<text x="716.00" y="166.00" class="panel" text-anchor="start">Real secp256k1, bounded interval</text>
+<text x="716.00" y="187.00" class="note" text-anchor="start">Only the unknown scalar interval is reduced</text>
+<path d="M 716.00 543.00 H 1186.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="706.00" y="547.00" class="tick" text-anchor="end">3</text>
+<path d="M 716.00 474.00 H 1186.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="706.00" y="478.00" class="tick" text-anchor="end">6</text>
+<path d="M 716.00 405.00 H 1186.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="706.00" y="409.00" class="tick" text-anchor="end">9</text>
+<path d="M 716.00 336.00 H 1186.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="706.00" y="340.00" class="tick" text-anchor="end">12</text>
+<path d="M 716.00 267.00 H 1186.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="706.00" y="271.00" class="tick" text-anchor="end">15</text>
+<path d="M 716.00 198.00 H 1186.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="706.00" y="202.00" class="tick" text-anchor="end">18</text>
+<path d="M 716.00 198.00 V 543.00" stroke="#eef2f7" stroke-width="1"/>
+<text x="716.00" y="562.00" class="tick" text-anchor="middle">6</text>
+<path d="M 794.33 198.00 V 543.00" stroke="#eef2f7" stroke-width="1"/>
+<text x="794.33" y="562.00" class="tick" text-anchor="middle">8</text>
+<path d="M 872.67 198.00 V 543.00" stroke="#eef2f7" stroke-width="1"/>
+<text x="872.67" y="562.00" class="tick" text-anchor="middle">10</text>
+<path d="M 951.00 198.00 V 543.00" stroke="#eef2f7" stroke-width="1"/>
+<text x="951.00" y="562.00" class="tick" text-anchor="middle">12</text>
+<path d="M 1029.33 198.00 V 543.00" stroke="#eef2f7" stroke-width="1"/>
+<text x="1029.33" y="562.00" class="tick" text-anchor="middle">14</text>
+<path d="M 1107.67 198.00 V 543.00" stroke="#eef2f7" stroke-width="1"/>
+<text x="1107.67" y="562.00" class="tick" text-anchor="middle">16</text>
+<path d="M 1186.00 198.00 V 543.00" stroke="#eef2f7" stroke-width="1"/>
+<text x="1186.00" y="562.00" class="tick" text-anchor="middle">18</text>
+<path d="M 716.00 198.00 V 543.00 H 1186.00" fill="none" stroke="#94a3b8" stroke-width="1.2"/>
+<text transform="translate(676.00,370.50) rotate(-90)" class="axis" text-anchor="middle">log₂(mean group additions)</text>
+<text x="951.00" y="622.00" class="axis" text-anchor="middle">Unknown interval bits: log₂(interval width)</text>
+<path d="M 716.00 585.00 H 1186.00" stroke="#cbd5e1" stroke-dasharray="3 4"/>
+<text x="716.00" y="600.00" class="rail" text-anchor="start">exclusions (no y-value)</text>
+<rect x="789.33" y="401.73" width="10.00" height="10.00" rx="1" fill="#b45309" stroke="#fff" stroke-width="1.3"><title>Brute force: ecdlp-interval, bits=8; 486.00 mean group additions; 5/5 trials solved</title></rect>
+<path d="M 794.33 406.73 L 951.00 350.49" fill="none" stroke="#b45309" stroke-width="1.6" opacity="0.65"/>
+<rect x="946.00" y="345.49" width="10.00" height="10.00" rx="1" fill="#b45309" stroke="#fff" stroke-width="1.3"><title>Brute force: ecdlp-interval, bits=12; 2,647.00 mean group additions; 5/5 trials solved</title></rect>
+<path d="M 951.00 350.49 L 1107.67 280.14" fill="none" stroke="#b45309" stroke-width="1.6" opacity="0.65"/>
+<rect x="1102.67" y="275.14" width="10.00" height="10.00" rx="1" fill="#b45309" stroke="#fff" stroke-width="1.3"><title>Brute force: ecdlp-interval, bits=16; 22,050.80 mean group additions; 5/5 trials solved</title></rect>
+<circle cx="794.33" cy="412.70" r="5.00" fill="#2563eb" stroke="#fff" stroke-width="1.3"><title>Baby-step giant-step: ecdlp-interval, bits=8; 406.00 mean group additions; 5/5 trials solved</title></circle>
+<path d="M 794.33 412.70 L 951.00 406.99" fill="none" stroke="#2563eb" stroke-width="1.6" opacity="0.65"/>
+<circle cx="951.00" cy="406.99" r="5.00" fill="#2563eb" stroke="#fff" stroke-width="1.3"><title>Baby-step giant-step: ecdlp-interval, bits=12; 482.20 mean group additions; 5/5 trials solved</title></circle>
+<path d="M 951.00 406.99 L 1107.67 393.24" fill="none" stroke="#2563eb" stroke-width="1.6" opacity="0.65"/>
+<circle cx="1107.67" cy="393.24" r="5.00" fill="#2563eb" stroke="#fff" stroke-width="1.3"><title>Baby-step giant-step: ecdlp-interval, bits=16; 729.80 mean group additions; 5/5 trials solved</title></circle>
+<text x="50.00" y="680.00" class="note" text-anchor="start">Measured trials per plotted cell: 5. Suite: starter. Cohort: 53f8092c1044.</text>
+<text x="50.00" y="700.00" class="note" text-anchor="start">Points are log₂ of arithmetic mean additions. Lines join measured successful points only; no fitted exponent or extrapolation.</text>
+<text x="50.00" y="720.00" class="note" text-anchor="start">Reference counters include setup and internal checks. Work counts are declared; witnesses are independently reverified.</text>
+<text x="50.00" y="740.00" class="note" text-anchor="start">These empirical, local baseline measurements and tiny samples do not establish asymptotic scaling or a production Bitcoin weakness.</text>
+<text x="50.00" y="760.00" class="note" text-anchor="start">Excluded cells: none; every displayed cell contains all required successful trials.</text>
+</svg>

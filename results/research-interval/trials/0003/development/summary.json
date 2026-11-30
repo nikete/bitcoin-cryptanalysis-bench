@@ -1,0 +1,52 @@
+{
+  "cells": [
+    {
+      "candidate_par2": 6.0,
+      "candidate_solved": 0,
+      "cases": 5,
+      "incumbent_par2": 0.06620404080003936,
+      "incumbent_solved": 5,
+      "parameters": {
+        "bits": 16,
+        "curve": "secp256k1",
+        "interval_width": 65536,
+        "track": "ecdlp-interval"
+      },
+      "speedup": 0.011034006800006562
+    },
+    {
+      "candidate_par2": 6.0,
+      "candidate_solved": 0,
+      "cases": 5,
+      "incumbent_par2": 0.0758369625998057,
+      "incumbent_solved": 5,
+      "parameters": {
+        "bits": 20,
+        "curve": "secp256k1",
+        "interval_width": 1048576,
+        "track": "ecdlp-interval"
+      },
+      "speedup": 0.012639493766634284
+    },
+    {
+      "candidate_par2": 6.0,
+      "candidate_solved": 0,
+      "cases": 5,
+      "incumbent_par2": 0.11629988600006982,
+      "incumbent_solved": 5,
+      "parameters": {
+        "bits": 24,
+        "curve": "secp256k1",
+        "interval_width": 16777216,
+        "track": "ecdlp-interval"
+      },
+      "speedup": 0.01938331433334497
+    }
+  ],
+  "interpretation": "Adaptive local screening, not a calibrated significance claim or proof of generalization",
+  "more_solved": false,
+  "paired_bootstrap_lower": 0.013262935827130706,
+  "passes": false,
+  "reason": "candidate solved fewer cases in a parameter cell; candidate exceeded the per-cell PAR2 regression limit; aggregate speedup is below the minimum; paired bootstrap lower bound does not exceed 1",
+  "speedup": 0.013930402191067559
+}

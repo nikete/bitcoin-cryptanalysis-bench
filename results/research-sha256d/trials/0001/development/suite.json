@@ -1,0 +1,99 @@
+{
+  "cases": [
+    {
+      "case_id": "206a830bf80b238f6f0021eae6796a335e1302db62c83b85631b2d65559c2450",
+      "instance": {
+        "salt_hex": "4f718af9477d648ae2dc1f703a367223"
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "schema": "btcbench-challenge-v1",
+      "track": "sha256d-collision"
+    },
+    {
+      "case_id": "9f2e56f700f1c0ed7f692840e3a2d81262f6fc3f3563bce7dbf8da8be1a9c1ce",
+      "instance": {
+        "salt_hex": "1de100562d98e50d5ea2764f9be8b780"
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "schema": "btcbench-challenge-v1",
+      "track": "sha256d-collision"
+    },
+    {
+      "case_id": "26e36295e1ffa87dc83e13d08c19b39e0ebc0e26b1941a86d38726ac97703116",
+      "instance": {
+        "salt_hex": "2c548ee40fd1334ee0c482d9a34c91b1"
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "schema": "btcbench-challenge-v1",
+      "track": "sha256d-collision"
+    },
+    {
+      "case_id": "b84c67140582d02f3f0d02fa5f1dd0433417138850e61a230bf0f31ee417b34a",
+      "instance": {
+        "salt_hex": "f5bf96ff8689a3686f07baa86837719c"
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "schema": "btcbench-challenge-v1",
+      "track": "sha256d-collision"
+    },
+    {
+      "case_id": "e94889c9bc085c50ec0ee82a8e0bb3fe42143451b3e0192c5f7b5a21bca2424a",
+      "instance": {
+        "salt_hex": "e8847fc9f9afa41e3a19d4755b264d42"
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "schema": "btcbench-challenge-v1",
+      "track": "sha256d-collision"
+    }
+  ],
+  "created_at": "2026-11-30T20:59:13.036844+00:00",
+  "generation": "Fresh OS entropy after source freeze; previous campaign cases excluded; witnesses discarded",
+  "name": "research",
+  "schema": "btcbench-suite-v1",
+  "suite_id": "91a3be3da18091b911ef064b721f7f9a86a06a7ab5b4248158c622f6b2dcd3eb"
+}

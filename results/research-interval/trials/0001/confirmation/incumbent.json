@@ -1,0 +1,1605 @@
+{
+  "benchmark_version": "0.2.0",
+  "created_at": "2026-11-30T20:58:43.772757+00:00",
+  "harness_sha256": "c6feda52370586f26bc1a8114410a22d343c7069858a9fb5aee0e85ce0cda8a5",
+  "machine": {
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "logical_cpus": 9,
+    "machine": "x86_64",
+    "python": "3.12.14",
+    "release": "6.18.57",
+    "system": "Linux"
+  },
+  "measurement_status": "local-unreviewed",
+  "records": [
+    {
+      "answer": {
+        "scalar": 80654066426515398937241216597213698688982370453000693495128102151589746114356
+      },
+      "case_id": "21288a70fee34db0886650eb71759144b8a81f4aa31ec0bd957081006e3427e6",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 664,
+        "group_additions": 667,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.024101049000364583,
+        "steps": 667,
+        "table_entries_peak": 256
+      },
+      "parameters": {
+        "bits": 16,
+        "curve": "secp256k1",
+        "interval_width": 65536
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.06591951300015353
+    },
+    {
+      "answer": {
+        "scalar": 56490454842609740766629444431920766459709611127622620214559521888747772205001
+      },
+      "case_id": "a7f25180e09c931c44a41aaf0152819119d3ac3215fedc121a80398e795b6cf6",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 838,
+        "group_additions": 841,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.02493894300005195,
+        "steps": 841,
+        "table_entries_peak": 256
+      },
+      "parameters": {
+        "bits": 16,
+        "curve": "secp256k1",
+        "interval_width": 65536
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.06631119400026364
+    },
+    {
+      "answer": {
+        "scalar": 1115575365942733753595556717965423224486620976831911762905187194491225673906
+      },
+      "case_id": "9ec8eae6bb4208da754555315c4ab529e7d4c187a64c327bcc01ad08a9675d0f",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 851,
+        "group_additions": 854,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.029918036000253778,
+        "steps": 854,
+        "table_entries_peak": 256
+      },
+      "parameters": {
+        "bits": 16,
+        "curve": "secp256k1",
+        "interval_width": 65536
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.11606587799997214
+    },
+    {
+      "answer": {
+        "scalar": 12899457306091428850617323010815631587952335885712822191365958793514829243222
+      },
+      "case_id": "2c01e42bf5442ba0f5c6b1414a39f3670ab44c2942d3b4dc0e6602f93cdbc75a",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 640,
+        "group_additions": 643,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.026503669999783597,
+        "steps": 643,
+        "table_entries_peak": 256
+      },
+      "parameters": {
+        "bits": 16,
+        "curve": "secp256k1",
+        "interval_width": 65536
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.06576017299994419
+    },
+    {
+      "answer": {
+        "scalar": 19795667070303449465528487905896471282663895510330493143136241951511508746541
+      },
+      "case_id": "9fc8a32ce3bf7e3fbb11980e577b6744a109c3a8fca78527f4f476fe1cd69076",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 836,
+        "group_additions": 839,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.03522394299989173,
+        "steps": 839,
+        "table_entries_peak": 256
+      },
+      "parameters": {
+        "bits": 16,
+        "curve": "secp256k1",
+        "interval_width": 65536
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.11690958799999862
+    },
+    {
+      "answer": {
+        "scalar": 75509802737565724457417867242017874406723046683226197245864222134325477173747
+      },
+      "case_id": "d413ddb41f31d8cd1f4610f289a344865401cfa09bbfde0643ba1a8e787842ca",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 884,
+        "group_additions": 887,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.02453630499985593,
+        "steps": 887,
+        "table_entries_peak": 256
+      },
+      "parameters": {
+        "bits": 16,
+        "curve": "secp256k1",
+        "interval_width": 65536
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.0662516190000133
+    },
+    {
+      "answer": {
+        "scalar": 44511738829484604478662542397969259300797229602712150217890647382070074005969
+      },
+      "case_id": "aed3d692be8a2e5374119e8d37f80ee50d121ae3b91d0c0fcad9e4814105c360",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 775,
+        "group_additions": 778,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.022537468999871635,
+        "steps": 778,
+        "table_entries_peak": 256
+      },
+      "parameters": {
+        "bits": 16,
+        "curve": "secp256k1",
+        "interval_width": 65536
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.06613027100002
+    },
+    {
+      "answer": {
+        "scalar": 37103527092233673890163449645457122477021606998664197989267215463014358235386
+      },
+      "case_id": "ed1c4e10ddca34f5ccb9c40844bfb614c9dc2039ed4414b73215c4e898087475",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 650,
+        "group_additions": 653,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.021886085999994975,
+        "steps": 653,
+        "table_entries_peak": 256
+      },
+      "parameters": {
+        "bits": 16,
+        "curve": "secp256k1",
+        "interval_width": 65536
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.06650898199995936
+    },
+    {
+      "answer": {
+        "scalar": 106047020193863707339612238346284341862372310937023844811142148411739067754168
+      },
+      "case_id": "5165f5938d688320a57dfa3a88cf5dbab6ff4c520dc9ffa2f8c19ce347085f2c",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 733,
+        "group_additions": 736,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.0238036299997475,
+        "steps": 736,
+        "table_entries_peak": 256
+      },
+      "parameters": {
+        "bits": 16,
+        "curve": "secp256k1",
+        "interval_width": 65536
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.06588207599997986
+    },
+    {
+      "answer": {
+        "scalar": 70106369058600220693775038206843794169951441313437598138216245760620549383818
+      },
+      "case_id": "acecb70c3e593a03e105b02b0e75ba8734c5d1eb677069fa1ba146612898e349",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 898,
+        "group_additions": 901,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.025323823999769957,
+        "steps": 901,
+        "table_entries_peak": 256
+      },
+      "parameters": {
+        "bits": 16,
+        "curve": "secp256k1",
+        "interval_width": 65536
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.06552287500016973
+    },
+    {
+      "answer": {
+        "scalar": 37694475617421328377827585122450438603408654172793790229122216219616444331873
+      },
+      "case_id": "821a8884e648de20181e85f47037438b861b9671ce3289e2a62713bc553abd38",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 1683,
+        "group_additions": 1686,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.038023177000013675,
+        "steps": 1686,
+        "table_entries_peak": 1024
+      },
+      "parameters": {
+        "bits": 20,
+        "curve": "secp256k1",
+        "interval_width": 1048576
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.11584806599967123
+    },
+    {
+      "answer": {
+        "scalar": 17219143310844657740528951014658548600991379718709967395424822436534591026297
+      },
+      "case_id": "c749a1de154997ddccf885b67d96a969d8ddef42ba2cdaf98e881a0c0325c118",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 1698,
+        "group_additions": 1701,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.03752123999993273,
+        "steps": 1701,
+        "table_entries_peak": 1024
+      },
+      "parameters": {
+        "bits": 20,
+        "curve": "secp256k1",
+        "interval_width": 1048576
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.11622981199980131
+    },
+    {
+      "answer": {
+        "scalar": 86361289756069578960675895749841565539354843438325754512989669986230297924208
+      },
+      "case_id": "2e191371fb93622630c23a08853424fdc5a59ad19b7d9281921749d2cc48c8d3",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 2368,
+        "group_additions": 2371,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.05290594500002044,
+        "steps": 2371,
+        "table_entries_peak": 1024
+      },
+      "parameters": {
+        "bits": 20,
+        "curve": "secp256k1",
+        "interval_width": 1048576
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.11644212200008042
+    },
+    {
+      "answer": {
+        "scalar": 25375034773209274442929483144854101385771638032610504837632304451518482211308
+      },
+      "case_id": "60b9f5a0a2c903056d22487a05121d77d3015078b6acb600426b64ec6e07a7ca",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 1671,
+        "group_additions": 1674,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.048264102000302955,
+        "steps": 1674,
+        "table_entries_peak": 1024
+      },
+      "parameters": {
+        "bits": 20,
+        "curve": "secp256k1",
+        "interval_width": 1048576
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.12009421699985978
+    },
+    {
+      "answer": {
+        "scalar": 78353899604663158501387519726293317631006586090656709884940974655573637148413
+      },
+      "case_id": "62a32202115459bf441b705212e76b8b33e5f68e8b99d4e79d215549124f5f2e",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 1433,
+        "group_additions": 1436,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.03530107000005955,
+        "steps": 1436,
+        "table_entries_peak": 1024
+      },
+      "parameters": {
+        "bits": 20,
+        "curve": "secp256k1",
+        "interval_width": 1048576
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.11574588200028302
+    },
+    {
+      "answer": {
+        "scalar": 18030001038641001578824147543778374653310183401574690216755399046999367599159
+      },
+      "case_id": "6178f130b692b6629af931f61cce41cdfc2ed7e8d7e7b16ae583e0a6d8772531",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 2207,
+        "group_additions": 2210,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.05402433200015366,
+        "steps": 2210,
+        "table_entries_peak": 1024
+      },
+      "parameters": {
+        "bits": 20,
+        "curve": "secp256k1",
+        "interval_width": 1048576
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.11634917199990014
+    },
+    {
+      "answer": {
+        "scalar": 81427638661218892685857298014844816296861545791806895266052206894613721290980
+      },
+      "case_id": "a86e2011549cbba4148d4e92f58d6c9c1c0c94be688fda3149c1d04b027830d7",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 1999,
+        "group_additions": 2002,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.04240762300014467,
+        "steps": 2002,
+        "table_entries_peak": 1024
+      },
+      "parameters": {
+        "bits": 20,
+        "curve": "secp256k1",
+        "interval_width": 1048576
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.11594967600012751
+    },
+    {
+      "answer": {
+        "scalar": 15293402600320254636059355753098048538282930707849019810279952120869975296545
+      },
+      "case_id": "375618e5c0104569f55f9164af157e806bbac14cc0af46659c8b993f806741c9",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 2266,
+        "group_additions": 2269,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.05454815300026894,
+        "steps": 2269,
+        "table_entries_peak": 1024
+      },
+      "parameters": {
+        "bits": 20,
+        "curve": "secp256k1",
+        "interval_width": 1048576
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.117525065999871
+    },
+    {
+      "answer": {
+        "scalar": 32239721109331631244141569836189441119595834068143540784372694897065018857641
+      },
+      "case_id": "a074af739d53fc8cb23a61a99e876815c8571a02e258ef31fd1ec2fac4326e77",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 1537,
+        "group_additions": 1540,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.0398760329999277,
+        "steps": 1540,
+        "table_entries_peak": 1024
+      },
+      "parameters": {
+        "bits": 20,
+        "curve": "secp256k1",
+        "interval_width": 1048576
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.11588870200012025
+    },
+    {
+      "answer": {
+        "scalar": 106497113910627099924870073830006632530915959508990960402071009109573819007563
+      },
+      "case_id": "d2f6a9624d91cd877c2a2a662829d9a644e642265df5e62379fe569e57b391f3",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 1879,
+        "group_additions": 1882,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.050587576999987505,
+        "steps": 1882,
+        "table_entries_peak": 1024
+      },
+      "parameters": {
+        "bits": 20,
+        "curve": "secp256k1",
+        "interval_width": 1048576
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.11594992900018042
+    },
+    {
+      "answer": {
+        "scalar": 49378736708742195457708779219293063012337011891540074089820385615946694918092
+      },
+      "case_id": "288819d3e030639d2339f0c32adfe06d5d974fbc39a6da5d3864e69f2a6aa99c",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 4528,
+        "group_additions": 4531,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.0881518410001263,
+        "steps": 4531,
+        "table_entries_peak": 4096
+      },
+      "parameters": {
+        "bits": 24,
+        "curve": "secp256k1",
+        "interval_width": 16777216
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.16576662300030875
+    },
+    {
+      "answer": {
+        "scalar": 18359370797110944329180527219865285891569202800369480006409688190976883535446
+      },
+      "case_id": "8582341f1f5b39155d59476cc17d0dcac0b604e7e2dfa5247e19296f2f86ea29",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 7938,
+        "group_additions": 7941,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.15442590900011055,
+        "steps": 7941,
+        "table_entries_peak": 4096
+      },
+      "parameters": {
+        "bits": 24,
+        "curve": "secp256k1",
+        "interval_width": 16777216
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.2161792140000216
+    },
+    {
+      "answer": {
+        "scalar": 22163883961411825414691264103715703746034454700158064427344153484482780995022
+      },
+      "case_id": "d0e49018e0117189360102653eb11bc13f94b69a696a124c21946b561fe78f65",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 6765,
+        "group_additions": 6768,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.12981632299988632,
+        "steps": 6768,
+        "table_entries_peak": 4096
+      },
+      "parameters": {
+        "bits": 24,
+        "curve": "secp256k1",
+        "interval_width": 16777216
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.16617178299975421
+    },
+    {
+      "answer": {
+        "scalar": 96389792692911960546745362835701308535369401741264592138842540466257208927573
+      },
+      "case_id": "f4f3a3c9c58140bfb73d8b5cd56d004e8f4511fda098dda736738959c6c6aee6",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 4513,
+        "group_additions": 4516,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.08714140600022802,
+        "steps": 4516,
+        "table_entries_peak": 4096
+      },
+      "parameters": {
+        "bits": 24,
+        "curve": "secp256k1",
+        "interval_width": 16777216
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.1661144259996945
+    },
+    {
+      "answer": {
+        "scalar": 100649602942087553208445541794865553424884497534526351048434547158280466845718
+      },
+      "case_id": "ee1e072fd11236ae604a594867b81b63ad66f1e289f19aedac8be5870cc97c04",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 4521,
+        "group_additions": 4524,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.09602807600003871,
+        "steps": 4524,
+        "table_entries_peak": 4096
+      },
+      "parameters": {
+        "bits": 24,
+        "curve": "secp256k1",
+        "interval_width": 16777216
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.16608596400010356
+    },
+    {
+      "answer": {
+        "scalar": 72383425123991755034719151305663184014212172874161936074416819636081280051958
+      },
+      "case_id": "ed6844b6bb71ab18cfe3bca0f9202d4c2da0fae226671c16f5c6160d930fa30a",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 5496,
+        "group_additions": 5499,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.11253416999988985,
+        "steps": 5499,
+        "table_entries_peak": 4096
+      },
+      "parameters": {
+        "bits": 24,
+        "curve": "secp256k1",
+        "interval_width": 16777216
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.16629594099958922
+    },
+    {
+      "answer": {
+        "scalar": 5703905595756245717392716880686661404695283220123336852701767934051238896451
+      },
+      "case_id": "2adb68b5ed5fdbd9f0b3c80af110c7e9fd4255632028c8bbe8465e634112208a",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 6712,
+        "group_additions": 6715,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.12680831400030002,
+        "steps": 6715,
+        "table_entries_peak": 4096
+      },
+      "parameters": {
+        "bits": 24,
+        "curve": "secp256k1",
+        "interval_width": 16777216
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.16607638400000724
+    },
+    {
+      "answer": {
+        "scalar": 29378002652595069933411255160007642715385602602029783667375872949036657731562
+      },
+      "case_id": "fc8ec4674a2273c4bc6cf32daab07629329d91b1bfd8cb76462219d98892bfc6",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 7738,
+        "group_additions": 7741,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.16164231799984918,
+        "steps": 7741,
+        "table_entries_peak": 4096
+      },
+      "parameters": {
+        "bits": 24,
+        "curve": "secp256k1",
+        "interval_width": 16777216
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.2160451770000691
+    },
+    {
+      "answer": {
+        "scalar": 23677101125331922861478867033639116144979736937890471013895881654804722814141
+      },
+      "case_id": "8cb85a4d3773d321075427e3c5684fc39b2f3ae5c20dd0d412916799ece25660",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 8378,
+        "group_additions": 8381,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.15570487900004082,
+        "steps": 8381,
+        "table_entries_peak": 4096
+      },
+      "parameters": {
+        "bits": 24,
+        "curve": "secp256k1",
+        "interval_width": 16777216
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.21636598600025536
+    },
+    {
+      "answer": {
+        "scalar": 18683862976897839736346981368594045391056530320631966202388483534857512551427
+      },
+      "case_id": "2f0f8858df4dd3bd35adf6bd43eb39187022f49a74483186bf4a26b23cfd4238",
+      "declared_metrics": {
+        "algorithm": "bsgs",
+        "budget_exhausted": false,
+        "field_inversions": 6143,
+        "group_additions": 6146,
+        "group_negations": 2,
+        "randomness_hashes": 0,
+        "restarts": 0,
+        "scalar_inversions": 0,
+        "scalar_multiplications": 2,
+        "solver_seconds": 0.12264443100002609,
+        "steps": 6146,
+        "table_entries_peak": 4096
+      },
+      "parameters": {
+        "bits": 24,
+        "curve": "secp256k1",
+        "interval_width": 16777216
+      },
+      "solver": "incumbent",
+      "status": "solved",
+      "track": "ecdlp-interval",
+      "verified": true,
+      "wall_seconds": 0.16721272399990994
+    }
+  ],
+  "schema": "btcbench-results-v1",
+  "selection": {
+    "algorithm": "all",
+    "external": true,
+    "tracks": null
+  },
+  "settings": {
+    "budget": 1000000,
+    "execution": "fresh process per case; startup included; no security sandbox",
+    "memory_mb": 1024,
+    "timeout_seconds": 3
+  },
+  "solver_metadata": {
+    "candidate_sha256": "c2fd00b4520bc501029e666ad177ec8d30de65acf95510209310b5e3cb6674a1",
+    "claim": "local-adaptive-unreviewed",
+    "kind": "research-candidate",
+    "phase": "confirmation"
+  },
+  "suite": {
+    "cases": [
+      {
+        "case_id": "21288a70fee34db0886650eb71759144b8a81f4aa31ec0bd957081006e3427e6",
+        "instance": {
+          "lower": 80654066426515398937241216597213698688982370453000693495128102151589746111536,
+          "public_key": [
+            77540806569997456117087266282653591031200942997935281635998768529248454650919,
+            54569236429981644182352989250267357493417751771278889340895530491337210489814
+          ],
+          "upper": 80654066426515398937241216597213698688982370453000693495128102151589746177072
+        },
+        "parameters": {
+          "bits": 16,
+          "curve": "secp256k1",
+          "interval_width": 65536
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "a7f25180e09c931c44a41aaf0152819119d3ac3215fedc121a80398e795b6cf6",
+        "instance": {
+          "lower": 56490454842609740766629444431920766459709611127622620214559521888747772152273,
+          "public_key": [
+            112380142641057901652141637474824355765143423377733769460593541526313410835715,
+            7813716672313264344931541845808401123370507349569415412013863773030687485318
+          ],
+          "upper": 56490454842609740766629444431920766459709611127622620214559521888747772217809
+        },
+        "parameters": {
+          "bits": 16,
+          "curve": "secp256k1",
+          "interval_width": 65536
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "9ec8eae6bb4208da754555315c4ab529e7d4c187a64c327bcc01ad08a9675d0f",
+        "instance": {
+          "lower": 1115575365942733753595556717965423224486620976831911762905187194491225622924,
+          "public_key": [
+            24583178238096999149955549356717710574615518414438584325574050119263718551605,
+            48680511249140311657419095743988211208851276490427556485893040656890518934120
+          ],
+          "upper": 1115575365942733753595556717965423224486620976831911762905187194491225688460
+        },
+        "parameters": {
+          "bits": 16,
+          "curve": "secp256k1",
+          "interval_width": 65536
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "2c01e42bf5442ba0f5c6b1414a39f3670ab44c2942d3b4dc0e6602f93cdbc75a",
+        "instance": {
+          "lower": 12899457306091428850617323010815631587952335885712822191365958793514829241388,
+          "public_key": [
+            98770234432525157538414207728772545064793812549131177767119774649335672805120,
+            46071345427792712622773734968716308261722242755018909010012408114908716924899
+          ],
+          "upper": 12899457306091428850617323010815631587952335885712822191365958793514829306924
+        },
+        "parameters": {
+          "bits": 16,
+          "curve": "secp256k1",
+          "interval_width": 65536
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "9fc8a32ce3bf7e3fbb11980e577b6744a109c3a8fca78527f4f476fe1cd69076",
+        "instance": {
+          "lower": 19795667070303449465528487905896471282663895510330493143136241951511508695922,
+          "public_key": [
+            66149671997718909005677380895130373885872920591786262248934742755440198770470,
+            16367619318320288880288453653639409746550408546715665880500591150443236476959
+          ],
+          "upper": 19795667070303449465528487905896471282663895510330493143136241951511508761458
+        },
+        "parameters": {
+          "bits": 16,
+          "curve": "secp256k1",
+          "interval_width": 65536
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "d413ddb41f31d8cd1f4610f289a344865401cfa09bbfde0643ba1a8e787842ca",
+        "instance": {
+          "lower": 75509802737565724457417867242017874406723046683226197245864222134325477113372,
+          "public_key": [
+            102078252647972401531880144682277858055916969361606921516320570326146995494544,
+            9422161019007262926854168017991420571796055570057245229497382548033676092346
+          ],
+          "upper": 75509802737565724457417867242017874406723046683226197245864222134325477178908
+        },
+        "parameters": {
+          "bits": 16,
+          "curve": "secp256k1",
+          "interval_width": 65536
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "aed3d692be8a2e5374119e8d37f80ee50d121ae3b91d0c0fcad9e4814105c360",
+        "instance": {
+          "lower": 44511738829484604478662542397969259300797229602712150217890647382070073971503,
+          "public_key": [
+            6531786777155330720526379805746815291772584167491378819397333618645150025039,
+            99935059173762022488352828547621037938142461218115223183552558229049477497182
+          ],
+          "upper": 44511738829484604478662542397969259300797229602712150217890647382070074037039
+        },
+        "parameters": {
+          "bits": 16,
+          "curve": "secp256k1",
+          "interval_width": 65536
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "ed1c4e10ddca34f5ccb9c40844bfb614c9dc2039ed4414b73215c4e898087475",
+        "instance": {
+          "lower": 37103527092233673890163449645457122477021606998664197989267215463014358230354,
+          "public_key": [
+            79758154164346614834626335444718082512174479870047007753519116166387212933914,
+            64411224028057483060589139061487722068849636398743689763214046843427169592420
+          ],
+          "upper": 37103527092233673890163449645457122477021606998664197989267215463014358295890
+        },
+        "parameters": {
+          "bits": 16,
+          "curve": "secp256k1",
+          "interval_width": 65536
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "5165f5938d688320a57dfa3a88cf5dbab6ff4c520dc9ffa2f8c19ce347085f2c",
+        "instance": {
+          "lower": 106047020193863707339612238346284341862372310937023844811142148411739067734684,
+          "public_key": [
+            65639374432194753182053154490577134124743097769735320826649267864102351818424,
+            115651689409403027993529385332561607253342133470164862538925788006907550714373
+          ],
+          "upper": 106047020193863707339612238346284341862372310937023844811142148411739067800220
+        },
+        "parameters": {
+          "bits": 16,
+          "curve": "secp256k1",
+          "interval_width": 65536
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "acecb70c3e593a03e105b02b0e75ba8734c5d1eb677069fa1ba146612898e349",
+        "instance": {
+          "lower": 70106369058600220693775038206843794169951441313437598138216245760620549324600,
+          "public_key": [
+            30616170850433248423196784792682196800161715502328795270753720320932175479901,
+            85652801153110877791796088140139063419001877817164748917118111106314629342634
+          ],
+          "upper": 70106369058600220693775038206843794169951441313437598138216245760620549390136
+        },
+        "parameters": {
+          "bits": 16,
+          "curve": "secp256k1",
+          "interval_width": 65536
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "821a8884e648de20181e85f47037438b861b9671ce3289e2a62713bc553abd38",
+        "instance": {
+          "lower": 37694475617421328377827585122450438603408654172793790229122216219616444051938,
+          "public_key": [
+            11696536460588116635204138996405694209477886562714022572179371084462211052856,
+            7954972940870305364643661069093370664794387370840572029503918327717356335885
+          ],
+          "upper": 37694475617421328377827585122450438603408654172793790229122216219616445100514
+        },
+        "parameters": {
+          "bits": 20,
+          "curve": "secp256k1",
+          "interval_width": 1048576
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "c749a1de154997ddccf885b67d96a969d8ddef42ba2cdaf98e881a0c0325c118",
+        "instance": {
+          "lower": 17219143310844657740528951014658548600991379718709967395424822436534590718672,
+          "public_key": [
+            29747955034040623823872366909041702467499456475695508441546603889004688922955,
+            18425538958033316814722653981116136989055820618007875892725339571379231977985
+          ],
+          "upper": 17219143310844657740528951014658548600991379718709967395424822436534591767248
+        },
+        "parameters": {
+          "bits": 20,
+          "curve": "secp256k1",
+          "interval_width": 1048576
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "2e191371fb93622630c23a08853424fdc5a59ad19b7d9281921749d2cc48c8d3",
+        "instance": {
+          "lower": 86361289756069578960675895749841565539354843438325754512989669986230296961544,
+          "public_key": [
+            47532592406353846435531364355616504238090350569298814444565148152617783499722,
+            19704144847210646607705522946602247421476641380197877896289118855947908051680
+          ],
+          "upper": 86361289756069578960675895749841565539354843438325754512989669986230298010120
+        },
+        "parameters": {
+          "bits": 20,
+          "curve": "secp256k1",
+          "interval_width": 1048576
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "60b9f5a0a2c903056d22487a05121d77d3015078b6acb600426b64ec6e07a7ca",
+        "instance": {
+          "lower": 25375034773209274442929483144854101385771638032610504837632304451518481939714,
+          "public_key": [
+            91900361055093539616447972588075568147673697846289264600679654516608625636026,
+            44770638132539146700350551728733696599212327888301814052414561861506956170745
+          ],
+          "upper": 25375034773209274442929483144854101385771638032610504837632304451518482988290
+        },
+        "parameters": {
+          "bits": 20,
+          "curve": "secp256k1",
+          "interval_width": 1048576
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "62a32202115459bf441b705212e76b8b33e5f68e8b99d4e79d215549124f5f2e",
+        "instance": {
+          "lower": 78353899604663158501387519726293317631006586090656709884940974655573637128023,
+          "public_key": [
+            16265757786416788885974713762765682865894495832260498884053974434487586624480,
+            41904944573002540768422584527408743950411324835816616554053808699016647629578
+          ],
+          "upper": 78353899604663158501387519726293317631006586090656709884940974655573638176599
+        },
+        "parameters": {
+          "bits": 20,
+          "curve": "secp256k1",
+          "interval_width": 1048576
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "6178f130b692b6629af931f61cce41cdfc2ed7e8d7e7b16ae583e0a6d8772531",
+        "instance": {
+          "lower": 18030001038641001578824147543778374653310183401574690216755399046999366779394,
+          "public_key": [
+            102330730675604602477191449412404655370003058711478315487023425450602291387360,
+            114185962024256160208888889062727325439049734965473233644399461214430379142343
+          ],
+          "upper": 18030001038641001578824147543778374653310183401574690216755399046999367827970
+        },
+        "parameters": {
+          "bits": 20,
+          "curve": "secp256k1",
+          "interval_width": 1048576
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "a86e2011549cbba4148d4e92f58d6c9c1c0c94be688fda3149c1d04b027830d7",
+        "instance": {
+          "lower": 81427638661218892685857298014844816296861545791806895266052206894613720682551,
+          "public_key": [
+            31262285453417736330146800231442196558119376585361568653721865151628931781509,
+            85382908847549072119025637299865813953125796836739428241962708936322114579098
+          ],
+          "upper": 81427638661218892685857298014844816296861545791806895266052206894613721731127
+        },
+        "parameters": {
+          "bits": 20,
+          "curve": "secp256k1",
+          "interval_width": 1048576
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "375618e5c0104569f55f9164af157e806bbac14cc0af46659c8b993f806741c9",
+        "instance": {
+          "lower": 15293402600320254636059355753098048538282930707849019810279952120869974429959,
+          "public_key": [
+            29854331415679422233950407775231509372965016002077266302362931963576768633929,
+            44818164747159647378763470136439649252130798372202948446257252484921401602558
+          ],
+          "upper": 15293402600320254636059355753098048538282930707849019810279952120869975478535
+        },
+        "parameters": {
+          "bits": 20,
+          "curve": "secp256k1",
+          "interval_width": 1048576
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "a074af739d53fc8cb23a61a99e876815c8571a02e258ef31fd1ec2fac4326e77",
+        "instance": {
+          "lower": 32239721109331631244141569836189441119595834068143540784372694897065018727612,
+          "public_key": [
+            23522079221373384407523601994070992104273429530133055134823198929659457798570,
+            106306294303498399910437259427431339695297708701683138548308458957299958035753
+          ],
+          "upper": 32239721109331631244141569836189441119595834068143540784372694897065019776188
+        },
+        "parameters": {
+          "bits": 20,
+          "curve": "secp256k1",
+          "interval_width": 1048576
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "d2f6a9624d91cd877c2a2a662829d9a644e642265df5e62379fe569e57b391f3",
+        "instance": {
+          "lower": 106497113910627099924870073830006632530915959508990960402071009109573818536866,
+          "public_key": [
+            73335661358145821965888947642882859299195130816819575559166013910161839656267,
+            39936315800771516146897799575593313693285003141903828566878423022525860438113
+          ],
+          "upper": 106497113910627099924870073830006632530915959508990960402071009109573819585442
+        },
+        "parameters": {
+          "bits": 20,
+          "curve": "secp256k1",
+          "interval_width": 1048576
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "288819d3e030639d2339f0c32adfe06d5d974fbc39a6da5d3864e69f2a6aa99c",
+        "instance": {
+          "lower": 49378736708742195457708779219293063012337011891540074089820385615946694783946,
+          "public_key": [
+            4938770759240698196579737666721039545019318527447328342794655971785950127437,
+            89860485428484371285673322434884767883244800480303410996072541962874820272901
+          ],
+          "upper": 49378736708742195457708779219293063012337011891540074089820385615946711561162
+        },
+        "parameters": {
+          "bits": 24,
+          "curve": "secp256k1",
+          "interval_width": 16777216
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "8582341f1f5b39155d59476cc17d0dcac0b604e7e2dfa5247e19296f2f86ea29",
+        "instance": {
+          "lower": 18359370797110944329180527219865285891569202800369480006409688190976869431280,
+          "public_key": [
+            33131352936812579658434083581276796547929442346377348921625250367695563500440,
+            114062868952901228896196277389426678246435065425532039503173269183761439987100
+          ],
+          "upper": 18359370797110944329180527219865285891569202800369480006409688190976886208496
+        },
+        "parameters": {
+          "bits": 24,
+          "curve": "secp256k1",
+          "interval_width": 16777216
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "d0e49018e0117189360102653eb11bc13f94b69a696a124c21946b561fe78f65",
+        "instance": {
+          "lower": 22163883961411825414691264103715703746034454700158064427344153484482771624625,
+          "public_key": [
+            51330820248684776948259515399855352802032853247874530813447716747258595052486,
+            110575418747299329904000779161890891895195668086208644325197429275881061806767
+          ],
+          "upper": 22163883961411825414691264103715703746034454700158064427344153484482788401841
+        },
+        "parameters": {
+          "bits": 24,
+          "curve": "secp256k1",
+          "interval_width": 16777216
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "f4f3a3c9c58140bfb73d8b5cd56d004e8f4511fda098dda736738959c6c6aee6",
+        "instance": {
+          "lower": 96389792692911960546745362835701308535369401741264592138842540466257208812069,
+          "public_key": [
+            18764526368381557131837719535924987253364831450907548002163101325908107617615,
+            62009227447457020154273067919654515351257768867101184944816603091963538881934
+          ],
+          "upper": 96389792692911960546745362835701308535369401741264592138842540466257225589285
+        },
+        "parameters": {
+          "bits": 24,
+          "curve": "secp256k1",
+          "interval_width": 16777216
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "ee1e072fd11236ae604a594867b81b63ad66f1e289f19aedac8be5870cc97c04",
+        "instance": {
+          "lower": 100649602942087553208445541794865553424884497534526351048434547158280466703190,
+          "public_key": [
+            56610181814849541014557853548778051673027224362242308380777200059377799241704,
+            92124126792418910010058946951600121863417382886023800840377316606887130303156
+          ],
+          "upper": 100649602942087553208445541794865553424884497534526351048434547158280483480406
+        },
+        "parameters": {
+          "bits": 24,
+          "curve": "secp256k1",
+          "interval_width": 16777216
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "ed6844b6bb71ab18cfe3bca0f9202d4c2da0fae226671c16f5c6160d930fa30a",
+        "instance": {
+          "lower": 72383425123991755034719151305663184014212172874161936074416819636081275902724,
+          "public_key": [
+            38761365836730151760603799194442534721249644401842486301510135414377311976895,
+            13359626323095269901928513743160623036819486177793495532014534524048616467042
+          ],
+          "upper": 72383425123991755034719151305663184014212172874161936074416819636081292679940
+        },
+        "parameters": {
+          "bits": 24,
+          "curve": "secp256k1",
+          "interval_width": 16777216
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "2adb68b5ed5fdbd9f0b3c80af110c7e9fd4255632028c8bbe8465e634112208a",
+        "instance": {
+          "lower": 5703905595756245717392716880686661404695283220123336852701767934051229808832,
+          "public_key": [
+            70675909933518252112077388856335734245897883575565350118082395988224626594255,
+            113169380713572666246909853094799792246070801198006511094422374255326505169295
+          ],
+          "upper": 5703905595756245717392716880686661404695283220123336852701767934051246586048
+        },
+        "parameters": {
+          "bits": 24,
+          "curve": "secp256k1",
+          "interval_width": 16777216
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "fc8ec4674a2273c4bc6cf32daab07629329d91b1bfd8cb76462219d98892bfc6",
+        "instance": {
+          "lower": 29378002652595069933411255160007642715385602602029783667375872949036644418920,
+          "public_key": [
+            92080637583277019390760217813699258810455819594514346891926996098928030545938,
+            63334656604388881092725855852234809008179389822788546615023248826308817079887
+          ],
+          "upper": 29378002652595069933411255160007642715385602602029783667375872949036661196136
+        },
+        "parameters": {
+          "bits": 24,
+          "curve": "secp256k1",
+          "interval_width": 16777216
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "8cb85a4d3773d321075427e3c5684fc39b2f3ae5c20dd0d412916799ece25660",
+        "instance": {
+          "lower": 23677101125331922861478867033639116144979736937890471013895881654804706907532,
+          "public_key": [
+            38443975446546168801796495397092631690741628962794028120580716910807753711585,
+            68900563469223815878841778538967713885068115280911142203251303835788765709141
+          ],
+          "upper": 23677101125331922861478867033639116144979736937890471013895881654804723684748
+        },
+        "parameters": {
+          "bits": 24,
+          "curve": "secp256k1",
+          "interval_width": 16777216
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      },
+      {
+        "case_id": "2f0f8858df4dd3bd35adf6bd43eb39187022f49a74483186bf4a26b23cfd4238",
+        "instance": {
+          "lower": 18683862976897839736346981368594045391056530320631966202388483534857505785614,
+          "public_key": [
+            76562849444883909434483798468619846980654371237313500557880623267749490303191,
+            101126992394071268029544230286002672411867164554878134293388881197005360942784
+          ],
+          "upper": 18683862976897839736346981368594045391056530320631966202388483534857522562830
+        },
+        "parameters": {
+          "bits": 24,
+          "curve": "secp256k1",
+          "interval_width": 16777216
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "ecdlp-interval"
+      }
+    ],
+    "created_at": "2026-11-30T20:58:36.845184+00:00",
+    "generation": "Fresh OS entropy after source freeze; previous campaign cases excluded; witnesses discarded",
+    "name": "research",
+    "schema": "btcbench-suite-v1",
+    "suite_id": "c06b87d9e5e19e9c1bef16473727e08316985cb785754b625f9313c08caac759"
+  },
+  "trial_plan": [
+    {
+      "case_id": "21288a70fee34db0886650eb71759144b8a81f4aa31ec0bd957081006e3427e6",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "a7f25180e09c931c44a41aaf0152819119d3ac3215fedc121a80398e795b6cf6",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "9ec8eae6bb4208da754555315c4ab529e7d4c187a64c327bcc01ad08a9675d0f",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "2c01e42bf5442ba0f5c6b1414a39f3670ab44c2942d3b4dc0e6602f93cdbc75a",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "9fc8a32ce3bf7e3fbb11980e577b6744a109c3a8fca78527f4f476fe1cd69076",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "d413ddb41f31d8cd1f4610f289a344865401cfa09bbfde0643ba1a8e787842ca",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "aed3d692be8a2e5374119e8d37f80ee50d121ae3b91d0c0fcad9e4814105c360",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "ed1c4e10ddca34f5ccb9c40844bfb614c9dc2039ed4414b73215c4e898087475",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "5165f5938d688320a57dfa3a88cf5dbab6ff4c520dc9ffa2f8c19ce347085f2c",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "acecb70c3e593a03e105b02b0e75ba8734c5d1eb677069fa1ba146612898e349",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "821a8884e648de20181e85f47037438b861b9671ce3289e2a62713bc553abd38",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "c749a1de154997ddccf885b67d96a969d8ddef42ba2cdaf98e881a0c0325c118",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "2e191371fb93622630c23a08853424fdc5a59ad19b7d9281921749d2cc48c8d3",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "60b9f5a0a2c903056d22487a05121d77d3015078b6acb600426b64ec6e07a7ca",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "62a32202115459bf441b705212e76b8b33e5f68e8b99d4e79d215549124f5f2e",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "6178f130b692b6629af931f61cce41cdfc2ed7e8d7e7b16ae583e0a6d8772531",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "a86e2011549cbba4148d4e92f58d6c9c1c0c94be688fda3149c1d04b027830d7",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "375618e5c0104569f55f9164af157e806bbac14cc0af46659c8b993f806741c9",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "a074af739d53fc8cb23a61a99e876815c8571a02e258ef31fd1ec2fac4326e77",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "d2f6a9624d91cd877c2a2a662829d9a644e642265df5e62379fe569e57b391f3",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "288819d3e030639d2339f0c32adfe06d5d974fbc39a6da5d3864e69f2a6aa99c",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "8582341f1f5b39155d59476cc17d0dcac0b604e7e2dfa5247e19296f2f86ea29",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "d0e49018e0117189360102653eb11bc13f94b69a696a124c21946b561fe78f65",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "f4f3a3c9c58140bfb73d8b5cd56d004e8f4511fda098dda736738959c6c6aee6",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "ee1e072fd11236ae604a594867b81b63ad66f1e289f19aedac8be5870cc97c04",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "ed6844b6bb71ab18cfe3bca0f9202d4c2da0fae226671c16f5c6160d930fa30a",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "2adb68b5ed5fdbd9f0b3c80af110c7e9fd4255632028c8bbe8465e634112208a",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "fc8ec4674a2273c4bc6cf32daab07629329d91b1bfd8cb76462219d98892bfc6",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "8cb85a4d3773d321075427e3c5684fc39b2f3ae5c20dd0d412916799ece25660",
+      "solver": "incumbent"
+    },
+    {
+      "case_id": "2f0f8858df4dd3bd35adf6bd43eb39187022f49a74483186bf4a26b23cfd4238",
+      "solver": "incumbent"
+    }
+  ]
+}

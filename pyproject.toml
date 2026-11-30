@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bitcoin-cryptanalysis-bench"
+version = "0.2.0"
+description = "Agent-friendly, independently verified reduced-instance Bitcoin cryptanalysis benchmarks"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Bitcoin Cryptanalysis Bench contributors"}]
+dependencies = []
+classifiers = ["Programming Language :: Python :: 3", "Topic :: Security :: Cryptography"]
+
+[project.scripts]
+btcbench = "btcbench.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["btcbench*"]

@@ -1,0 +1,23 @@
+# References and interpretation
+
+Primary sources checked on 30 November 2026. These sources define the mathematical targets and explain the benchmark's boundaries; the repository does not claim to reproduce every cited attack.
+
+## Standards and Bitcoin definitions
+
+- **NIST, FIPS 180-4: Secure Hash Standard (2015).** [Publication](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) · [PDF](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.180-4.pdf). Defines SHA-256 padding, schedule, compression rounds, initial values and output. The reduced-round function in this project is an explicitly modified research function; FIPS defines the full 64-round construction.
+- **Certicom Research, Standards for Efficient Cryptography 2 (SEC 2), version 2.0 (2010), §2.4.1.** [PDF](https://www.secg.org/sec2-v2.pdf). Defines secp256k1's field, curve, generator, subgroup order and cofactor. Tiny fixtures use their own documented parameters and do not inherit SEC 2's production security interpretation.
+- **Bitcoin Core, `src/hash.h`.** [Source](https://github.com/bitcoin/bitcoin/blob/master/src/hash.h). `CHash256` hashes a message with SHA-256, then hashes the entire 32-byte result with SHA-256 again. This is the construction the full-round benchmark matches. The link follows the upstream development branch; individual benchmark runs pin this repository's implementation revision.
+- **Bitcoin Core, `src/pow.cpp` and block primitives.** [Proof-of-work check](https://github.com/bitcoin/bitcoin/blob/master/src/pow.cpp) · [Block structure](https://github.com/bitcoin/bitcoin/blob/master/src/primitives/block.h). Defines numeric target comparison and header fields. The benchmark uses synthetic header bytes and deliberately easy targets; it does not validate full Bitcoin consensus rules.
+- **BIP 340: Schnorr Signatures for secp256k1.** [Canonical source](https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki) · [Readable specification](https://bips.dev/340/). Describes Bitcoin's Schnorr signature scheme and its nonce handling. The initial nonce benchmark is ECDSA, and must not be labeled a BIP340 forgery benchmark.
+
+## Generic discrete-logarithm reference models
+
+- **Victor Shoup, Lower Bounds for Discrete Logarithms and Related Problems (EUROCRYPT 1997, revised version).** [Author's PDF](https://www.shoup.net/papers/dlbounds1.pdf). Establishes square-root lower bounds in the generic-group model. It does not rule out attacks exploiting the concrete encoding or extra structure of a particular curve.
+- **Shi Bai and Richard P. Brent, On the Efficiency of Pollard's Rho Method for Discrete Logarithms (2008).** [Author's PDF](https://maths-people.anu.edu.au/~brent/pd/rpb231.pdf). Discusses practical rho variants and their empirical evaluation; useful when assessing constants, cycle detection and random-walk behavior instead of treating every rho implementation as identical.
+
+## Recent reduced-round SHA-256 research
+
+- **Omer Goldzweig, A Collision for 38-Step SHA-256, IACR ePrint 2026/2913.** [Paper page and version history](https://eprint.iacr.org/2026/2913). Received 16 November and approved 21 November 2026. Reports an executed standard-IV, two-block collision for 38-step SHA-256. The abstract separates the search's 53 GPU-hours from 52,300 vCPU-hours of setup, 7.4 GB tables and a table-access cost omitted from the compression-call total. This is a useful example for honest accounting. It is a preprint and a reduced-round single-hash result, not a demonstrated full SHA256d preimage or Bitcoin mining break. A full collision of an inner function does transfer through any deterministic outer hash applied to that same digest, but the benchmark's permitted message domain and round settings must match.
+- **Jiaying Gong, Yongzhuang Wei, Fengrong Zhang and Bohua Wei, Collision Attacks on SHA-2: 39-Step SHA-256 below the Birthday Bound, IACR ePrint 2026/2867.** [Paper page and version history](https://eprint.iacr.org/2026/2867). Received 11 November and approved 13 November 2026. Gives estimated attack costs under stated models and conditions, including a 39-step estimate below the generic birthday bound. Complexity estimates and probabilities are distinct from a published executed collision and from attacks on the full 64-round function.
+
+For literature comparisons, match the attack model first: collision versus preimage, fixed versus chosen IV, compression function versus padded hash, message-block count, inner versus outer round reduction, available memory, and setup versus online work. A larger round number alone does not establish a stronger practical attack.

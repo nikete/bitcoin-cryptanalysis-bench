@@ -1,0 +1,29 @@
+{
+  "cells": [
+    {
+      "candidate_par2": 0.05357171240011667,
+      "candidate_solved": 5,
+      "cases": 5,
+      "incumbent_par2": 6.0,
+      "incumbent_solved": 0,
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16,
+        "track": "sha256d-collision"
+      },
+      "speedup": 111.9994066119666
+    }
+  ],
+  "interpretation": "Adaptive local screening, not a calibrated significance claim or proof of generalization",
+  "more_solved": true,
+  "paired_bootstrap_lower": 89.97379369294697,
+  "passes": true,
+  "reason": "more verified solutions without cell regression",
+  "speedup": 111.99940661196659
+}

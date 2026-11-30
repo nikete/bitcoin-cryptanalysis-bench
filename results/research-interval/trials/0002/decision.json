@@ -1,0 +1,13 @@
+{
+  "candidate_sha256": "516cfcd9bc3c9a031641b8fc577e3209b1301bc464e7c9b599324adc58655f72",
+  "confirmation": null,
+  "decision": "duplicate",
+  "development": null,
+  "elapsed_seconds": 4.185399984635296e-05,
+  "hypothesis": "Use Jacobian BSGS and batch inversions to reduce field-inversion cost while retaining square-root work",
+  "incumbent_sha256": "516cfcd9bc3c9a031641b8fc577e3209b1301bc464e7c9b599324adc58655f72",
+  "kind": "trial_finished",
+  "proposal_seconds": 0.06484526099984578,
+  "reason": "Source already evaluated or is the incumbent; no timing lottery",
+  "trial": "0002"
+}

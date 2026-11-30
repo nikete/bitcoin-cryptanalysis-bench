@@ -1,0 +1,52 @@
+{
+  "cells": [
+    {
+      "candidate_par2": 0.07576130000006742,
+      "candidate_solved": 5,
+      "cases": 5,
+      "incumbent_par2": 0.0765320655999858,
+      "incumbent_solved": 5,
+      "parameters": {
+        "bits": 16,
+        "curve": "secp256k1",
+        "interval_width": 65536,
+        "track": "ecdlp-interval"
+      },
+      "speedup": 1.0101736057844533
+    },
+    {
+      "candidate_par2": 0.06578207279999333,
+      "candidate_solved": 5,
+      "cases": 5,
+      "incumbent_par2": 0.11579147080010443,
+      "incumbent_solved": 5,
+      "parameters": {
+        "bits": 20,
+        "curve": "secp256k1",
+        "interval_width": 1048576,
+        "track": "ecdlp-interval"
+      },
+      "speedup": 1.7602283703063273
+    },
+    {
+      "candidate_par2": 0.11615952340007425,
+      "candidate_solved": 5,
+      "cases": 5,
+      "incumbent_par2": 0.18602595299989844,
+      "incumbent_solved": 5,
+      "parameters": {
+        "bits": 24,
+        "curve": "secp256k1",
+        "interval_width": 16777216,
+        "track": "ecdlp-interval"
+      },
+      "speedup": 1.6014696647746363
+    }
+  ],
+  "interpretation": "Adaptive local screening, not a calibrated significance claim or proof of generalization",
+  "more_solved": false,
+  "paired_bootstrap_lower": 1.2714224356765722,
+  "passes": true,
+  "reason": "measured speedup passed all exploratory gates",
+  "speedup": 1.4174070328886612
+}

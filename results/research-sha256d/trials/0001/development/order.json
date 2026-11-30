@@ -1,0 +1,37 @@
+[
+  {
+    "case_id": "206a830bf80b238f6f0021eae6796a335e1302db62c83b85631b2d65559c2450",
+    "order": [
+      "incumbent",
+      "candidate"
+    ]
+  },
+  {
+    "case_id": "9f2e56f700f1c0ed7f692840e3a2d81262f6fc3f3563bce7dbf8da8be1a9c1ce",
+    "order": [
+      "candidate",
+      "incumbent"
+    ]
+  },
+  {
+    "case_id": "26e36295e1ffa87dc83e13d08c19b39e0ebc0e26b1941a86d38726ac97703116",
+    "order": [
+      "incumbent",
+      "candidate"
+    ]
+  },
+  {
+    "case_id": "b84c67140582d02f3f0d02fa5f1dd0433417138850e61a230bf0f31ee417b34a",
+    "order": [
+      "candidate",
+      "incumbent"
+    ]
+  },
+  {
+    "case_id": "e94889c9bc085c50ec0ee82a8e0bb3fe42143451b3e0192c5f7b5a21bca2424a",
+    "order": [
+      "incumbent",
+      "candidate"
+    ]
+  }
+]

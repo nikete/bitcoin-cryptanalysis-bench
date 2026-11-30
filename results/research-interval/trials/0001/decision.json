@@ -1,0 +1,115 @@
+{
+  "candidate_sha256": "516cfcd9bc3c9a031641b8fc577e3209b1301bc464e7c9b599324adc58655f72",
+  "confirmation": {
+    "cells": [
+      {
+        "candidate_par2": 0.06629008179997982,
+        "candidate_solved": 10,
+        "cases": 10,
+        "incumbent_par2": 0.07612621690004744,
+        "incumbent_solved": 10,
+        "parameters": {
+          "bits": 16,
+          "curve": "secp256k1",
+          "interval_width": 65536,
+          "track": "ecdlp-interval"
+        },
+        "speedup": 1.1483801925263368
+      },
+      {
+        "candidate_par2": 0.06600237510001535,
+        "candidate_solved": 10,
+        "cases": 10,
+        "incumbent_par2": 0.11660226439998951,
+        "incumbent_solved": 10,
+        "parameters": {
+          "bits": 20,
+          "curve": "secp256k1",
+          "interval_width": 1048576,
+          "track": "ecdlp-interval"
+        },
+        "speedup": 1.7666374009010837
+      },
+      {
+        "candidate_par2": 0.12168023880003602,
+        "candidate_solved": 10,
+        "cases": 10,
+        "incumbent_par2": 0.18123142219997135,
+        "incumbent_solved": 10,
+        "parameters": {
+          "bits": 24,
+          "curve": "secp256k1",
+          "interval_width": 16777216,
+          "track": "ecdlp-interval"
+        },
+        "speedup": 1.4894071871259156
+      }
+    ],
+    "interpretation": "Adaptive local screening, not a calibrated significance claim or proof of generalization",
+    "more_solved": false,
+    "paired_bootstrap_lower": 1.3769730246309935,
+    "passes": true,
+    "reason": "measured speedup passed all exploratory gates",
+    "speedup": 1.4457133329128597
+  },
+  "decision": "keep",
+  "development": {
+    "cells": [
+      {
+        "candidate_par2": 0.07576130000006742,
+        "candidate_solved": 5,
+        "cases": 5,
+        "incumbent_par2": 0.0765320655999858,
+        "incumbent_solved": 5,
+        "parameters": {
+          "bits": 16,
+          "curve": "secp256k1",
+          "interval_width": 65536,
+          "track": "ecdlp-interval"
+        },
+        "speedup": 1.0101736057844533
+      },
+      {
+        "candidate_par2": 0.06578207279999333,
+        "candidate_solved": 5,
+        "cases": 5,
+        "incumbent_par2": 0.11579147080010443,
+        "incumbent_solved": 5,
+        "parameters": {
+          "bits": 20,
+          "curve": "secp256k1",
+          "interval_width": 1048576,
+          "track": "ecdlp-interval"
+        },
+        "speedup": 1.7602283703063273
+      },
+      {
+        "candidate_par2": 0.11615952340007425,
+        "candidate_solved": 5,
+        "cases": 5,
+        "incumbent_par2": 0.18602595299989844,
+        "incumbent_solved": 5,
+        "parameters": {
+          "bits": 24,
+          "curve": "secp256k1",
+          "interval_width": 16777216,
+          "track": "ecdlp-interval"
+        },
+        "speedup": 1.6014696647746363
+      }
+    ],
+    "interpretation": "Adaptive local screening, not a calibrated significance claim or proof of generalization",
+    "more_solved": false,
+    "paired_bootstrap_lower": 1.2714224356765722,
+    "passes": true,
+    "reason": "measured speedup passed all exploratory gates",
+    "speedup": 1.4174070328886612
+  },
+  "elapsed_seconds": 12.12014758999976,
+  "hypothesis": "Use Jacobian BSGS and batch inversions to reduce field-inversion cost while retaining square-root work",
+  "incumbent_sha256": "c2fd00b4520bc501029e666ad177ec8d30de65acf95510209310b5e3cb6674a1",
+  "kind": "trial_finished",
+  "proposal_seconds": 0.064462261999779,
+  "reason": "Passed development and fresh paired confirmation",
+  "trial": "0001"
+}

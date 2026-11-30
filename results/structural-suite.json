@@ -1,0 +1,100 @@
+{
+  "cases": [
+    {
+      "case_id": "20e40a2f29e13e0b6ca3cf0f4a5c9ead912cfdfd2b717962090490846a389d37",
+      "instance": {
+        "salt_hex": "0353b5419d890d72820ee8ec2061c956"
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "schema": "btcbench-challenge-v1",
+      "track": "sha256d-collision"
+    },
+    {
+      "case_id": "ab89dc006f68825f84c78691803301c817cdef009a9d5b7ae3d075a9b97b8fac",
+      "instance": {
+        "salt_hex": "478514a39b2b2dc98bbfb08d0919858f"
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "schema": "btcbench-challenge-v1",
+      "track": "sha256d-collision"
+    },
+    {
+      "case_id": "eecc720bf2dd8c4e72069d535bbf2cb6b552ab6b87d594179f12c3dc486aa44a",
+      "instance": {
+        "salt_hex": "ce83a064faa2b404c76c769192e844e7"
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "schema": "btcbench-challenge-v1",
+      "track": "sha256d-collision"
+    },
+    {
+      "case_id": "08898a6f2c0d74e0bb221376e777de15ca9712e1d86c645f218ac32ea726b6de",
+      "instance": {
+        "salt_hex": "f663761dfbb9259da489dd47c88cba17"
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "schema": "btcbench-challenge-v1",
+      "track": "sha256d-collision"
+    },
+    {
+      "case_id": "31796efa1741bfd57d934010051419029c1d74ff32d98b0816611f1a54de5494",
+      "instance": {
+        "salt_hex": "e5828b3a82ef0abb1806b2d76eb4f102"
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "schema": "btcbench-challenge-v1",
+      "track": "sha256d-collision"
+    }
+  ],
+  "created_at": "2026-11-30T15:14:19.118322+00:00",
+  "generation": "Fresh random salt; reduced inner rounds deliberately ignore payload word W7.",
+  "name": "structural-positive-control",
+  "repeats": 5,
+  "schema": "btcbench-suite-v1",
+  "suite_id": "a7af7e82ddfe7169932b294c28cd991ba173b1c7895a31ad2970bc970787acde"
+}

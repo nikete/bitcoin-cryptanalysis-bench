@@ -1,0 +1,189 @@
+{
+  "cases": [
+    {
+      "case_id": "28759400f70ccd5b31348257a9d579c1c9db59bdf8f253cfd11f2caf6f6fa890",
+      "instance": {
+        "salt_hex": "d3187ec8c0888ce094bd2e87a46c6204"
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "schema": "btcbench-challenge-v1",
+      "track": "sha256d-collision"
+    },
+    {
+      "case_id": "6398962ee5de7ee7044520fb202345c857707d9995e2a27aa3ad9a89725ae42b",
+      "instance": {
+        "salt_hex": "6dbec7e95618691aad6d555634171081"
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "schema": "btcbench-challenge-v1",
+      "track": "sha256d-collision"
+    },
+    {
+      "case_id": "0c4c88371b8f277cc69e47ec5447852e6a5f982ab9f63b596a6223867d9be28e",
+      "instance": {
+        "salt_hex": "2e2e9c2fbab2eac21f74f8cdf08feb52"
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "schema": "btcbench-challenge-v1",
+      "track": "sha256d-collision"
+    },
+    {
+      "case_id": "f2f2289c96cff4f1b62b1b2529193b1ebbac57b9e9878ec40beccd9db7257001",
+      "instance": {
+        "salt_hex": "c20cc0bac390da8390f99dc7137608ae"
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "schema": "btcbench-challenge-v1",
+      "track": "sha256d-collision"
+    },
+    {
+      "case_id": "097d48abb5cbefe2b51d7e93a07baece7167d6651dd8318d181c749055b7032e",
+      "instance": {
+        "salt_hex": "a2675bffe474bd9b61ed891a02fd786e"
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "schema": "btcbench-challenge-v1",
+      "track": "sha256d-collision"
+    },
+    {
+      "case_id": "a6ada67d9d56067808e39a514f5cb3ff85e74e4865fa60fe4db09b24499e125b",
+      "instance": {
+        "salt_hex": "56694badf01eebb0c55cd4b5d868b514"
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "schema": "btcbench-challenge-v1",
+      "track": "sha256d-collision"
+    },
+    {
+      "case_id": "a0803c6823b1a58ad9f3a8f46c937a8aca052f2f3a144a44ec6a38548e9952b5",
+      "instance": {
+        "salt_hex": "51bc76156ed01e0481b078eae325fe3e"
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "schema": "btcbench-challenge-v1",
+      "track": "sha256d-collision"
+    },
+    {
+      "case_id": "ec47f88019942d6c5a811f2e70e108d550c409528591c831fa80a44c817df003",
+      "instance": {
+        "salt_hex": "224d77ece82acf29e5a8303894187b24"
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "schema": "btcbench-challenge-v1",
+      "track": "sha256d-collision"
+    },
+    {
+      "case_id": "a6252d099b8a3635894e981336ff31d212f07c87f1a0edcf9f373eb80d92bd38",
+      "instance": {
+        "salt_hex": "c3e87022d64ce42356ebba024d84ad74"
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "schema": "btcbench-challenge-v1",
+      "track": "sha256d-collision"
+    },
+    {
+      "case_id": "8497ecc28888652f6a5d99d1ffc8ee317671e3028f0fd2777aa7e795cfca4b3c",
+      "instance": {
+        "salt_hex": "283dc785b35321521c0230c1aca3f929"
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "schema": "btcbench-challenge-v1",
+      "track": "sha256d-collision"
+    }
+  ],
+  "created_at": "2026-11-30T20:59:24.569252+00:00",
+  "generation": "Fresh OS entropy after source freeze; previous campaign cases excluded; witnesses discarded",
+  "name": "research",
+  "schema": "btcbench-suite-v1",
+  "suite_id": "a7493f4d65e843450cfa35e50d718ff8a37154eb26f1c8c0a041f76ee590221d"
+}

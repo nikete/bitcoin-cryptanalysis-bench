@@ -1,0 +1,307 @@
+{
+  "benchmark_version": "0.1.0",
+  "created_at": "2026-11-30T15:14:20.391617+00:00",
+  "harness_sha256": "27dd5da5dbb4cad666875494302ba66cab56b23f4649dfd7aeb6cb64d2cf1d0e",
+  "machine": {
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "logical_cpus": 9,
+    "machine": "x86_64",
+    "python": "3.12.14",
+    "release": "6.18.57",
+    "system": "Linux"
+  },
+  "measurement_status": "local-unreviewed",
+  "records": [
+    {
+      "answer": {
+        "left_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+        "right_hex": "0000000000000000000000000000000000000000000000000000000000000001"
+      },
+      "case_id": "20e40a2f29e13e0b6ca3cf0f4a5c9ead912cfdfd2b717962090490846a389d37",
+      "declared_metrics": {
+        "candidates": 2,
+        "compression_calls": 4,
+        "peak_table_entries": 0,
+        "round_steps": 136,
+        "sha256d_evaluations": 2,
+        "solver_seconds": 0.0014001119998283684
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "solver": "early-round-structure",
+      "status": "solved",
+      "track": "sha256d-collision",
+      "verified": true,
+      "wall_seconds": 0.06597958800011838
+    },
+    {
+      "answer": {
+        "left_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+        "right_hex": "0000000000000000000000000000000000000000000000000000000000000001"
+      },
+      "case_id": "ab89dc006f68825f84c78691803301c817cdef009a9d5b7ae3d075a9b97b8fac",
+      "declared_metrics": {
+        "candidates": 2,
+        "compression_calls": 4,
+        "peak_table_entries": 0,
+        "round_steps": 136,
+        "sha256d_evaluations": 2,
+        "solver_seconds": 0.0013275030005388544
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "solver": "early-round-structure",
+      "status": "solved",
+      "track": "sha256d-collision",
+      "verified": true,
+      "wall_seconds": 0.06637291100014409
+    },
+    {
+      "answer": {
+        "left_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+        "right_hex": "0000000000000000000000000000000000000000000000000000000000000001"
+      },
+      "case_id": "eecc720bf2dd8c4e72069d535bbf2cb6b552ab6b87d594179f12c3dc486aa44a",
+      "declared_metrics": {
+        "candidates": 2,
+        "compression_calls": 4,
+        "peak_table_entries": 0,
+        "round_steps": 136,
+        "sha256d_evaluations": 2,
+        "solver_seconds": 0.0012448870002117474
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "solver": "early-round-structure",
+      "status": "solved",
+      "track": "sha256d-collision",
+      "verified": true,
+      "wall_seconds": 0.03402252199975919
+    },
+    {
+      "answer": {
+        "left_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+        "right_hex": "0000000000000000000000000000000000000000000000000000000000000001"
+      },
+      "case_id": "08898a6f2c0d74e0bb221376e777de15ca9712e1d86c645f218ac32ea726b6de",
+      "declared_metrics": {
+        "candidates": 2,
+        "compression_calls": 4,
+        "peak_table_entries": 0,
+        "round_steps": 136,
+        "sha256d_evaluations": 2,
+        "solver_seconds": 0.0011664889998428407
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "solver": "early-round-structure",
+      "status": "solved",
+      "track": "sha256d-collision",
+      "verified": true,
+      "wall_seconds": 0.033434765000492916
+    },
+    {
+      "answer": {
+        "left_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+        "right_hex": "0000000000000000000000000000000000000000000000000000000000000001"
+      },
+      "case_id": "31796efa1741bfd57d934010051419029c1d74ff32d98b0816611f1a54de5494",
+      "declared_metrics": {
+        "candidates": 2,
+        "compression_calls": 4,
+        "peak_table_entries": 0,
+        "round_steps": 136,
+        "sha256d_evaluations": 2,
+        "solver_seconds": 0.0015742239993414842
+      },
+      "parameters": {
+        "bits": 256,
+        "comparison": "most-significant-bits-of-raw-digest",
+        "construction": "payload || salt || domain",
+        "domain_hex": "42544342763121",
+        "inner_rounds": 4,
+        "outer_rounds": 64,
+        "payload_bytes": 32,
+        "salt_bytes": 16
+      },
+      "solver": "early-round-structure",
+      "status": "solved",
+      "track": "sha256d-collision",
+      "verified": true,
+      "wall_seconds": 0.03355677899980947
+    }
+  ],
+  "schema": "btcbench-results-v1",
+  "selection": {
+    "algorithm": "all",
+    "external": true,
+    "tracks": null
+  },
+  "settings": {
+    "budget": 10000,
+    "execution": "fresh process per case; startup included; no security sandbox",
+    "memory_mb": 1024,
+    "timeout_seconds": 5
+  },
+  "solver_metadata": {
+    "claim": "Full output collision for <=7 inner rounds only, no full-round attack.",
+    "kind": "structural-positive-control",
+    "preprocessing": "Analytic ignored-word construction; no tables or training.",
+    "source_path": "examples/early_round_collision.py",
+    "source_sha256": "137de5cff2497669e6e3f257329cd06196692ace45fe2949d74e48baa8fa655b"
+  },
+  "suite": {
+    "cases": [
+      {
+        "case_id": "20e40a2f29e13e0b6ca3cf0f4a5c9ead912cfdfd2b717962090490846a389d37",
+        "instance": {
+          "salt_hex": "0353b5419d890d72820ee8ec2061c956"
+        },
+        "parameters": {
+          "bits": 256,
+          "comparison": "most-significant-bits-of-raw-digest",
+          "construction": "payload || salt || domain",
+          "domain_hex": "42544342763121",
+          "inner_rounds": 4,
+          "outer_rounds": 64,
+          "payload_bytes": 32,
+          "salt_bytes": 16
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "sha256d-collision"
+      },
+      {
+        "case_id": "ab89dc006f68825f84c78691803301c817cdef009a9d5b7ae3d075a9b97b8fac",
+        "instance": {
+          "salt_hex": "478514a39b2b2dc98bbfb08d0919858f"
+        },
+        "parameters": {
+          "bits": 256,
+          "comparison": "most-significant-bits-of-raw-digest",
+          "construction": "payload || salt || domain",
+          "domain_hex": "42544342763121",
+          "inner_rounds": 4,
+          "outer_rounds": 64,
+          "payload_bytes": 32,
+          "salt_bytes": 16
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "sha256d-collision"
+      },
+      {
+        "case_id": "eecc720bf2dd8c4e72069d535bbf2cb6b552ab6b87d594179f12c3dc486aa44a",
+        "instance": {
+          "salt_hex": "ce83a064faa2b404c76c769192e844e7"
+        },
+        "parameters": {
+          "bits": 256,
+          "comparison": "most-significant-bits-of-raw-digest",
+          "construction": "payload || salt || domain",
+          "domain_hex": "42544342763121",
+          "inner_rounds": 4,
+          "outer_rounds": 64,
+          "payload_bytes": 32,
+          "salt_bytes": 16
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "sha256d-collision"
+      },
+      {
+        "case_id": "08898a6f2c0d74e0bb221376e777de15ca9712e1d86c645f218ac32ea726b6de",
+        "instance": {
+          "salt_hex": "f663761dfbb9259da489dd47c88cba17"
+        },
+        "parameters": {
+          "bits": 256,
+          "comparison": "most-significant-bits-of-raw-digest",
+          "construction": "payload || salt || domain",
+          "domain_hex": "42544342763121",
+          "inner_rounds": 4,
+          "outer_rounds": 64,
+          "payload_bytes": 32,
+          "salt_bytes": 16
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "sha256d-collision"
+      },
+      {
+        "case_id": "31796efa1741bfd57d934010051419029c1d74ff32d98b0816611f1a54de5494",
+        "instance": {
+          "salt_hex": "e5828b3a82ef0abb1806b2d76eb4f102"
+        },
+        "parameters": {
+          "bits": 256,
+          "comparison": "most-significant-bits-of-raw-digest",
+          "construction": "payload || salt || domain",
+          "domain_hex": "42544342763121",
+          "inner_rounds": 4,
+          "outer_rounds": 64,
+          "payload_bytes": 32,
+          "salt_bytes": 16
+        },
+        "schema": "btcbench-challenge-v1",
+        "track": "sha256d-collision"
+      }
+    ],
+    "created_at": "2026-11-30T15:14:19.118322+00:00",
+    "generation": "Fresh random salt; reduced inner rounds deliberately ignore payload word W7.",
+    "name": "structural-positive-control",
+    "repeats": 5,
+    "schema": "btcbench-suite-v1",
+    "suite_id": "a7af7e82ddfe7169932b294c28cd991ba173b1c7895a31ad2970bc970787acde"
+  },
+  "trial_plan": [
+    {
+      "case_id": "20e40a2f29e13e0b6ca3cf0f4a5c9ead912cfdfd2b717962090490846a389d37",
+      "solver": "early-round-structure"
+    },
+    {
+      "case_id": "ab89dc006f68825f84c78691803301c817cdef009a9d5b7ae3d075a9b97b8fac",
+      "solver": "early-round-structure"
+    },
+    {
+      "case_id": "eecc720bf2dd8c4e72069d535bbf2cb6b552ab6b87d594179f12c3dc486aa44a",
+      "solver": "early-round-structure"
+    },
+    {
+      "case_id": "08898a6f2c0d74e0bb221376e777de15ca9712e1d86c645f218ac32ea726b6de",
+      "solver": "early-round-structure"
+    },
+    {
+      "case_id": "31796efa1741bfd57d934010051419029c1d74ff32d98b0816611f1a54de5494",
+      "solver": "early-round-structure"
+    }
+  ]
+}

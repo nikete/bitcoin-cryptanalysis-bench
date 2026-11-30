@@ -1,0 +1,69 @@
+{
+  "candidate_sha256": "9b8d828944eca93f89bb59385c7120a92fc0ffeed84e03cee75dc05698ac658e",
+  "confirmation": {
+    "cells": [
+      {
+        "candidate_par2": 0.04348049470004298,
+        "candidate_solved": 10,
+        "cases": 10,
+        "incumbent_par2": 6.0,
+        "incumbent_solved": 0,
+        "parameters": {
+          "bits": 256,
+          "comparison": "most-significant-bits-of-raw-digest",
+          "construction": "payload || salt || domain",
+          "domain_hex": "42544342763121",
+          "inner_rounds": 4,
+          "outer_rounds": 64,
+          "payload_bytes": 32,
+          "salt_bytes": 16,
+          "track": "sha256d-collision"
+        },
+        "speedup": 137.99291018632474
+      }
+    ],
+    "interpretation": "Adaptive local screening, not a calibrated significance claim or proof of generalization",
+    "more_solved": true,
+    "paired_bootstrap_lower": 119.43387007933481,
+    "passes": true,
+    "reason": "more verified solutions without cell regression",
+    "speedup": 137.99291018632474
+  },
+  "decision": "keep",
+  "development": {
+    "cells": [
+      {
+        "candidate_par2": 0.05357171240011667,
+        "candidate_solved": 5,
+        "cases": 5,
+        "incumbent_par2": 6.0,
+        "incumbent_solved": 0,
+        "parameters": {
+          "bits": 256,
+          "comparison": "most-significant-bits-of-raw-digest",
+          "construction": "payload || salt || domain",
+          "domain_hex": "42544342763121",
+          "inner_rounds": 4,
+          "outer_rounds": 64,
+          "payload_bytes": 32,
+          "salt_bytes": 16,
+          "track": "sha256d-collision"
+        },
+        "speedup": 111.9994066119666
+      }
+    ],
+    "interpretation": "Adaptive local screening, not a calibrated significance claim or proof of generalization",
+    "more_solved": true,
+    "paired_bootstrap_lower": 89.97379369294697,
+    "passes": true,
+    "reason": "more verified solutions without cell regression",
+    "speedup": 111.99940661196659
+  },
+  "elapsed_seconds": 3.765206471000056,
+  "hypothesis": "Positive control: varying untouched W7 gives a full inner collision at four rounds, preserved by the full outer SHA-256",
+  "incumbent_sha256": "c2fd00b4520bc501029e666ad177ec8d30de65acf95510209310b5e3cb6674a1",
+  "kind": "trial_finished",
+  "proposal_seconds": 0.0,
+  "reason": "Passed development and fresh paired confirmation",
+  "trial": "0001"
+}

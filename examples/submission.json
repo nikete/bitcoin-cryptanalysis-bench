@@ -1,0 +1,19 @@
+{
+  "name": "replace-with-solver-name",
+  "authors": ["replace-with-author-or-agent"],
+  "kind": "external",
+  "source_commit": "replace-with-exact-commit",
+  "algorithm": "Describe the algorithm, assumptions, and relevant known work.",
+  "dependencies": [],
+  "preprocessing": {
+    "wall_seconds": 0,
+    "cpu_core_hours": 0,
+    "gpu_hours": 0,
+    "table_bytes": 0,
+    "training_compute": "none",
+    "discovery_compute": "Fill in experiment/model/tool costs used to find this implementation.",
+    "amortization": "No preprocessing; replace if used."
+  },
+  "hardware": {"cpu": "record CPU", "gpu": "none", "threads": 1},
+  "claims": "Unreviewed until independently rerun on fresh cases."
+}

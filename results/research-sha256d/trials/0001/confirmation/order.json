@@ -1,0 +1,72 @@
+[
+  {
+    "case_id": "28759400f70ccd5b31348257a9d579c1c9db59bdf8f253cfd11f2caf6f6fa890",
+    "order": [
+      "candidate",
+      "incumbent"
+    ]
+  },
+  {
+    "case_id": "6398962ee5de7ee7044520fb202345c857707d9995e2a27aa3ad9a89725ae42b",
+    "order": [
+      "incumbent",
+      "candidate"
+    ]
+  },
+  {
+    "case_id": "0c4c88371b8f277cc69e47ec5447852e6a5f982ab9f63b596a6223867d9be28e",
+    "order": [
+      "candidate",
+      "incumbent"
+    ]
+  },
+  {
+    "case_id": "f2f2289c96cff4f1b62b1b2529193b1ebbac57b9e9878ec40beccd9db7257001",
+    "order": [
+      "incumbent",
+      "candidate"
+    ]
+  },
+  {
+    "case_id": "097d48abb5cbefe2b51d7e93a07baece7167d6651dd8318d181c749055b7032e",
+    "order": [
+      "candidate",
+      "incumbent"
+    ]
+  },
+  {
+    "case_id": "a6ada67d9d56067808e39a514f5cb3ff85e74e4865fa60fe4db09b24499e125b",
+    "order": [
+      "incumbent",
+      "candidate"
+    ]
+  },
+  {
+    "case_id": "a0803c6823b1a58ad9f3a8f46c937a8aca052f2f3a144a44ec6a38548e9952b5",
+    "order": [
+      "candidate",
+      "incumbent"
+    ]
+  },
+  {
+    "case_id": "ec47f88019942d6c5a811f2e70e108d550c409528591c831fa80a44c817df003",
+    "order": [
+      "incumbent",
+      "candidate"
+    ]
+  },
+  {
+    "case_id": "a6252d099b8a3635894e981336ff31d212f07c87f1a0edcf9f373eb80d92bd38",
+    "order": [
+      "candidate",
+      "incumbent"
+    ]
+  },
+  {
+    "case_id": "8497ecc28888652f6a5d99d1ffc8ee317671e3028f0fd2777aa7e795cfca4b3c",
+    "order": [
+      "incumbent",
+      "candidate"
+    ]
+  }
+]

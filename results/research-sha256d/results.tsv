@@ -1,0 +1,2 @@
+trial	candidate	decision	development_speedup	confirmation_speedup	seconds	hypothesis	reason
+0001	9b8d828944eca93f89bb59385c7120a92fc0ffeed84e03cee75dc05698ac658e	keep	111.99940661196659	137.99291018632474	3.765206471000056	Positive control: varying untouched W7 gives a full inner collision at four rounds, preserved by the full outer SHA-256	Passed development and fresh paired confirmation

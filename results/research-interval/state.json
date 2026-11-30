@@ -1,0 +1,194 @@
+{
+  "experiments_finished": 3,
+  "experiments_started": 3,
+  "incumbent_path": "/workspace/scratch/938393e20335/bitcoin-cryptanalysis-bench/results/research-interval/candidates/516cfcd9bc3c9a031641b8fc577e3209b1301bc464e7c9b599324adc58655f72.py",
+  "incumbent_sha256": "516cfcd9bc3c9a031641b8fc577e3209b1301bc464e7c9b599324adc58655f72",
+  "kept": 1,
+  "pending": [],
+  "recent": [
+    {
+      "candidate_sha256": "516cfcd9bc3c9a031641b8fc577e3209b1301bc464e7c9b599324adc58655f72",
+      "confirmation": {
+        "cells": [
+          {
+            "candidate_par2": 0.06629008179997982,
+            "candidate_solved": 10,
+            "cases": 10,
+            "incumbent_par2": 0.07612621690004744,
+            "incumbent_solved": 10,
+            "parameters": {
+              "bits": 16,
+              "curve": "secp256k1",
+              "interval_width": 65536,
+              "track": "ecdlp-interval"
+            },
+            "speedup": 1.1483801925263368
+          },
+          {
+            "candidate_par2": 0.06600237510001535,
+            "candidate_solved": 10,
+            "cases": 10,
+            "incumbent_par2": 0.11660226439998951,
+            "incumbent_solved": 10,
+            "parameters": {
+              "bits": 20,
+              "curve": "secp256k1",
+              "interval_width": 1048576,
+              "track": "ecdlp-interval"
+            },
+            "speedup": 1.7666374009010837
+          },
+          {
+            "candidate_par2": 0.12168023880003602,
+            "candidate_solved": 10,
+            "cases": 10,
+            "incumbent_par2": 0.18123142219997135,
+            "incumbent_solved": 10,
+            "parameters": {
+              "bits": 24,
+              "curve": "secp256k1",
+              "interval_width": 16777216,
+              "track": "ecdlp-interval"
+            },
+            "speedup": 1.4894071871259156
+          }
+        ],
+        "interpretation": "Adaptive local screening, not a calibrated significance claim or proof of generalization",
+        "more_solved": false,
+        "paired_bootstrap_lower": 1.3769730246309935,
+        "passes": true,
+        "reason": "measured speedup passed all exploratory gates",
+        "speedup": 1.4457133329128597
+      },
+      "decision": "keep",
+      "development": {
+        "cells": [
+          {
+            "candidate_par2": 0.07576130000006742,
+            "candidate_solved": 5,
+            "cases": 5,
+            "incumbent_par2": 0.0765320655999858,
+            "incumbent_solved": 5,
+            "parameters": {
+              "bits": 16,
+              "curve": "secp256k1",
+              "interval_width": 65536,
+              "track": "ecdlp-interval"
+            },
+            "speedup": 1.0101736057844533
+          },
+          {
+            "candidate_par2": 0.06578207279999333,
+            "candidate_solved": 5,
+            "cases": 5,
+            "incumbent_par2": 0.11579147080010443,
+            "incumbent_solved": 5,
+            "parameters": {
+              "bits": 20,
+              "curve": "secp256k1",
+              "interval_width": 1048576,
+              "track": "ecdlp-interval"
+            },
+            "speedup": 1.7602283703063273
+          },
+          {
+            "candidate_par2": 0.11615952340007425,
+            "candidate_solved": 5,
+            "cases": 5,
+            "incumbent_par2": 0.18602595299989844,
+            "incumbent_solved": 5,
+            "parameters": {
+              "bits": 24,
+              "curve": "secp256k1",
+              "interval_width": 16777216,
+              "track": "ecdlp-interval"
+            },
+            "speedup": 1.6014696647746363
+          }
+        ],
+        "interpretation": "Adaptive local screening, not a calibrated significance claim or proof of generalization",
+        "more_solved": false,
+        "paired_bootstrap_lower": 1.2714224356765722,
+        "passes": true,
+        "reason": "measured speedup passed all exploratory gates",
+        "speedup": 1.4174070328886612
+      },
+      "elapsed_seconds": 12.12014758999976,
+      "hypothesis": "Use Jacobian BSGS and batch inversions to reduce field-inversion cost while retaining square-root work",
+      "reason": "Passed development and fresh paired confirmation",
+      "trial": "0001"
+    },
+    {
+      "candidate_sha256": "516cfcd9bc3c9a031641b8fc577e3209b1301bc464e7c9b599324adc58655f72",
+      "confirmation": null,
+      "decision": "duplicate",
+      "development": null,
+      "elapsed_seconds": 4.185399984635296e-05,
+      "hypothesis": "Use Jacobian BSGS and batch inversions to reduce field-inversion cost while retaining square-root work",
+      "reason": "Source already evaluated or is the incumbent; no timing lottery",
+      "trial": "0002"
+    },
+    {
+      "candidate_sha256": "b477c0b2954124d7168d71a7e732ce92fdf03f0c549add1b957430340350383f",
+      "confirmation": null,
+      "decision": "discard",
+      "development": {
+        "cells": [
+          {
+            "candidate_par2": 6.0,
+            "candidate_solved": 0,
+            "cases": 5,
+            "incumbent_par2": 0.06620404080003936,
+            "incumbent_solved": 5,
+            "parameters": {
+              "bits": 16,
+              "curve": "secp256k1",
+              "interval_width": 65536,
+              "track": "ecdlp-interval"
+            },
+            "speedup": 0.011034006800006562
+          },
+          {
+            "candidate_par2": 6.0,
+            "candidate_solved": 0,
+            "cases": 5,
+            "incumbent_par2": 0.0758369625998057,
+            "incumbent_solved": 5,
+            "parameters": {
+              "bits": 20,
+              "curve": "secp256k1",
+              "interval_width": 1048576,
+              "track": "ecdlp-interval"
+            },
+            "speedup": 0.012639493766634284
+          },
+          {
+            "candidate_par2": 6.0,
+            "candidate_solved": 0,
+            "cases": 5,
+            "incumbent_par2": 0.11629988600006982,
+            "incumbent_solved": 5,
+            "parameters": {
+              "bits": 24,
+              "curve": "secp256k1",
+              "interval_width": 16777216,
+              "track": "ecdlp-interval"
+            },
+            "speedup": 0.01938331433334497
+          }
+        ],
+        "interpretation": "Adaptive local screening, not a calibrated significance claim or proof of generalization",
+        "more_solved": false,
+        "paired_bootstrap_lower": 0.013262935827130706,
+        "passes": false,
+        "reason": "candidate solved fewer cases in a parameter cell; candidate exceeded the per-cell PAR2 regression limit; aggregate speedup is below the minimum; paired bootstrap lower bound does not exceed 1",
+        "speedup": 0.013930402191067559
+      },
+      "elapsed_seconds": 2.2829184029997123,
+      "hypothesis": "Negative control: returning no witness must be rejected even when the process exits quickly",
+      "reason": "Development: candidate solved fewer cases in a parameter cell; candidate exceeded the per-cell PAR2 regression limit; aggregate speedup is below the minimum; paired bootstrap lower bound does not exceed 1",
+      "trial": "0003"
+    }
+  ],
+  "schema": "btcbench-research-v1"
+}
