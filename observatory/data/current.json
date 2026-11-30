@@ -196,10 +196,8 @@
   },
   "observation_count": 5934,
   "observations_file": "observations.json.gz",
-  "observations_sha256": "5dd316c9b5838d00958ac15edd3f3588be0284f3660e4b68406885e04da4f55c",
-  "refresh_changes": {
-    "added": 5934
-  },
+  "observations_sha256": "4d2a6f4389e1ae6dd5c5800fc7d4c1cf9186f0e468ccabec4fbdede12e64d970",
+  "refresh_changes": {},
   "schema": "btc-observatory-ledger-v1",
   "sources": [
     {
@@ -208,8 +206,8 @@
       "bytes": 52945239,
       "complete": true,
       "etag": "\"5d63f9b48694bd77b04b2b0eaad8fdde\"",
-      "fetched_at": "2026-11-30T22:24:38.004783Z",
-      "last_successful_at": "2026-11-30T22:24:38.004783Z",
+      "fetched_at": "2026-11-30T22:49:13.543381Z",
+      "last_successful_at": "2026-11-30T22:49:13.543381Z",
       "normalizer_version": "yukon-observations-v1",
       "observation_count": 4096,
       "project": "ecdsafail",
@@ -225,8 +223,8 @@
       "bytes": 12637012,
       "complete": true,
       "etag": "\"742346ce5b7beee417d2826e254f8840\"",
-      "fetched_at": "2026-11-30T22:24:38.006185Z",
-      "last_successful_at": "2026-11-30T22:24:38.006185Z",
+      "fetched_at": "2026-11-30T22:49:13.544318Z",
+      "last_successful_at": "2026-11-30T22:49:13.544318Z",
       "normalizer_version": "yukon-observations-v1",
       "observation_count": 1530,
       "project": "hashsmash",
@@ -242,8 +240,8 @@
       "bytes": 13275307,
       "complete": true,
       "etag": "\"6a27e44759255dff3165e1ad00a6b548\"",
-      "fetched_at": "2026-11-30T22:24:38.005422Z",
-      "last_successful_at": "2026-11-30T22:24:38.005422Z",
+      "fetched_at": "2026-11-30T22:49:13.543951Z",
+      "last_successful_at": "2026-11-30T22:49:13.543951Z",
       "normalizer_version": "yukon-observations-v1",
       "observation_count": 308,
       "project": "curvesmash",
@@ -258,10 +256,10 @@
       "bytes": 884808,
       "complete": true,
       "etag": null,
-      "fetched_at": "2026-11-30T22:24:31.269079Z",
-      "last_successful_at": "2026-11-30T22:24:31.269079Z",
-      "raw_path": "raw/171651abcf43d5c514fad4d58ca1386f0183fd020b51bfe76dd5fac2104272b6.json.gz",
-      "raw_sha256": "171651abcf43d5c514fad4d58ca1386f0183fd020b51bfe76dd5fac2104272b6",
+      "fetched_at": "2026-11-30T22:49:10.869796Z",
+      "last_successful_at": "2026-11-30T22:49:10.869796Z",
+      "raw_path": "raw/b80245491e0d26aab7316d9b5b2bec9fe842c93cc08904d1d76242dd46f797b4.json.gz",
+      "raw_sha256": "b80245491e0d26aab7316d9b5b2bec9fe842c93cc08904d1d76242dd46f797b4",
       "source_id": "yukon:catalog",
       "success": true
     }
@@ -272,5 +270,5 @@
     "ai-qualified": 1825,
     "evaluated": 3384
   },
-  "updated_at": "2026-11-30T22:31:48.272887+00:00"
+  "updated_at": "2026-11-30T22:49:19.432226+00:00"
 }
