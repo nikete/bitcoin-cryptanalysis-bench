@@ -1,6 +1,10 @@
 # Contributing
 
-Humans and coding agents use the same standard: a precise problem, reviewable code, valid witnesses, and a reproducible comparison.
+Contribute to the observatory, an upstream-to-local transfer, or the execution lab. Humans and coding agents use the same standard: attributed evidence, precise tasks, reviewable code and reproducible comparisons.
+
+## Observatory and transfer contributions
+
+Follow the [refresh guide](docs/OBSERVATORY.md) and [transfer policy](docs/TRANSFER_POLICY.md). Adapter PRs include primary-source contracts and fixtures for identity, revisions, incomplete fetches and evidence classification. Scenario PRs state units, budget, cohort and sensitivity assumptions; keep exploratory and human-accepted views distinct. Run `python -m observatory check` after regeneration. Imported code needs an immutable source, per-file license/NOTICE, adapter explanation and its own fresh verified benchmark report. The scheduled metadata refresh cannot authorize code imports or local leaderboard promotion.
 
 ## Solver PR checklist
 

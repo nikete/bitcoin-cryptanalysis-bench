@@ -1,0 +1,276 @@
+{
+  "as_of": "2026-11-30",
+  "challenges": [
+    {
+      "active_evaluation_id": null,
+      "admission": null,
+      "benchmark_id": "1ffb695a-309b-46b6-a728-2f97d8c7be74",
+      "created_at": "2026-05-30T07:15:47.511000Z",
+      "current_cohort_ids": [
+        "ecdsafail:36b91acc044926a252ed8a56"
+      ],
+      "mode": "scalar",
+      "objectives": null,
+      "opened_at": "2026-05-30T07:19:21.482000Z",
+      "pareto_policies": null,
+      "project": "ecdsafail",
+      "repository": "https://github.com/Layr-Labs/ecdsafail-challenge",
+      "source_ref": "b4f4db0a76538e25851b771a727bc2b4d2b5919d",
+      "source_url": "https://api.yukon.org/api/benchmarks/1ffb695a-309b-46b6-a728-2f97d8c7be74/submissions",
+      "status": "open",
+      "track": "point-add",
+      "warnings": [
+        "Legacy API exposes no evaluator version: historical circuit scores may cross contract changes."
+      ]
+    },
+    {
+      "active_evaluation_id": "2db94367-9efe-4520-a4fb-d78d67df96a0",
+      "admission": {
+        "acceptedRoundCounts": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      },
+      "benchmark_id": "29c9499d-9f4d-47e6-b99f-c8424cc534a5",
+      "created_at": "2026-10-12T05:41:57.730000Z",
+      "current_cohort_ids": [
+        "hashsmash:08ba561e3965593ab661f762",
+        "hashsmash:0cd6e768546743630837b13f",
+        "hashsmash:0f66425e168b0e04854995f4",
+        "hashsmash:130e4c21429f959c28dfe3a3",
+        "hashsmash:189ba91d1403a2a0fc33df57",
+        "hashsmash:19487d4ebba0842246cb4365",
+        "hashsmash:21d96549ffff5f7383c443ee",
+        "hashsmash:27bd138ab957f6da32df8457",
+        "hashsmash:2c80d74cb5a852f302bca3a3",
+        "hashsmash:36b56766536df29e1bc82f0a",
+        "hashsmash:38001a442ed5d63e0d95ecbc",
+        "hashsmash:3ec44ad89bf0965a8c0ae775",
+        "hashsmash:41d4d7cf4df4b50dc17a5a3c",
+        "hashsmash:51ea86c20951630c46793286",
+        "hashsmash:5592ead8a9baaf40cdd89741",
+        "hashsmash:5706cd627cc0dda6d4247666",
+        "hashsmash:5d5a5d7bb427a53f8302d853",
+        "hashsmash:60be96f6c05cfb58d53c3e80",
+        "hashsmash:62a3e061d21c8f6a0935ae9a",
+        "hashsmash:6702bfc9f2d5fcfe4147546f",
+        "hashsmash:6717fa8e9a558a8d2a8f26b8",
+        "hashsmash:69554543f9ea2caf525297b1",
+        "hashsmash:6cc1b48124e4bb20ed6fa2dc",
+        "hashsmash:761d8449edba9067323fdb81",
+        "hashsmash:7a2c2c752f56bd49a35634e0",
+        "hashsmash:7c20a9dabcaac9552b1dcf50",
+        "hashsmash:7e4bd9491eeed53611072fbf",
+        "hashsmash:891fb5b07788dbfc5456b4f2",
+        "hashsmash:8955498c26a3f7684987e8fc",
+        "hashsmash:8e511b0739eb7cdcef4c659c",
+        "hashsmash:961494f5d9ee53a44124823b",
+        "hashsmash:9650e704dd07fe8a4b6624cb",
+        "hashsmash:9b44ea0b24e3114da82ae669",
+        "hashsmash:a3aef1392d9bdbcd6abd1d7e",
+        "hashsmash:a74fc506e8b1df8b6ed64e1e",
+        "hashsmash:bdd4a260955c3e92a3f885a3",
+        "hashsmash:c5ca13a2cb5e5f6fad0e1abb",
+        "hashsmash:c827b92f1a050437731edda8",
+        "hashsmash:c9d1dbfbca4b4b96c244b689",
+        "hashsmash:ccaca448e941df500b5cb55c",
+        "hashsmash:cd01458bfa65cd9327d7364a",
+        "hashsmash:cd3100b3cf87e606642ecce7",
+        "hashsmash:d073fc9c95ba885437972974",
+        "hashsmash:d22285083e387c1dc33389a5",
+        "hashsmash:d4aa8f8aa168d35308e4e9b1",
+        "hashsmash:db6f9cc86855e0656c978c56",
+        "hashsmash:ec6f108c8ed121c713236749",
+        "hashsmash:edd7f0815015ab2fb674f410",
+        "hashsmash:f50827e3b42daee6e5ab35a5",
+        "hashsmash:fc4f3735b86f9b45d6c28458",
+        "hashsmash:fce1aa7947d8d913622e0bea",
+        "hashsmash:fce227632edb761428f8a74e",
+        "hashsmash:fdb991fa54206ec131293ad3"
+      ],
+      "mode": "pareto",
+      "objectives": [
+        {
+          "direction": "+",
+          "name": "rounds"
+        },
+        {
+          "direction": "-",
+          "name": "normalizedTimeMemoryLog2"
+        }
+      ],
+      "opened_at": "2026-10-12T05:43:11.133000Z",
+      "pareto_policies": {
+        "scoring": {
+          "definitionSha256": "65f6bd3eb8260395d5a9520ebe14be10f68efba6bf4625d9cebef2221b832c2d",
+          "id": "hashsmash-scalar-tm-v1",
+          "objectives": [
+            {
+              "direction": "+",
+              "name": "rounds"
+            },
+            {
+              "direction": "-",
+              "name": "normalizedTimeMemoryLog2"
+            }
+          ],
+          "scoreMetric": "normalizedTimeMemoryLog2",
+          "sourceCostModelId": "collision-frontier-v5",
+          "timeUnit": "target-compressions"
+        },
+        "validity": {
+          "id": "paired-lanes-v1",
+          "lane": "exploratory"
+        }
+      },
+      "project": "hashsmash",
+      "repository": "https://github.com/Layr-Labs/hash-smash-pareto",
+      "source_ref": "4ae50b1f4dcc5e0504430e5ba47077b4657575e8",
+      "source_url": "https://api.yukon.org/api/benchmarks/29c9499d-9f4d-47e6-b99f-c8424cc534a5/submissions",
+      "status": "open",
+      "track": "sha256",
+      "warnings": []
+    },
+    {
+      "active_evaluation_id": "bd4f67ae-5823-4e11-bf53-fb1674002a2a",
+      "admission": null,
+      "benchmark_id": "3cd7f30b-4288-4174-b09e-666853c0ca14",
+      "created_at": "2026-10-22T00:07:26.616000Z",
+      "current_cohort_ids": [
+        "curvesmash:cda0301c369ef57a81531c89"
+      ],
+      "mode": "pareto",
+      "objectives": [
+        {
+          "direction": "-",
+          "name": "time_log2"
+        }
+      ],
+      "opened_at": "2026-10-22T00:10:09.653000Z",
+      "pareto_policies": {
+        "scoring": {
+          "version": "classical-group-work-v2"
+        },
+        "validity": {
+          "version": "exploratory-single-review-v1"
+        }
+      },
+      "project": "curvesmash",
+      "repository": "https://github.com/Layr-Labs/curvesma.sh",
+      "source_ref": "8e5f4857888ddefd6fdf646419484abfdb07a651",
+      "source_url": "https://api.yukon.org/api/benchmarks/3cd7f30b-4288-4174-b09e-666853c0ca14/submissions",
+      "status": "open",
+      "track": "secp256k1-ecdlp",
+      "warnings": []
+    }
+  ],
+  "errors": [],
+  "evidence_counts": {
+    "ai-reviewed-analytic-claim": 1825,
+    "executed-circuit-evaluator": 4096,
+    "human-reviewed-analytic-claim": 13
+  },
+  "observation_count": 5934,
+  "observations_file": "observations.json.gz",
+  "observations_sha256": "5dd316c9b5838d00958ac15edd3f3588be0284f3660e4b68406885e04da4f55c",
+  "refresh_changes": {
+    "added": 5934
+  },
+  "schema": "btc-observatory-ledger-v1",
+  "sources": [
+    {
+      "api_url": "https://api.yukon.org/api/benchmarks/1ffb695a-309b-46b6-a728-2f97d8c7be74/submissions",
+      "benchmark_id": "1ffb695a-309b-46b6-a728-2f97d8c7be74",
+      "bytes": 52945239,
+      "complete": true,
+      "etag": "\"5d63f9b48694bd77b04b2b0eaad8fdde\"",
+      "fetched_at": "2026-11-30T22:24:38.004783Z",
+      "last_successful_at": "2026-11-30T22:24:38.004783Z",
+      "normalizer_version": "yukon-observations-v1",
+      "observation_count": 4096,
+      "project": "ecdsafail",
+      "raw_path": "raw/5d63f9b48694bd77b04b2b0eaad8fdde96cdc766a9b67f3fc84bb1fb8d963eff.json.gz",
+      "raw_sha256": "5d63f9b48694bd77b04b2b0eaad8fdde96cdc766a9b67f3fc84bb1fb8d963eff",
+      "source_id": "yukon:1ffb695a-309b-46b6-a728-2f97d8c7be74",
+      "submission_count": 4596,
+      "success": true
+    },
+    {
+      "api_url": "https://api.yukon.org/api/benchmarks/29c9499d-9f4d-47e6-b99f-c8424cc534a5/submissions",
+      "benchmark_id": "29c9499d-9f4d-47e6-b99f-c8424cc534a5",
+      "bytes": 12637012,
+      "complete": true,
+      "etag": "\"742346ce5b7beee417d2826e254f8840\"",
+      "fetched_at": "2026-11-30T22:24:38.006185Z",
+      "last_successful_at": "2026-11-30T22:24:38.006185Z",
+      "normalizer_version": "yukon-observations-v1",
+      "observation_count": 1530,
+      "project": "hashsmash",
+      "raw_path": "raw/742346ce5b7beee417d2826e254f8840bf4102a8d34a218b4ab9ca23c969719b.json.gz",
+      "raw_sha256": "742346ce5b7beee417d2826e254f8840bf4102a8d34a218b4ab9ca23c969719b",
+      "source_id": "yukon:29c9499d-9f4d-47e6-b99f-c8424cc534a5",
+      "submission_count": 847,
+      "success": true
+    },
+    {
+      "api_url": "https://api.yukon.org/api/benchmarks/3cd7f30b-4288-4174-b09e-666853c0ca14/submissions",
+      "benchmark_id": "3cd7f30b-4288-4174-b09e-666853c0ca14",
+      "bytes": 13275307,
+      "complete": true,
+      "etag": "\"6a27e44759255dff3165e1ad00a6b548\"",
+      "fetched_at": "2026-11-30T22:24:38.005422Z",
+      "last_successful_at": "2026-11-30T22:24:38.005422Z",
+      "normalizer_version": "yukon-observations-v1",
+      "observation_count": 308,
+      "project": "curvesmash",
+      "raw_path": "raw/6a27e44759255dff3165e1ad00a6b54850ca95cd5e80d77c8514e3e6a7eba0da.json.gz",
+      "raw_sha256": "6a27e44759255dff3165e1ad00a6b54850ca95cd5e80d77c8514e3e6a7eba0da",
+      "source_id": "yukon:3cd7f30b-4288-4174-b09e-666853c0ca14",
+      "submission_count": 1021,
+      "success": true
+    },
+    {
+      "api_url": "https://api.yukon.org/api/benchmarks",
+      "bytes": 884808,
+      "complete": true,
+      "etag": null,
+      "fetched_at": "2026-11-30T22:24:31.269079Z",
+      "last_successful_at": "2026-11-30T22:24:31.269079Z",
+      "raw_path": "raw/171651abcf43d5c514fad4d58ca1386f0183fd020b51bfe76dd5fac2104272b6.json.gz",
+      "raw_sha256": "171651abcf43d5c514fad4d58ca1386f0183fd020b51bfe76dd5fac2104272b6",
+      "source_id": "yukon:catalog",
+      "success": true
+    }
+  ],
+  "status": "complete",
+  "status_counts": {
+    "accepted": 725,
+    "ai-qualified": 1825,
+    "evaluated": 3384
+  },
+  "updated_at": "2026-11-30T22:31:48.272887+00:00"
+}

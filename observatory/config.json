@@ -1,0 +1,192 @@
+{
+  "schema": "btc-observatory-config-v1",
+  "description": "Complementary aggregator; exact evidence cohorts, explicit conditional milestones, no universal Bitcoin break date.",
+  "sources": [
+    {
+      "adapter": "yukon",
+      "enabled": true,
+      "base_url": "https://api.yukon.org",
+      "targets": [
+        {
+          "benchmark_id": "1ffb695a-309b-46b6-a728-2f97d8c7be74",
+          "project": "ecdsafail"
+        },
+        {
+          "benchmark_id": "3cd7f30b-4288-4174-b09e-666853c0ca14",
+          "project": "curvesmash"
+        },
+        {
+          "benchmark_id": "29c9499d-9f4d-47e6-b99f-c8424cc534a5",
+          "project": "hashsmash"
+        }
+      ],
+      "include_rejected": true,
+      "timeout_seconds": 60,
+      "max_bytes": 134217728
+    }
+  ],
+  "forecast_policy": {
+    "window_years": 0.24641163062896568,
+    "horizon_years": 10000,
+    "plot_years": 10000,
+    "grid_points": 181,
+    "bootstrap_draws": 1000,
+    "bootstrap_block_intervals": 3,
+    "min_bootstrap_intervals": 6,
+    "band_level": 0.9,
+    "seed": 20261130,
+    "min_validation_predictions": 3,
+    "as_of_plateau": true,
+    "sensitivity_windows_years": [
+      0.08213721020965523,
+      0.24641163062896568,
+      0.49282326125793136,
+      null
+    ]
+  },
+  "views": [
+    {
+      "view_id": "secp_ai",
+      "title": "secp256k1: published reviewed bounds",
+      "short_title": "Full-size secp256k1 · exploratory claims",
+      "series_id": "curvesmash:secp256k1-ecdlp:time-log2",
+      "project": "curvesmash",
+      "evidence_filter": "published",
+      "baseline_value": 128,
+      "scenario_threshold": 80,
+      "threshold_label": "Full-size ECDLP at 2^80 target-group operations",
+      "threshold_kind": "production-parameter-computational-budget",
+      "claim_scope": "Upstream analytical claims, including AI-qualified submissions; no full-size DLP execution. The budget is an explicit research milestone, not a practical attack-resource estimate.",
+      "challenge_markers": [],
+      "benchmark_id": "3cd7f30b-4288-4174-b09e-666853c0ca14"
+    },
+    {
+      "view_id": "secp_human",
+      "title": "secp256k1: human-accepted bounds",
+      "short_title": "Full-size secp256k1 · human accepted",
+      "series_id": "curvesmash:secp256k1-ecdlp:time-log2",
+      "project": "curvesmash",
+      "evidence_filter": "human",
+      "baseline_value": 128,
+      "scenario_threshold": 80,
+      "threshold_label": "Full-size ECDLP at 2^80 target-group operations",
+      "threshold_kind": "production-parameter-computational-budget",
+      "claim_scope": "Only human-accepted claims under the selected current evaluator; older policies remain context, not pooled training data.",
+      "challenge_markers": [],
+      "benchmark_id": "3cd7f30b-4288-4174-b09e-666853c0ca14"
+    },
+    {
+      "view_id": "hash_cost_ai",
+      "title": "SHA-256 at 39 rounds: published cost bounds",
+      "short_title": "39-round SHA-256 · exploratory claims",
+      "series_id": "hashsmash:sha256:r39:normalized-time-memory-log2",
+      "project": "hashsmash",
+      "evidence_filter": "published",
+      "baseline_value": 128,
+      "scenario_threshold": 80,
+      "threshold_label": "39-round collision at normalized time-memory cost 2^80",
+      "threshold_kind": "reduced-primitive-cost-milestone",
+      "claim_scope": "A reduced-round collision cost milestone. This is neither full-round SHA-256 nor a preimage/PoW attack. Normalized cost includes the upstream memory penalty.",
+      "challenge_markers": [],
+      "benchmark_id": "29c9499d-9f4d-47e6-b99f-c8424cc534a5"
+    },
+    {
+      "view_id": "hash_cost_human",
+      "title": "SHA-256 at 39 rounds: human-accepted bounds",
+      "short_title": "39-round SHA-256 · human accepted",
+      "series_id": "hashsmash:sha256:r39:normalized-time-memory-log2",
+      "project": "hashsmash",
+      "evidence_filter": "human",
+      "baseline_value": 128,
+      "scenario_threshold": 80,
+      "threshold_label": "39-round collision at normalized time-memory cost 2^80",
+      "threshold_kind": "reduced-primitive-cost-milestone",
+      "claim_scope": "Only human-accepted 39-round collision bounds, under one evaluator and target profile.",
+      "challenge_markers": [],
+      "benchmark_id": "29c9499d-9f4d-47e6-b99f-c8424cc534a5"
+    },
+    {
+      "view_id": "hash_rounds_ai",
+      "title": "SHA-256 collision: full rounds under a fixed cost ceiling",
+      "short_title": "64-round collision · cost ceiling 2^100",
+      "series_id": "hashsmash:sha256:rounds",
+      "project": "hashsmash",
+      "evidence_filter": "published",
+      "cost_ceiling_log2": 100,
+      "baseline_value": 0,
+      "scenario_threshold": 64,
+      "threshold_label": "64-round SHA-256 collision with normalized cost at most 2^100",
+      "threshold_kind": "full-primitive-collision-milestone",
+      "claim_scope": "Maximum round count among admitted claims under a fixed time-memory budget. The 2^100 budget is a research ceiling, not a practical machine. A full inner collision lifts to SHA256d only in the same admissible message domain; collision progress is not preimage or PoW progress.",
+      "challenge_markers": [
+        {
+          "label": "Current challenge range starts at 39 rounds",
+          "value": 39
+        }
+      ],
+      "benchmark_id": "29c9499d-9f4d-47e6-b99f-c8424cc534a5"
+    },
+    {
+      "view_id": "hash_rounds_human",
+      "title": "SHA-256 collision rounds: human accepted",
+      "short_title": "64-round collision · human accepted",
+      "series_id": "hashsmash:sha256:rounds",
+      "project": "hashsmash",
+      "evidence_filter": "human",
+      "cost_ceiling_log2": 100,
+      "baseline_value": 0,
+      "scenario_threshold": 64,
+      "threshold_label": "64-round collision with normalized cost at most 2^100",
+      "threshold_kind": "full-primitive-collision-milestone",
+      "claim_scope": "Human-accepted full-output collision claims under the fixed cost ceiling; generic birthday claims above the budget cannot count as full-round progress.",
+      "challenge_markers": [
+        {
+          "label": "Current challenge range starts at 39 rounds",
+          "value": 39
+        }
+      ],
+      "benchmark_id": "29c9499d-9f4d-47e6-b99f-c8424cc534a5"
+    },
+    {
+      "view_id": "quantum",
+      "title": "Quantum point addition: logical resource proxy",
+      "short_title": "Quantum point addition · component proxy",
+      "series_id": "ecdsafail:point-add:log2-qubit-toffoli",
+      "project": "ecdsafail",
+      "evidence_filter": "executed",
+      "baseline_value": 33.324808098357764,
+      "scenario_threshold": 26.575424759098897,
+      "threshold_label": "Point-addition qubits × Toffoli gates at most 100 million",
+      "threshold_kind": "quantum-component-proxy",
+      "claim_scope": "An executed circuit-component score. It excludes full Shor, depth, error correction and physical hardware. Pooling this legacy history assumes evaluator comparability that the API cannot establish.",
+      "challenge_markers": [],
+      "benchmark_id": "1ffb695a-309b-46b6-a728-2f97d8c7be74"
+    },
+    {
+      "view_id": "sha256d_preimage",
+      "title": "Full SHA256d preimage: coverage-limited zero-pace scenario",
+      "short_title": "Full SHA256d preimage · no matching feed",
+      "series_id": "coverage:sha256d-full-preimage:time-log2",
+      "project": "coverage",
+      "evidence_filter": "coverage-gap",
+      "baseline_value": 256,
+      "scenario_threshold": 80,
+      "threshold_label": "256-bit SHA256d preimage at 2^80 classical evaluations",
+      "threshold_kind": "production-primitive-preimage-budget",
+      "claim_scope": "No qualifying full-SHA256d preimage series is supplied by the selected feeds. The generic 2^256 scale and zero observed pace are explicit fallback assumptions, not an exhaustive literature conclusion.",
+      "challenge_markers": [],
+      "coverage_gap": true
+    }
+  ],
+  "assumptions": [
+    "Each clock has a specific mathematical success predicate, evidence tier, evaluator cohort and resource budget.",
+    "2^80 group operations and 2^100 normalized hash cost are research milestones; they do not specify feasible physical attack machines.",
+    "Recent pace is fit to a 90-day record window, with 30-day, 180-day and all-history sensitivity.",
+    "Rate, acceleration and jerk are separate fitted continuation scenarios; higher derivatives can be unstable and fall back to zero when unidentifiable.",
+    "Bootstrap bands condition on the chosen series, model and resampling assumptions; they do not cover structural breakthroughs, retractions, publication selection, changing research effort or model misspecification.",
+    "Curves from different evaluator/cost versions and different evidence levels are not pooled.",
+    "A generic round-64 collision at birthday cost is excluded from round-progress clocks unless it meets the declared fixed cost ceiling.",
+    "Hash collisions, preimages, signatures and quantum circuit components are different predicates and cannot share a universal percent-broken scale.",
+    "Every history is reconstructed from currently valid upstream records; it is not a replay of contemporaneous community beliefs."
+  ]
+}

@@ -1,9 +1,12 @@
-# Research roadmap
+# Observatory and execution-lab roadmap
 
-The eight tracks in the README and the local autoresearch controller are executable. Implementation status is separated from proposed extensions below; experimental outcomes are recorded in [RESEARCH_RESULTS.md](../RESEARCH_RESULTS.md).
+The primary role is to aggregate existing research communities and turn compatible improvements into reproducible experiments. The [observatory](../OBSERVATORY.md), eight local tracks and autoresearch controller are executable; local outcomes are recorded in [RESEARCH_RESULTS.md](../RESEARCH_RESULTS.md).
 
 ## Implemented
 
+- Public Yukon-source ingestion for ECDSA.Fail, CurveSmash and HashSmash, preserving revisions, evidence tiers and evaluator/cost cohorts.
+- Configured conditional rate/acceleration/jerk scenarios, window sensitivity, bootstrap diagnostics, offline rebuilding and scheduled metadata refresh.
+- Attributed derived metrics and transfer opportunities, with reviewed code imports and independently verified local promotion kept separate.
 - Eight classical problem tracks with exact definitions, difficulty ladders, reference solvers and independent witness verification.
 - A general JSON stdio solver interface and a leaderboard grouped by compatible task, suite, limits and execution cohort.
 - `research init/evaluate/status/auto/report`: one-track campaigns, frozen single-file Python candidates, paired development screening, fresh confirmation and recorded promotion decisions.
@@ -19,11 +22,11 @@ These are local experimental tools. Promotion does not independently attest timi
 | Population/archive search and island strategies | One accepted incumbent per campaign; independent directories support parallel local work |
 | Distributed work claims, shared hypotheses and negative-result exchange | No coordination server or shared campaign scheduler |
 | Additional coding-agent integrations | Generic JSON interface, static example and optional Codex CLI adapter supplied; other integrations remain external |
-| Yukon / HashSmash / CurveSmash ecosystem adapters | No adapter or confirmed third-party hosted registration path implemented |
+| Further source adapters and hosted benchmark registration | Read-only upstream ingestion is implemented; additional providers and publishing our benchmark into another hosted service need separate adapters and authorization |
 | Independent public evaluation and automatic leaderboard promotion | Maintainer review and reruns required; no submitter-triggered trusted promotion service |
 | Multi-file/native/GPU campaign candidates | Research v1 freezes one Python file plus pinned reference imports; general benchmark submissions already support other implementations |
 
-See [cryptanalysis prior art](PRIOR_ART_CRYPTO.md) and [autoresearch lineage](AUTORESEARCH_LINEAGE.md) before extending these features. Existing open challenges and evolution frameworks provide useful models; this project's focus is executed classical SHA-256d/ECDLP ladders.
+See [source contracts](OBSERVATORY_SOURCES.md), [transfer policy](TRANSFER_POLICY.md), [cryptanalysis prior art](PRIOR_ART_CRYPTO.md) and [autoresearch lineage](AUTORESEARCH_LINEAGE.md). Next priorities are pinned upstream candidate artifacts, independent revalidation, additional full-SHA256d evidence feeds and versioned arbitrary-message/quantum-component tracks.
 
 ## First solver contributions
 

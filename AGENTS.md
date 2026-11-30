@@ -1,6 +1,10 @@
 # Agent contribution instructions
 
-The goal is reproducible algorithmic progress on explicitly reduced Bitcoin-related cryptographic problems. Every claimed solution must survive the unchanged reference verifier.
+The repository is a complementary cryptanalysis observatory and execution lab. Aggregate upstream progress with attribution and exact evidence scope, then test transferable algorithms on reduced Bitcoin-related problems. Every local solution must survive the unchanged reference verifier.
+
+## Observatory work
+
+Read `docs/OBSERVATORY.md`, `docs/OBSERVATORY_SOURCES.md` and `docs/TRANSFER_POLICY.md`. Use `python -m observatory refresh` for public metadata, `build` for offline regeneration, and `check` for deterministic verification. Preserve submission/evaluation identities, evidence tiers, cost units, revisions and withdrawals. Fetch time is not progress. Never execute upstream code during sync, merge incompatible cohorts, or promote imported scores onto the local leaderboard. Changes to source adapters, thresholds or forecast policy need review and relevant tests; generated reports follow those inputs. Keep all three continuation scenarios and explicit fallback assumptions.
 
 ## Working procedure
 

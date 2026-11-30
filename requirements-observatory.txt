@@ -1,0 +1,3 @@
+# Optional plotting stack, tested together. Aggregation and forecasting are stdlib.
+numpy==2.3.5
+matplotlib==3.10.8
