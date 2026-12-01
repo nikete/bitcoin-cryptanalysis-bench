@@ -2,7 +2,7 @@
 
 **A complementary live aggregator of upstream research, with explicit conditional milestone clocks.**
 
-Data checked: **2026-11-30T22:49:19.432226+00:00**. Scenario anchor: **2026-11-30** (UTC publication-day resolution). Snapshot status: **complete**.
+Data checked: **2026-12-01T16:15:56.276159+00:00**. Scenario anchor: **2026-12-01** (UTC publication-day resolution). Snapshot status: **complete**.
 
 Upstream improvements flow into the observation ledger, compatible frontiers, transfer queue and forecasts. The original projects retain credit and authority over their results. Local benchmark scores require separate execution and verification.
 
@@ -12,13 +12,13 @@ Each row names its own success predicate and budget. A finite crossing is what c
 
 | Series / evidence | Current metric | Rate continuation | Acceleration continuation | Jerk continuation |
 |---|---:|---|---|---|
-| Full-size secp256k1 · exploratory claims · target: Full-size ECDLP at 2^80 target-group operations | 123.036 | 2032-07-30 · 5.66 years | 2027-07-15 · 7.4 months | No finite crossing |
+| Full-size secp256k1 · exploratory claims · target: Full-size ECDLP at 2^80 target-group operations | 123.036 | 2032-11-14 · 5.95 years | 2028-04-07 · 1.35 years | No finite crossing |
 | Full-size secp256k1 · human accepted · target: Full-size ECDLP at 2^80 target-group operations | 128 | No finite crossing | No finite crossing | No finite crossing |
-| 39-round SHA-256 · exploratory claims · target: 39-round collision at normalized time-memory cost 2^80 | 90.7493 | 2026-12-13 · 12.8 days | 2026-12-26 · 25.3 days | No finite crossing |
-| 39-round SHA-256 · human accepted · target: 39-round collision at normalized time-memory cost 2^80 | 94.0866 | 2026-12-22 · 21.4 days | No finite crossing | No finite crossing |
+| 39-round SHA-256 · exploratory claims · target: 39-round collision at normalized time-memory cost 2^80 | 90.671 | 2026-12-14 · 13.0 days | No finite crossing | No finite crossing |
+| 39-round SHA-256 · human accepted · target: 39-round collision at normalized time-memory cost 2^80 | 94.0866 | 2026-12-23 · 22.0 days | No finite crossing | No finite crossing |
 | 64-round collision · cost ceiling 2^100 · target: 64-round SHA-256 collision with normalized cost at most 2^100 | 39 | No finite crossing | No finite crossing | No finite crossing |
 | 64-round collision · human accepted · target: 64-round collision with normalized cost at most 2^100 | 39 | No finite crossing | No finite crossing | No finite crossing |
-| Quantum point addition · component proxy · target: Point-addition qubits × Toffoli gates at most 100 million | 29.722 | 2028-05-04 · 1.43 years | No finite crossing | No finite crossing |
+| Quantum point addition · component proxy · target: Point-addition qubits × Toffoli gates at most 100 million | 29.722 | 2028-05-07 · 1.43 years | No finite crossing | No finite crossing |
 | Full SHA256d preimage · no matching feed · target: 256-bit SHA256d preimage at 2^80 classical evaluations | 256 | No finite crossing | No finite crossing | No finite crossing |
 
 Metric definitions, exact thresholds, 90% conditional bootstrap intervals, source versions, record counts, coefficients and window sensitivity are in [the detailed estimates](docs/observatory/estimates.md).
@@ -45,7 +45,7 @@ This comparison separates exploratory and human-accepted evidence. History-windo
 
 ## What updates automatically
 
-The current archive contains **5,934 observations**. The transfer queue retains **1,889 attributed frontier improvements** across the recorded cohorts. AI claims remain visible; only appropriately qualified evidence receives mathematical transfers.
+The current archive contains **5,937 observations**. The transfer queue retains **1,891 attributed frontier improvements** across the recorded cohorts. AI claims remain visible; only appropriately qualified evidence receives mathematical transfers.
 
 A scheduled GitHub workflow checks the public feeds every six hours and rebuilds these figures. Complete source snapshots supersede earlier statuses, including withdrawals; source failures preserve prior records and show staleness. This workflow never runs upstream solver code.
 
