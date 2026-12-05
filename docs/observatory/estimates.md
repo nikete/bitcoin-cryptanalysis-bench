@@ -1,6 +1,6 @@
 # Detailed conditional estimates
 
-Scenario anchor: **2026-12-04**. [Overview](../../OBSERVATORY.md) · [Assumptions and bootstrap method](../FORECAST_METHOD.md).
+Scenario anchor: **2026-12-05**. [Overview](../../OBSERVATORY.md) · [Assumptions and bootstrap method](../FORECAST_METHOD.md).
 
 Crossing intervals are conditional 90% bootstrap sensitivity intervals, not calibrated security-event probabilities. Infinite upper endpoints retain noncrossing resamples. No interval is reported when the dated increments cannot identify it. Every scenario is still shown, including zero-pace and lower-order fallbacks.
 
@@ -9,46 +9,47 @@ Crossing intervals are conditional 90% bootstrap sensitivity intervals, not cali
 Upstream analytical claims, including AI-qualified submissions; no full-size DLP execution. The budget is an explicit research milestone, not a practical attack-resource estimate.
 
 **Milestone:** Full-size ECDLP at 2^80 target-group operations.
-**Forecast anchor:** 2026-12-04; durations and bootstrap ranges below are measured from this date.
-**Metric:** log2(target-group-operation-equivalents); current **122.835737**; normalization baseline **128**.
-**History:** 35 selected observations, 11 publication days, 11 frontier dates, 11 frontier dates in the fit window.
+**Forecast anchor:** 2026-12-05; durations and bootstrap ranges below are measured from this date.
+**Metric:** log2(target-group-operation-equivalents); current **122.716438**; normalization baseline **128**.
+**History:** 42 selected observations, 12 publication days, 12 frontier dates, 12 frontier dates in the fit window.
 **Cohort:** `curvesmash:cda0301c369ef57a81531c89`. **Evidence:** published.
 
 | Scenario | Effective order | Milestone crossing | 90% bootstrap range from anchor | Noncrossing draws |
 |---|---:|---|---|---:|
-| Current rate | 1 | 2031-03-16 · 4.28 years | 3.12 years — 6.36 years | 0/1000 |
-| Constant acceleration | 2 | 2027-05-24 · 5.6 months | 4.5 months — 1.21 years | 22/1000 |
-| Constant jerk | 3 | No finite crossing | 2.2 months — ∞ | 610/1000 |
+| Current rate | 1 | 2030-07-27 · 3.64 years | 2.02 years — 6.63 years | 0/1000 |
+| Constant acceleration | 2 | 2027-04-20 · 4.4 months | 3.2 months — 1.29 years | 37/1000 |
+| Constant jerk | 3 | 2027-02-06 · 2.1 months | 1.5 months — ∞ | 218/1000 |
 
 Derivatives are in oriented metric units per year, year² and year³. Positive means progress. Each model estimates its own derivatives; these are different continuation assumptions.
 
 | Scenario | Rate | Acceleration | Jerk | Rolling predictions | Model MAE | Linear MAE | Persistence MAE | Reliability |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| Current rate | 10.0145 | 0 | 0 | 9 | 0.0299341 | 0.0299341 | 0.0439863 | conditionally_supported |
-| Constant acceleration | 16.561 | 320.695 | 0 | 8 | 0.0319213 | 0.0336553 | 0.0494563 | conditionally_supported |
-| Constant jerk | 14.6894 | 79.9737 | -11661.1 | 7 | 0.049391 | 0.0321008 | 0.050118 | low |
+| Current rate | 11.7326 | 0 | 0 | 10 | 0.0374921 | 0.0374921 | 0.0515175 | conditionally_supported |
+| Constant acceleration | 22.5963 | 499.687 | 0 | 9 | 0.0418568 | 0.0416396 | 0.0572166 | low |
+| Constant jerk | 27.443 | 1076.56 | 26103.6 | 8 | 0.0619834 | 0.0412775 | 0.0587657 | low |
 
 ### Window sensitivity
 
 | History window | Rate | Acceleration | Jerk |
 |---|---|---|---|
-| 30 days | 2031-03-16 · 4.28 years | 2027-05-24 · 5.6 months | No finite crossing |
-| 90 days | 2031-03-16 · 4.28 years | 2027-05-24 · 5.6 months | No finite crossing |
-| 180 days | 2031-03-16 · 4.28 years | 2027-05-24 · 5.6 months | No finite crossing |
-| All history | 2031-03-16 · 4.28 years | 2027-05-24 · 5.6 months | No finite crossing |
+| 30 days | 2030-07-27 · 3.64 years | 2027-04-20 · 4.4 months | 2027-02-06 · 2.1 months |
+| 90 days | 2030-07-27 · 3.64 years | 2027-04-20 · 4.4 months | 2027-02-06 · 2.1 months |
+| 180 days | 2030-07-27 · 3.64 years | 2027-04-20 · 4.4 months | 2027-02-06 · 2.1 months |
+| All history | 2030-07-27 · 3.64 years | 2027-04-20 · 4.4 months | 2027-02-06 · 2.1 months |
 
 ### Interpretation limits
 
 - 289 older/incompatible-cohort observations are retained as context, excluded from the fit.
 - Extrapolations of a selected metric and threshold; not probabilities or dates of a Bitcoin break
-- **Constant jerk:** Higher-order model did not beat the linear model on the available rolling origins.
+- **Constant acceleration:** Higher-order model did not beat the linear model on the available rolling origins.
+- **Constant jerk:** Higher-order model did not beat the linear model on the available rolling origins; Rolling-origin error exceeds persistence; the scenario has no demonstrated predictive advantage over an unchanged frontier.
 
 ## secp256k1: human-accepted bounds
 
 Only human-accepted claims under the selected current evaluator; older policies remain context, not pooled training data.
 
 **Milestone:** Full-size ECDLP at 2^80 target-group operations.
-**Forecast anchor:** 2026-12-04; durations and bootstrap ranges below are measured from this date.
+**Forecast anchor:** 2026-12-05; durations and bootstrap ranges below are measured from this date.
 **Metric:** log2(target-group-operation-equivalents); current **128**; normalization baseline **128**.
 **History:** 0 selected observations, 0 publication days, 1 frontier dates (includes the assumed baseline; no empirical record), 1 frontier dates in the fit window.
 **Cohort:** `curvesmash:cda0301c369ef57a81531c89`. **Evidence:** human.
@@ -265,33 +266,33 @@ Derivatives are in oriented metric units per year, year² and year³. Positive m
 An executed circuit-component score. It excludes full Shor, depth, error correction and physical hardware. Pooling this legacy history assumes evaluator comparability that the API cannot establish.
 
 **Milestone:** Point-addition qubits × Toffoli gates at most 100 million.
-**Forecast anchor:** 2026-12-04; durations and bootstrap ranges below are measured from this date.
-**Metric:** log2(logical-qubits*Toffoli-gates); current **29.7219513**; normalization baseline **33.3248081**.
-**History:** 4097 selected observations, 160 publication days, 109 frontier dates, 52 frontier dates in the fit window.
+**Forecast anchor:** 2026-12-05; durations and bootstrap ranges below are measured from this date.
+**Metric:** log2(logical-qubits*Toffoli-gates); current **29.7219393**; normalization baseline **33.3248081**.
+**History:** 4098 selected observations, 161 publication days, 110 frontier dates, 52 frontier dates in the fit window.
 **Cohort:** `ecdsafail:36b91acc044926a252ed8a56`. **Evidence:** executed.
 
 | Scenario | Effective order | Milestone crossing | 90% bootstrap range from anchor | Noncrossing draws |
 |---|---:|---|---|---:|
-| Current rate | 1 | 2028-05-15 · 1.44 years | 7.5 months — 6.71 years | 0/1000 |
-| Constant acceleration | 2 | No finite crossing | 3.2 months — ∞ | 595/1000 |
-| Constant jerk | 3 | No finite crossing | 2.4 months — ∞ | 840/1000 |
+| Current rate | 1 | 2028-06-03 · 1.49 years | 6.9 months — 5.99 years | 0/1000 |
+| Constant acceleration | 2 | No finite crossing | 2.8 months — ∞ | 698/1000 |
+| Constant jerk | 3 | No finite crossing | 1.1 months — ∞ | 813/1000 |
 
 Derivatives are in oriented metric units per year, year² and year³. Positive means progress. Each model estimates its own derivatives; these are different continuation assumptions.
 
 | Scenario | Rate | Acceleration | Jerk | Rolling predictions | Model MAE | Linear MAE | Persistence MAE | Reliability |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| Current rate | 2.17905 | 0 | 0 | 107 | 0.0795219 | 0.0795219 | 0.0303432 | low |
-| Constant acceleration | 0.975419 | -8.8167 | 0 | 106 | 0.0387987 | 0.0778052 | 0.0250408 | low |
-| Constant jerk | -4.24153 | -99.8767 | -672.093 | 105 | 0.172957 | 0.0719566 | 0.0142931 | low |
+| Current rate | 2.10661 | 0 | 0 | 108 | 0.0794988 | 0.0794988 | 0.0300623 | low |
+| Constant acceleration | 0.235065 | -14.5784 | 0 | 107 | 0.0394021 | 0.0777979 | 0.0248069 | low |
+| Constant jerk | -3.4474 | -85.5846 | -560.882 | 106 | 0.171325 | 0.0720044 | 0.0141584 | low |
 
 ### Window sensitivity
 
 | History window | Rate | Acceleration | Jerk |
 |---|---|---|---|
-| 30 days | 2037-10-18 · 10.87 years | No finite crossing | 2027-02-04 · 2.0 months |
-| 90 days | 2028-05-15 · 1.44 years | No finite crossing | No finite crossing |
-| 180 days | 2028-03-25 · 1.31 years | 2027-10-31 · 10.8 months | No finite crossing |
-| All history | 2027-12-02 · 11.9 months | No finite crossing | 2027-02-21 · 2.6 months |
+| 30 days | 2050-03-09 · 23.26 years | No finite crossing | 2027-03-19 · 3.4 months |
+| 90 days | 2028-06-03 · 1.49 years | No finite crossing | No finite crossing |
+| 180 days | 2028-04-02 · 1.32 years | 2027-12-01 · 11.8 months | No finite crossing |
+| All history | 2027-12-07 · 1.00 years | No finite crossing | 2027-03-05 · 2.9 months |
 
 ### Interpretation limits
 
@@ -308,7 +309,7 @@ Derivatives are in oriented metric units per year, year² and year³. Positive m
 No qualifying full-SHA256d preimage series is supplied by the selected feeds. The generic 2^256 scale and zero observed pace are explicit fallback assumptions, not an exhaustive literature conclusion.
 
 **Milestone:** 256-bit SHA256d preimage at 2^80 classical evaluations.
-**Forecast anchor:** 2026-12-04; durations and bootstrap ranges below are measured from this date.
+**Forecast anchor:** 2026-12-05; durations and bootstrap ranges below are measured from this date.
 **Metric:** log2(SHA256d-evaluations); current **256**; normalization baseline **256**.
 **History:** 0 selected observations, 0 publication days, 1 frontier dates (includes the assumed baseline; no empirical record), 1 frontier dates in the fit window.
 **Cohort:** `no-current-observed-cohort`. **Evidence:** coverage-gap.
