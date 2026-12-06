@@ -2,7 +2,7 @@
 
 **A complementary live aggregator of upstream research, with explicit conditional milestone clocks.**
 
-Data checked: **2026-12-06T00:14:41.513248+00:00**. Scenario anchor: **2026-12-06** (UTC publication-day resolution). Snapshot status: **partial**.
+Data checked: **2026-12-06T07:50:45.184966+00:00**. Scenario anchor: **2026-12-06** (UTC publication-day resolution). Snapshot status: **partial**.
 
 Upstream improvements flow into the observation ledger, compatible frontiers, transfer queue and forecasts. The original projects retain credit and authority over their results. Local benchmark scores require separate execution and verification.
 
