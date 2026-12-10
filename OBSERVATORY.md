@@ -2,7 +2,7 @@
 
 **A complementary live aggregator of upstream research, with explicit conditional milestone clocks.**
 
-Data checked: **2026-12-09T11:40:21.777460+00:00**. Scenario anchor: **2026-12-09** (UTC publication-day resolution). Snapshot status: **partial**.
+Data checked: **2026-12-10T03:19:17.903787+00:00**. Scenario anchor: **2026-12-10** (UTC publication-day resolution). Snapshot status: **partial**.
 
 Upstream improvements flow into the observation ledger, compatible frontiers, transfer queue and forecasts. The original projects retain credit and authority over their results. Local benchmark scores require separate execution and verification.
 
@@ -12,13 +12,13 @@ Each row names its own success predicate and budget. A finite crossing is what c
 
 | Series / evidence | Current metric | Rate continuation | Acceleration continuation | Jerk continuation |
 |---|---:|---|---|---|
-| Full-size secp256k1 · exploratory claims · target: Full-size ECDLP at 2^80 target-group operations | 122.617 | 2030-04-14 · 3.34 years | 2027-06-10 · 6.0 months | No finite crossing |
+| Full-size secp256k1 · exploratory claims · target: Full-size ECDLP at 2^80 target-group operations | 122.591 | 2030-04-09 · 3.33 years | 2027-07-01 · 6.7 months | No finite crossing |
 | Full-size secp256k1 · human accepted · target: Full-size ECDLP at 2^80 target-group operations | 128 | No finite crossing | No finite crossing | No finite crossing |
 | 39-round SHA-256 · exploratory claims · target: 39-round collision at normalized time-memory cost 2^80 · stale source anchor: 2026-12-02 | 90.671 | 2026-12-16 · 13.0 days | No finite crossing | No finite crossing |
 | 39-round SHA-256 · human accepted · target: 39-round collision at normalized time-memory cost 2^80 · stale source anchor: 2026-12-02 | 94.0866 | 2026-12-25 · 22.5 days | No finite crossing | No finite crossing |
 | 64-round collision · cost ceiling 2^100 · target: 64-round SHA-256 collision with normalized cost at most 2^100 · stale source anchor: 2026-12-02 | 39 | No finite crossing | No finite crossing | No finite crossing |
 | 64-round collision · human accepted · target: 64-round collision with normalized cost at most 2^100 · stale source anchor: 2026-12-02 | 39 | No finite crossing | No finite crossing | No finite crossing |
-| Quantum point addition · component proxy · target: Point-addition qubits × Toffoli gates at most 100 million | 29.7095 | 2028-09-11 · 1.76 years | No finite crossing | No finite crossing |
+| Quantum point addition · component proxy · target: Point-addition qubits × Toffoli gates at most 100 million | 29.7087 | 2028-10-03 · 1.81 years | No finite crossing | No finite crossing |
 | Full SHA256d preimage · no matching feed · target: 256-bit SHA256d preimage at 2^80 classical evaluations | 256 | No finite crossing | No finite crossing | No finite crossing |
 
 Metric definitions, exact thresholds, 90% conditional bootstrap intervals, source versions, record counts, coefficients and window sensitivity are in [the detailed estimates](docs/observatory/estimates.md).
@@ -45,7 +45,7 @@ This comparison separates exploratory and human-accepted evidence. History-windo
 
 ## What updates automatically
 
-The current archive contains **6,018 observations**. The transfer queue retains **1,963 attributed frontier improvements** across the recorded cohorts. AI claims remain visible; only appropriately qualified evidence receives mathematical transfers.
+The current archive contains **6,067 observations**. The transfer queue retains **1,973 attributed frontier improvements** across the recorded cohorts. AI claims remain visible; only appropriately qualified evidence receives mathematical transfers.
 
 A scheduled GitHub workflow checks the public feeds every six hours and rebuilds these figures. Complete source snapshots supersede earlier statuses, including withdrawals; source failures preserve prior records and show staleness. This workflow never runs upstream solver code.
 
