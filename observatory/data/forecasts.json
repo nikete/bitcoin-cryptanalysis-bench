@@ -12,10 +12,10 @@
     "Every history is reconstructed from currently valid upstream records; it is not a replay of contemporaneous community beliefs."
   ],
   "config_sha256": "8adff94144a7e34a8b1e5beb3e47a34481145be67d9fd9e136c6928382d9c4c5",
-  "observations_sha256": "3b3341dc9e0c7aa0c03e067ddee2df97a393b1256cf0c322619b95c8cc48c2d2",
+  "observations_sha256": "e8796c4b91f28a28f252a2b69b68ccbd7fdffceddc2e81e522682b8e172c89ee",
   "schema": "btc-observatory-forecasts-v1",
   "status": "partial",
-  "updated_at": "2026-12-13T04:39:27.210828+00:00",
+  "updated_at": "2026-12-13T21:54:45.213661+00:00",
   "views": [
     {
       "baseline_value": 128,
@@ -68248,6 +68248,12 @@
           {
             "date": "2026-12-13",
             "kind": "published",
+            "source_id": "1681267e8913a81c427ef52b93a1b9494eb2b61375400ebaea3b4e7b3c306ef2",
+            "value": 39.41001113271731
+          },
+          {
+            "date": "2026-12-13",
+            "kind": "published",
             "source_id": "1d8247ed7e9b4bedeef825eb896b762e7aeaca98470645565599e77abf149b8c",
             "value": 30.517973757339423
           },
@@ -68284,14 +68290,44 @@
           {
             "date": "2026-12-13",
             "kind": "published",
+            "source_id": "8d3e50144ebbf183ab9eeb7bdc982360cb909d7f3d4753f920986563516f2250",
+            "value": 30.075013775774277
+          },
+          {
+            "date": "2026-12-13",
+            "kind": "published",
             "source_id": "92dea0454ed704095785cc5e9e2e78c59ff1189b9b48f1a03667010552c93b70",
             "value": 30.547986521644532
           },
           {
             "date": "2026-12-13",
             "kind": "published",
+            "source_id": "98a846fd131ea4607b73617e2f16d1762982c1e58ee93ef3e9bd00815f57bd6f",
+            "value": 39.27107223880204
+          },
+          {
+            "date": "2026-12-13",
+            "kind": "published",
+            "source_id": "de2267db30dc8a1b689dab2eb4367de46a2435dce3909a79800d63d23ce4967a",
+            "value": 30.759393283431844
+          },
+          {
+            "date": "2026-12-13",
+            "kind": "published",
             "source_id": "efee8334e7dacb2d7a2e77f14d12344c79aff306f25edeb834391413c22b193a",
             "value": 30.45857384255399
+          },
+          {
+            "date": "2026-12-13",
+            "kind": "published",
+            "source_id": "f14231378455cc141215639901d77714726f001ba5329b9fe37f6f3587912295",
+            "value": 39.53485375885087
+          },
+          {
+            "date": "2026-12-13",
+            "kind": "published",
+            "source_id": "f57d6d02f78192785ec4ccbc5c8edf16f00d45f5912008d8597c683a5ce8a98e",
+            "value": 39.563775846988285
           }
         ],
         "policy": {
@@ -79890,11 +79926,17 @@
         "a4774b8d7d9a06b20658fa0b8b2ea4400dc6f11d78ec6f17c9c239018c96c7e6",
         "35ab4eb6f3e5b18a5be895413b59cc2bb6d52318532570f1514b5d0e8750f1cd",
         "92dea0454ed704095785cc5e9e2e78c59ff1189b9b48f1a03667010552c93b70",
+        "de2267db30dc8a1b689dab2eb4367de46a2435dce3909a79800d63d23ce4967a",
         "00ef77f7968b07a0dfc819d713dd8cbc980b588b2097eef72e8c08a180825f79",
+        "8d3e50144ebbf183ab9eeb7bdc982360cb909d7f3d4753f920986563516f2250",
+        "f57d6d02f78192785ec4ccbc5c8edf16f00d45f5912008d8597c683a5ce8a98e",
         "78fd291c5be7334f8c3548304e59158cf9f3ffdf2f91d2680e52bc37e5672f5e",
         "1d8247ed7e9b4bedeef825eb896b762e7aeaca98470645565599e77abf149b8c",
+        "f14231378455cc141215639901d77714726f001ba5329b9fe37f6f3587912295",
         "82c28728595200980743def34cfb1e810abc4ab0f6f1cfc5dee1fdc44ac7b322",
+        "98a846fd131ea4607b73617e2f16d1762982c1e58ee93ef3e9bd00815f57bd6f",
         "63adf428a77853ed119c8ac7bb54456c90f8ffb092e68a77e808b11e50b3de3c",
+        "1681267e8913a81c427ef52b93a1b9494eb2b61375400ebaea3b4e7b3c306ef2",
         "efee8334e7dacb2d7a2e77f14d12344c79aff306f25edeb834391413c22b193a",
         "286e9589aa162954269e9982c522ecc8a5b31ed3962acd440881839b68700324"
       ],

@@ -9284,14 +9284,20 @@ z
      <use xlink:href="#ma3f8f15230" x="169.269867" y="468.005289" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="169.269867" y="468.061658" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.548306" y="468.071988" style="fill: #768c9b; fill-opacity: 0.17"/>
+     <use xlink:href="#ma3f8f15230" x="170.548306" y="566.109555" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.548306" y="476.104402" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.548306" y="477.216671" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.548306" y="486.479882" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.548306" y="468.772329" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.548306" y="476.762166" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.548306" y="475.547276" style="fill: #768c9b; fill-opacity: 0.17"/>
+     <use xlink:href="#ma3f8f15230" x="170.548306" y="471.620764" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.548306" y="476.408191" style="fill: #768c9b; fill-opacity: 0.17"/>
+     <use xlink:href="#ma3f8f15230" x="170.548306" y="564.703216" style="fill: #768c9b; fill-opacity: 0.17"/>
+     <use xlink:href="#ma3f8f15230" x="170.548306" y="478.548049" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.548306" y="475.503157" style="fill: #768c9b; fill-opacity: 0.17"/>
+     <use xlink:href="#ma3f8f15230" x="170.548306" y="567.373211" style="fill: #768c9b; fill-opacity: 0.17"/>
+     <use xlink:href="#ma3f8f15230" x="170.548306" y="567.665961" style="fill: #768c9b; fill-opacity: 0.17"/>
     </g>
    </g>
    <g id="line2d_107">
@@ -10517,7 +10523,7 @@ z
    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #526779" transform="translate(75.6 771.772925)">Absent bands mean insufficient residual history; zero-width bands are uncalibrated, not certainty.</text>
   </g>
   <g id="text_93">
-   <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="75.6" y="779.558813" transform="rotate(-0 75.6 779.558813)">Source snapshot updated 2026-12-13T04:39:27.210828+00:00. Definitions and limitations: docs/FORECAST_METHOD.md and the observatory report.</text>
+   <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="75.6" y="779.558813" transform="rotate(-0 75.6 779.558813)">Source snapshot updated 2026-12-13T21:54:45.213661+00:00. Definitions and limitations: docs/FORECAST_METHOD.md and the observatory report.</text>
   </g>
   <g id="legend_1">
    <g id="line2d_142">
