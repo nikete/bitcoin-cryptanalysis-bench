@@ -12,10 +12,10 @@
     "Every history is reconstructed from currently valid upstream records; it is not a replay of contemporaneous community beliefs."
   ],
   "config_sha256": "8adff94144a7e34a8b1e5beb3e47a34481145be67d9fd9e136c6928382d9c4c5",
-  "observations_sha256": "1bb9b6189e1a24f1006c6af5242b93779637027e8d4a71e05aa896cbb6b8d1ab",
+  "observations_sha256": "4386e63d031c5641f0a0042ebf286a9268ac18176e32e462aab6867301e1a0b6",
   "schema": "btc-observatory-forecasts-v1",
   "status": "partial",
-  "updated_at": "2026-12-16T08:41:49.792301+00:00",
+  "updated_at": "2026-12-16T21:13:21.541573+00:00",
   "views": [
     {
       "baseline_value": 128,
@@ -2852,6 +2852,12 @@
             "kind": "published",
             "source_id": "c0a62f77aade28ca25332384f9845585221f59eb1a9bc3bec02976bf568ee9a7",
             "value": 129.6
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "0ee63ce68d7e6b2e704f732cd8b93e7521748182311f4bb740ba65d4605068b8",
+            "value": 125.8841
           },
           {
             "date": "2026-12-16",
@@ -9312,6 +9318,7 @@
         "b07efbfaca03df57e3e550ab99546af031b58e684107a7dea219ed076deb95d8",
         "c0a62f77aade28ca25332384f9845585221f59eb1a9bc3bec02976bf568ee9a7",
         "3eef991d8b0e8592e4d55c840bac467da81e27a6aceca0fc65d2e1d833e2e166",
+        "0ee63ce68d7e6b2e704f732cd8b93e7521748182311f4bb740ba65d4605068b8",
         "48be050ad2e2ff8d08b5cf3f426e2a6f617500be77faf5de2a7617c3e4939799",
         "4d93b1271e9d8b4a7d404ab82e7ac8029f304f823ced7c6b23840a12d2018e96"
       ],
@@ -68785,6 +68792,18 @@
           {
             "date": "2026-12-16",
             "kind": "published",
+            "source_id": "0848e71bda1be388e2ded0a367eb9df59cadb48599ef9f9b1b47887054d6a2d4",
+            "value": 30.556605154386524
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "093657b72020a01dc19de341b177ac4bd3003e328351a2960abebf51e6516ff7",
+            "value": 32.32605053091236
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
             "source_id": "0d59883ad4c67d20a2af560b3cebfce85404ad2d1a607467fd8ae0d8f43a4c7e",
             "value": 33.12924488543046
           },
@@ -68797,8 +68816,26 @@
           {
             "date": "2026-12-16",
             "kind": "published",
+            "source_id": "1689db1270cb784b381e41ca3c05db93acfc56d285c3dd344c2e03558b54d1b7",
+            "value": 32.62199171397815
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
             "source_id": "1a372d21d7e3dd1f92673a702034e563332a44a89371955a13fb652cea0573f6",
             "value": 32.6633752761356
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "1bc4e2a0cf9e6741339bf3e60dcb388807d12ce3ca13a1311979fbf67e7cb775",
+            "value": 34.187458816714646
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "1d99704be7824202e40a1d36e695698f949669686d8515aa11155d1586155751",
+            "value": 30.7532235280296
           },
           {
             "date": "2026-12-16",
@@ -68811,6 +68848,12 @@
             "kind": "published",
             "source_id": "24550bef8a856124c309196b92d47c3df7a66fc8438e435a84d83bbc42ff0d79",
             "value": 32.683955958892476
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "29488f0a6cd640a265c4e6602c88b515f3b42021acc83e44f956d7fe872965a5",
+            "value": 32.53522002333677
           },
           {
             "date": "2026-12-16",
@@ -68851,6 +68894,12 @@
           {
             "date": "2026-12-16",
             "kind": "published",
+            "source_id": "39e5bedcabf76b81c2aa1cb9d6ba73a442f429abdfb15014fb5e4c7e58498da1",
+            "value": 32.49047108308492
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
             "source_id": "3b5a8c95743025e8a37553b4d1c36de5c4db6e317cb846c48d149226e71a8d56",
             "value": 34.2315904288526
           },
@@ -68875,6 +68924,30 @@
           {
             "date": "2026-12-16",
             "kind": "published",
+            "source_id": "4091cecb11392cb576de747ea1ed0a5f527b1161c5596d957c2119b6742b25b3",
+            "value": 39.037804256907314
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "44fa820b04551530e19d1b25962d77437da3bc311130f48bf254f07020ac78dd",
+            "value": 32.63482719698081
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "456d0b92824a03d6ea35f6df786919dfc587f943bbb1f5a2e958bbc1b8569913",
+            "value": 30.648088639084232
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "46a732655c813d612c6fb763f43edd6b15adac0ed9859d59085e129823047277",
+            "value": 31.22066929818602
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
             "source_id": "4f46f239e9a37690ec63d05a9c35982b49ba6d98d843376610ccd13a1bd500d5",
             "value": 32.20788663177485
           },
@@ -68893,8 +68966,20 @@
           {
             "date": "2026-12-16",
             "kind": "published",
+            "source_id": "57b7809a24ba231c6c9443fe2267e0b57d00f8c8390e3cf976661404711da283",
+            "value": 33.315072035416065
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
             "source_id": "5a2bf1a3ae9cd5f18f117c3a7f479944ecb8dd9d2481e09977cbcbf22f7eb7e9",
             "value": 39.4113308616862
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "5b4b22b568103bdd1d5cbde29d71bf48b78ebc3a1ec7f0d012235688099a2b9c",
+            "value": 32.30106247676696
           },
           {
             "date": "2026-12-16",
@@ -68905,14 +68990,56 @@
           {
             "date": "2026-12-16",
             "kind": "published",
+            "source_id": "5d7c8ade1e960dffc1fe484b32249b619ff15bf048930179e7974908ab34a70c",
+            "value": 32.21628363353398
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "69518efb991340b9c50cc50fe6bdbdcb2821521de773d90e3411766dab0428ad",
+            "value": 32.16819101574733
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "73652a40861e55640cb5235deebf1c0320005c6089ae98dbff8352b72360ca89",
+            "value": 38.88449608483968
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
             "source_id": "89e27c2df586d194f64075a5305b9066de13f205f5baeba7898992d0646f23ab",
             "value": 35.0286022383498
           },
           {
             "date": "2026-12-16",
             "kind": "published",
+            "source_id": "8a0a0f37c1d2813a5955c964010007ed66f7c75046cef55579fbdbcd3b0b6f6f",
+            "value": 33.020574124937056
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "8c00dcd481f8cb66897f339f5c9d9b11a3c28dd3bbd5599c9d468b304b3ddf0f",
+            "value": 30.740162324548937
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
             "source_id": "90909a3e311d698eb4ce7cf6b2a4c6e048b90d0b0abb9bd9c2a28cada778a850",
             "value": 33.50398957521365
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "92253659d38092d3b78116ab2b4b1eff20c39bf063765b0b638f04a0a283d090",
+            "value": 34.528478705820824
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "97707efe40283a208a35a7663a5b896fec1f633918a873ddf5d184f9f0b2fc5a",
+            "value": 33.545155740788545
           },
           {
             "date": "2026-12-16",
@@ -68925,6 +69052,30 @@
             "kind": "published",
             "source_id": "a2b0410bad7ff38e77770ce9902ee7fe820648b5ccf30d7d738ecd996148fa80",
             "value": 32.2683783477485
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "a477fa364e86d08f239ed07a442597e30c354b2f43fe995bce7aad7a0ab5c8c6",
+            "value": 32.16808454879587
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "a632f8d487122e24f2895a14ad8117b465e30acc27ccc0b295a066f9f5e57811",
+            "value": 32.44053662991001
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "b25bf0cf7ff5b8e697824c4d5724b0c702ded7c18b25e4cea52cc5926e2e1723",
+            "value": 32.92333740972274
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "b283b4d6e6781ee112537351ad739c5f1dadf5cbb926062d9c65144d4d4a9e10",
+            "value": 32.84770612602586
           },
           {
             "date": "2026-12-16",
@@ -68943,6 +69094,24 @@
             "kind": "published",
             "source_id": "bd284aaefa1cc1068fdf99ba07c7907dd743fd439aff6c97a27eb9c9a11ddfc5",
             "value": 29.941594406835097
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "bf65d6cbaeed21fbec14e74d15efd31bc29d32a3048d4ae16e7d949ca99f920b",
+            "value": 32.52499148708344
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "c1e4498dd988463ad102f6ba8a0d976e13460ad74f7643967142a6201da3c137",
+            "value": 32.357472337747524
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "c38b9e33168b59ace8ab1a78e8d67ceac92ee72856054233ce9b9fc9c3b9dd7e",
+            "value": 31.52811108278599
           },
           {
             "date": "2026-12-16",
@@ -68971,8 +69140,44 @@
           {
             "date": "2026-12-16",
             "kind": "published",
+            "source_id": "cea9841f3366d1cec4e399b5d7e22fa22714f8f4f36cfe067d318fbd89fb9d08",
+            "value": 33.6603538972846
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "d4e9e2d25550a1dec56db95e0d63d458222ce33e99fa5609a30b20ffe243fcf4",
+            "value": 35.02168454195152
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "d5870780a4787c6be811481bd784274891777a10dd29f6d1c3371fe5a75475f4",
+            "value": 32.60111514982257
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "d652d5b7d02f4bdbc4768f1a4c883fe418dc0d6b4032068fc85b8290214e6e0e",
+            "value": 32.570160193657834
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "df0de6fd9bd9b3691ffe33aa74184eccf4cd3a6b3f2d6fdb908ca8b3601f5373",
+            "value": 32.43978806820941
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
             "source_id": "e2d1be327f55922e343f304584a985d8f0a7c19f393ebe782fd75bc777ba199f",
             "value": 34.8291216521377
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "e3911d09cec86c63bfe436412c832e719b6afcbdc2d2e9e12275c484f133ac22",
+            "value": 32.28797122461344
           },
           {
             "date": "2026-12-16",
@@ -68985,6 +69190,48 @@
             "kind": "published",
             "source_id": "e6f5ad7cc07e91d19d3c2c8e6b8b8996cd68d304ea30dfc058579301d1924f14",
             "value": 32.222739175383225
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "e977ac0d25ab8e0509e9c3b31329824f85ffed092612f0bd141b2829bfc2aded",
+            "value": 32.13501038114144
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "f0836bd4f6a1386b8c2766606173db06c585f56f4e4ee6c4c4a2d2e03707a361",
+            "value": 33.58567778150422
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "f15474d8b296a295f80c0eece3437058a322308d98bd6a12a213858108e31309",
+            "value": 32.390917953025095
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "f7c7a9dc4bff31f366bd86b22687690533348f58b875b0e4b7a193f020cf5483",
+            "value": 32.83651694304442
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "f90ff74041aed89d81723300fc48e831891bc5659d186afe0d5f35815b0cc462",
+            "value": 30.56760283011112
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "f92b5234e16cb9e28660b40423ce7cdfd71651f024ea8f872df16b0c3696cc1a",
+            "value": 39.06203478601646
+          },
+          {
+            "date": "2026-12-16",
+            "kind": "published",
+            "source_id": "ffb2814c0fd4245415bb9d7d442f52831f8161bfc7d4ff83d7ddf82c7bb0e1f3",
+            "value": 32.67768072935902
           }
         ],
         "policy": {
@@ -80666,38 +80913,78 @@
         "2fa955cc6fafdca3beced7a1b36634cf7d4f0b7dffca6a85d7290c8eb816f6ed",
         "3e1b9b27d57aa48777524e2e84f210f695001e4a937c6ab2a7d2f34bff86eaf9",
         "2f7e93b0f7df4b751eba37957ec0fc2ec1fec0f462095baa19a01d0f56bfe5e5",
+        "29488f0a6cd640a265c4e6602c88b515f3b42021acc83e44f956d7fe872965a5",
+        "39e5bedcabf76b81c2aa1cb9d6ba73a442f429abdfb15014fb5e4c7e58498da1",
         "5497269c46460b24fa5e7e31946077d3d534ea1b2348fa61b2ced9ccd541b61e",
         "3b5a8c95743025e8a37553b4d1c36de5c4db6e317cb846c48d149226e71a8d56",
+        "f90ff74041aed89d81723300fc48e831891bc5659d186afe0d5f35815b0cc462",
         "4f46f239e9a37690ec63d05a9c35982b49ba6d98d843376610ccd13a1bd500d5",
         "cd398d1a6dd08a9156ead23340e2ecd665183060ff7a1501dead33418082bef1",
+        "d652d5b7d02f4bdbc4768f1a4c883fe418dc0d6b4032068fc85b8290214e6e0e",
         "c45ec89b91da53d09fe6dc2d6a1a8be828eedb035ae1afbf270069753778566b",
+        "97707efe40283a208a35a7663a5b896fec1f633918a873ddf5d184f9f0b2fc5a",
+        "73652a40861e55640cb5235deebf1c0320005c6089ae98dbff8352b72360ca89",
         "9a37ceedf09ea97dba48b3b76dfca2db86ade20a1885991b2782dbc5b16ea87e",
+        "69518efb991340b9c50cc50fe6bdbdcb2821521de773d90e3411766dab0428ad",
         "bd284aaefa1cc1068fdf99ba07c7907dd743fd439aff6c97a27eb9c9a11ddfc5",
+        "92253659d38092d3b78116ab2b4b1eff20c39bf063765b0b638f04a0a283d090",
         "24550bef8a856124c309196b92d47c3df7a66fc8438e435a84d83bbc42ff0d79",
+        "bf65d6cbaeed21fbec14e74d15efd31bc29d32a3048d4ae16e7d949ca99f920b",
         "e6f5ad7cc07e91d19d3c2c8e6b8b8996cd68d304ea30dfc058579301d1924f14",
+        "e977ac0d25ab8e0509e9c3b31329824f85ffed092612f0bd141b2829bfc2aded",
+        "b25bf0cf7ff5b8e697824c4d5724b0c702ded7c18b25e4cea52cc5926e2e1723",
         "56e9e5e529e596243b5327e50d5e55fed9be6268dd6bac171ab230ec487e6db7",
         "89e27c2df586d194f64075a5305b9066de13f205f5baeba7898992d0646f23ab",
         "0d59883ad4c67d20a2af560b3cebfce85404ad2d1a607467fd8ae0d8f43a4c7e",
         "c9ae50fdf8c5f5b01c16da55cd5560650c33b67630d5428b813d0a9ed7e10281",
+        "e3911d09cec86c63bfe436412c832e719b6afcbdc2d2e9e12275c484f133ac22",
+        "57b7809a24ba231c6c9443fe2267e0b57d00f8c8390e3cf976661404711da283",
+        "a477fa364e86d08f239ed07a442597e30c354b2f43fe995bce7aad7a0ab5c8c6",
         "2ff6ebaddbb75874d1c414ca3a136c10d07d54ef8197331202e045ef1d80f5e1",
+        "8c00dcd481f8cb66897f339f5c9d9b11a3c28dd3bbd5599c9d468b304b3ddf0f",
+        "5d7c8ade1e960dffc1fe484b32249b619ff15bf048930179e7974908ab34a70c",
+        "46a732655c813d612c6fb763f43edd6b15adac0ed9859d59085e129823047277",
         "e2d1be327f55922e343f304584a985d8f0a7c19f393ebe782fd75bc777ba199f",
         "e54858712aabe7551d26df88f0ee26178f7a5b48e904b20d72fa9c7dd158c5ad",
         "a2b0410bad7ff38e77770ce9902ee7fe820648b5ccf30d7d738ecd996148fa80",
+        "44fa820b04551530e19d1b25962d77437da3bc311130f48bf254f07020ac78dd",
         "b668bbe4ec33c5015e3918503e305cd11072ece76e8a9dde0377414c37049392",
         "5cb64f15cd7bebb539a5437b0535bf011ee43840339fbe7014ad7cfd680ba21d",
+        "456d0b92824a03d6ea35f6df786919dfc587f943bbb1f5a2e958bbc1b8569913",
+        "c38b9e33168b59ace8ab1a78e8d67ceac92ee72856054233ce9b9fc9c3b9dd7e",
+        "5b4b22b568103bdd1d5cbde29d71bf48b78ebc3a1ec7f0d012235688099a2b9c",
+        "d4e9e2d25550a1dec56db95e0d63d458222ce33e99fa5609a30b20ffe243fcf4",
+        "f0836bd4f6a1386b8c2766606173db06c585f56f4e4ee6c4c4a2d2e03707a361",
         "07f108db59bc47a83d54585557ccbe4ca107c61091a2fb4d52b6ce4a9392ee5c",
         "10aecef6cf53f99ab00ba708f85ac7027edcb8b1410a3d57170391c063ab5066",
+        "f92b5234e16cb9e28660b40423ce7cdfd71651f024ea8f872df16b0c3696cc1a",
+        "1bc4e2a0cf9e6741339bf3e60dcb388807d12ce3ca13a1311979fbf67e7cb775",
         "3489ea59c16f65909cf68a941df84867ca42b08f46e511acb78c245ce51b917f",
         "1a372d21d7e3dd1f92673a702034e563332a44a89371955a13fb652cea0573f6",
         "20dbeb9244e18a4a25043317ce0e4f49b213db989e90a7d77425d1e29879b81e",
         "2d0c5fedcce3e6f1b10ebd3f293c720e128e59164a7c1fd5917beb5196fce733",
         "3f7a57c8dbdce2dbff5e057c5b406c89bb5070a177b6d92a6a83a9e676e7c3ff",
+        "c1e4498dd988463ad102f6ba8a0d976e13460ad74f7643967142a6201da3c137",
+        "d5870780a4787c6be811481bd784274891777a10dd29f6d1c3371fe5a75475f4",
+        "ffb2814c0fd4245415bb9d7d442f52831f8161bfc7d4ff83d7ddf82c7bb0e1f3",
         "5a2bf1a3ae9cd5f18f117c3a7f479944ecb8dd9d2481e09977cbcbf22f7eb7e9",
+        "4091cecb11392cb576de747ea1ed0a5f527b1161c5596d957c2119b6742b25b3",
+        "f15474d8b296a295f80c0eece3437058a322308d98bd6a12a213858108e31309",
         "b54906e21b5e8af3e1a3c9f969c93f3f613de94576437c8e9192ec59bfd990b2",
         "2cc54f6fb518be106724d433bea13ee00b9b4310d342a801e3a295f93b292a82",
         "3cee15e28db7e561c5957dbce8e226f7c7b2d70125e8941d44536fd25797ddcb",
+        "a632f8d487122e24f2895a14ad8117b465e30acc27ccc0b295a066f9f5e57811",
+        "f7c7a9dc4bff31f366bd86b22687690533348f58b875b0e4b7a193f020cf5483",
         "064faba2fc729f3fe6671b436b4834e2a18238295fb7e8429dd98f9db3f32bdb",
-        "c53fc64c999dd23289f91af69874e82b9fe214a853c9e1f6735d71fc856f2f9a"
+        "b283b4d6e6781ee112537351ad739c5f1dadf5cbb926062d9c65144d4d4a9e10",
+        "8a0a0f37c1d2813a5955c964010007ed66f7c75046cef55579fbdbcd3b0b6f6f",
+        "0848e71bda1be388e2ded0a367eb9df59cadb48599ef9f9b1b47887054d6a2d4",
+        "093657b72020a01dc19de341b177ac4bd3003e328351a2960abebf51e6516ff7",
+        "c53fc64c999dd23289f91af69874e82b9fe214a853c9e1f6735d71fc856f2f9a",
+        "1689db1270cb784b381e41ca3c05db93acfc56d285c3dd344c2e03558b54d1b7",
+        "1d99704be7824202e40a1d36e695698f949669686d8515aa11155d1586155751",
+        "df0de6fd9bd9b3691ffe33aa74184eccf4cd3a6b3f2d6fdb908ca8b3601f5373",
+        "cea9841f3366d1cec4e399b5d7e22fa22714f8f4f36cfe067d318fbd89fb9d08"
       ],
       "series_id": "ecdsafail:point-add:log2-qubit-toffoli",
       "short_title": "Quantum point addition · component proxy",

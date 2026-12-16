@@ -11,7 +11,7 @@ Upstream analytical claims, including AI-qualified submissions; no full-size DLP
 **Milestone:** Full-size ECDLP at 2^80 target-group operations.
 **Forecast anchor:** 2026-12-16; durations and bootstrap ranges below are measured from this date.
 **Metric:** log2(target-group-operation-equivalents); current **122.573151**; normalization baseline **128**.
-**History:** 102 selected observations, 19 publication days, 18 frontier dates, 18 frontier dates in the fit window.
+**History:** 103 selected observations, 19 publication days, 18 frontier dates, 18 frontier dates in the fit window.
 **Cohort:** `curvesmash:cda0301c369ef57a81531c89`. **Evidence:** published.
 
 | Scenario | Effective order | Milestone crossing | 90% bootstrap range from anchor | Noncrossing draws |
@@ -269,7 +269,7 @@ An executed circuit-component score. It excludes full Shor, depth, error correct
 **Milestone:** Point-addition qubits × Toffoli gates at most 100 million.
 **Forecast anchor:** 2026-12-16; durations and bootstrap ranges below are measured from this date.
 **Metric:** log2(logical-qubits*Toffoli-gates); current **29.7061659**; normalization baseline **33.3248081**.
-**History:** 4311 selected observations, 173 publication days, 117 frontier dates, 56 frontier dates in the fit window.
+**History:** 4351 selected observations, 173 publication days, 117 frontier dates, 56 frontier dates in the fit window.
 **Cohort:** `ecdsafail:36b91acc044926a252ed8a56`. **Evidence:** executed.
 
 | Scenario | Effective order | Milestone crossing | 90% bootstrap range from anchor | Noncrossing draws |
