@@ -12,10 +12,10 @@
     "Every history is reconstructed from currently valid upstream records; it is not a replay of contemporaneous community beliefs."
   ],
   "config_sha256": "8adff94144a7e34a8b1e5beb3e47a34481145be67d9fd9e136c6928382d9c4c5",
-  "observations_sha256": "b49b75433b633a77fd9d84b306aa3769ad26ec549db46ae8f8c7e55c8afc6652",
+  "observations_sha256": "fc6412f6919d5ccc87fbb2357843ace551939edf898dc92ef8347f0d632958cf",
   "schema": "btc-observatory-forecasts-v1",
   "status": "partial",
-  "updated_at": "2026-12-17T06:05:14.810933+00:00",
+  "updated_at": "2026-12-17T13:24:41.576835+00:00",
   "views": [
     {
       "baseline_value": 128,
@@ -69350,8 +69350,38 @@
           {
             "date": "2026-12-17",
             "kind": "published",
+            "source_id": "053dcbe5525e184359f3f470c5f7f794332feae16a88f93e850d700f0e84a454",
+            "value": 30.715529018169853
+          },
+          {
+            "date": "2026-12-17",
+            "kind": "published",
             "source_id": "077b4003029093ff2d4c69d13653c2edbd4986a713b12dd609af6d3806e016a0",
             "value": 33.564522098961135
+          },
+          {
+            "date": "2026-12-17",
+            "kind": "published",
+            "source_id": "079dace49c2e05f8f647c2a59e1b6461fc19b3e309f6758e1c710fc2c54d86ea",
+            "value": 30.555068910767716
+          },
+          {
+            "date": "2026-12-17",
+            "kind": "published",
+            "source_id": "0af6603a4f3a39388d9f846e36e9b6ae3bb2f56cdde9802b56f61f6ae353a080",
+            "value": 35.98192948732904
+          },
+          {
+            "date": "2026-12-17",
+            "kind": "published",
+            "source_id": "14503fcf64bb656c8d1bd0dc399b52d5a59415013592177f6c746c09dbdf479d",
+            "value": 31.136536913528076
+          },
+          {
+            "date": "2026-12-17",
+            "kind": "published",
+            "source_id": "16d458b10824cf985123ab39b6995f177beefc42bf3b9ce1d6944f9a1313ac87",
+            "value": 31.36576636556846
           },
           {
             "date": "2026-12-17",
@@ -69380,8 +69410,26 @@
           {
             "date": "2026-12-17",
             "kind": "published",
+            "source_id": "24a36ad2a511b9f5ae9b9b6f854efac9227dab216b78167c4b62c6b7fcdc9af4",
+            "value": 30.73499956837057
+          },
+          {
+            "date": "2026-12-17",
+            "kind": "published",
             "source_id": "35ad86b58a82c4f26a2b40c06bd6ceef73053a596aa42d71e8c5bd495b6e2465",
             "value": 38.83531209300736
+          },
+          {
+            "date": "2026-12-17",
+            "kind": "published",
+            "source_id": "38eeecccf3dff5383a42e9165b0be4036c70ea4411bcb06c949ce3efb5b96f10",
+            "value": 31.386195602840175
+          },
+          {
+            "date": "2026-12-17",
+            "kind": "published",
+            "source_id": "4a1292339b3b39894368e4af2208d2dc600be461b79d8c978b7d7c501c840097",
+            "value": 31.386186667434227
           },
           {
             "date": "2026-12-17",
@@ -69392,8 +69440,26 @@
           {
             "date": "2026-12-17",
             "kind": "published",
+            "source_id": "5f969c059adac81f9b477a546f71b94be811b903c9da7cbd77e8ef93eb832a8f",
+            "value": 39.40625054961219
+          },
+          {
+            "date": "2026-12-17",
+            "kind": "published",
+            "source_id": "68900ad4f527c7e2a66ea43546a63eca24d9644ab3e86bd580f41fa7920bf70f",
+            "value": 31.341969038695076
+          },
+          {
+            "date": "2026-12-17",
+            "kind": "published",
             "source_id": "6a1f2e4e0899b2e9827c86b8145ec8c924193ad57416177214a30c676234b187",
             "value": 32.152106210490075
+          },
+          {
+            "date": "2026-12-17",
+            "kind": "published",
+            "source_id": "73a046dd2112b00cf097ba6184544480ef02a4c5d1b38b6c9c475e95a9de9833",
+            "value": 30.666830439615858
           },
           {
             "date": "2026-12-17",
@@ -69428,8 +69494,20 @@
           {
             "date": "2026-12-17",
             "kind": "published",
+            "source_id": "8c3ed8491c0e6065d44752ed882028e5ea51f10d83ce666ad3e7b8a3b14d55ed",
+            "value": 30.72217186946244
+          },
+          {
+            "date": "2026-12-17",
+            "kind": "published",
             "source_id": "922b4aad5bda301d9309039666fb88a5a111463503eac5c46eaaf42e663408b2",
             "value": 31.299253014898756
+          },
+          {
+            "date": "2026-12-17",
+            "kind": "published",
+            "source_id": "925c3ce42c17843cbb10195b35fb297747bee5fa24fc2718013e6ce8ec8c13cf",
+            "value": 30.594071724104086
           },
           {
             "date": "2026-12-17",
@@ -69440,14 +69518,50 @@
           {
             "date": "2026-12-17",
             "kind": "published",
+            "source_id": "b1d02284782c0feedf235b3555d338af4eb5f7b418bf8f3f04fca8f9b4150e41",
+            "value": 30.709507444914937
+          },
+          {
+            "date": "2026-12-17",
+            "kind": "published",
+            "source_id": "dbe84ba2bee1b5b15b77452a04bd15c233f9060d6a26d536b5ee7b0ed4f1fb53",
+            "value": 31.433068188770307
+          },
+          {
+            "date": "2026-12-17",
+            "kind": "published",
+            "source_id": "de2b94f4808748ccf8fbf12a875fee4a830d880355c85fc9135f225a84dee821",
+            "value": 31.42504338500519
+          },
+          {
+            "date": "2026-12-17",
+            "kind": "published",
             "source_id": "de31c235eb7a4cb932a8c2398b6309501d3ac34dab3b1bd181befa4f3c07f263",
             "value": 32.239949696417625
           },
           {
             "date": "2026-12-17",
             "kind": "published",
+            "source_id": "e2b6fb35a02dfeaa072b9af55ea84e5c37dc5b27e88a027e1287620b913fcd6b",
+            "value": 30.64247052848119
+          },
+          {
+            "date": "2026-12-17",
+            "kind": "published",
+            "source_id": "edfab5b047c5bd4e2a6a7215548adc8f9aad791ffa65c00aae5f4475db125034",
+            "value": 33.745347000783184
+          },
+          {
+            "date": "2026-12-17",
+            "kind": "published",
             "source_id": "f1291af200b991459a6ab6541f07620d142a07eff6951e3151665a221db7a389",
             "value": 31.33390015167017
+          },
+          {
+            "date": "2026-12-17",
+            "kind": "published",
+            "source_id": "f5c41e0952dfb9affec84ff7c106bceb37194a6d18444920ea025dbe2315374c",
+            "value": 31.35720755880643
           }
         ],
         "policy": {
@@ -81215,21 +81329,40 @@
         "df0de6fd9bd9b3691ffe33aa74184eccf4cd3a6b3f2d6fdb908ca8b3601f5373",
         "cea9841f3366d1cec4e399b5d7e22fa22714f8f4f36cfe067d318fbd89fb9d08",
         "5baeb3ed6564926e8674a5fdbc25d1bea6c6c5f43a5a989dbd75fcf6f086d0ea",
+        "14503fcf64bb656c8d1bd0dc399b52d5a59415013592177f6c746c09dbdf479d",
+        "8c3ed8491c0e6065d44752ed882028e5ea51f10d83ce666ad3e7b8a3b14d55ed",
+        "24a36ad2a511b9f5ae9b9b6f854efac9227dab216b78167c4b62c6b7fcdc9af4",
         "76fe87b53ab699f3de64b98b935cf6ae1e05eb0a0e50223ac2ff4b177b1b3575",
+        "079dace49c2e05f8f647c2a59e1b6461fc19b3e309f6758e1c710fc2c54d86ea",
         "922b4aad5bda301d9309039666fb88a5a111463503eac5c46eaaf42e663408b2",
+        "38eeecccf3dff5383a42e9165b0be4036c70ea4411bcb06c949ce3efb5b96f10",
         "de31c235eb7a4cb932a8c2398b6309501d3ac34dab3b1bd181befa4f3c07f263",
         "8be2dcd41e49df7651325805bc1f77d39b4c4febfdd835d7d46c85fa308faeac",
         "22d4d675b11c972f93c43ac67dfeca325819fa5026a2eb7f5f233779ea8898b7",
+        "4a1292339b3b39894368e4af2208d2dc600be461b79d8c978b7d7c501c840097",
+        "b1d02284782c0feedf235b3555d338af4eb5f7b418bf8f3f04fca8f9b4150e41",
+        "dbe84ba2bee1b5b15b77452a04bd15c233f9060d6a26d536b5ee7b0ed4f1fb53",
+        "73a046dd2112b00cf097ba6184544480ef02a4c5d1b38b6c9c475e95a9de9833",
         "35ad86b58a82c4f26a2b40c06bd6ceef73053a596aa42d71e8c5bd495b6e2465",
         "a49f9057c8c2a60020f10af1fcf5d728d957efec6b88c8cbc2f6fc95f2dcd83c",
+        "925c3ce42c17843cbb10195b35fb297747bee5fa24fc2718013e6ce8ec8c13cf",
         "80a7f6404b851fed9403a0d1865fc13e9c8f32ce14b38103c0e3be174787b9ba",
+        "f5c41e0952dfb9affec84ff7c106bceb37194a6d18444920ea025dbe2315374c",
+        "e2b6fb35a02dfeaa072b9af55ea84e5c37dc5b27e88a027e1287620b913fcd6b",
         "8990f04a1b1eda8e41ab30c233f230e2580ce8cc202924d1fb5f88117a7eb18a",
+        "053dcbe5525e184359f3f470c5f7f794332feae16a88f93e850d700f0e84a454",
         "1cc471d0fbf67df39881f37be5720ffd30a37ca06a30ab9522af88a1a7116221",
         "88c31605ad01c5faaa633877828b4afdb92245de8c222120644c282d9e9a3ccc",
         "f1291af200b991459a6ab6541f07620d142a07eff6951e3151665a221db7a389",
+        "68900ad4f527c7e2a66ea43546a63eca24d9644ab3e86bd580f41fa7920bf70f",
         "1f6d6b416b232603c6c16867c05940b78b5694d2e12ecd244a110cc08b4bf927",
         "077b4003029093ff2d4c69d13653c2edbd4986a713b12dd609af6d3806e016a0",
+        "de2b94f4808748ccf8fbf12a875fee4a830d880355c85fc9135f225a84dee821",
+        "edfab5b047c5bd4e2a6a7215548adc8f9aad791ffa65c00aae5f4475db125034",
+        "0af6603a4f3a39388d9f846e36e9b6ae3bb2f56cdde9802b56f61f6ae353a080",
         "6a1f2e4e0899b2e9827c86b8145ec8c924193ad57416177214a30c676234b187",
+        "16d458b10824cf985123ab39b6995f177beefc42bf3b9ce1d6944f9a1313ac87",
+        "5f969c059adac81f9b477a546f71b94be811b903c9da7cbd77e8ef93eb832a8f",
         "1a4e961386ff4c4f9f6ccb4dd60edf9596d8e683f5524eeba54329729a60f64a"
       ],
       "series_id": "ecdsafail:point-add:log2-qubit-toffoli",
