@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "challenges": [
     {
       "active_evaluation_id": null,
@@ -15,7 +15,7 @@
       "pareto_policies": null,
       "project": "ecdsafail",
       "repository": "https://github.com/Layr-Labs/ecdsafail-challenge",
-      "source_ref": "50481ef5c5c5cbb1e4356048e136f853a9ed09d5",
+      "source_ref": "1d3bf2b69ff92dc75cfe005d8c16931391915668",
       "source_url": "https://api.yukon.org/api/benchmarks/1ffb695a-309b-46b6-a728-2f97d8c7be74/submissions",
       "status": "open",
       "track": "point-add",
@@ -2751,87 +2751,87 @@
     }
   ],
   "evidence_counts": {
-    "ai-reviewed-analytic-claim": 1912,
-    "executed-circuit-evaluator": 4351,
+    "ai-reviewed-analytic-claim": 1915,
+    "executed-circuit-evaluator": 4376,
     "human-reviewed-analytic-claim": 13
   },
-  "observation_count": 6276,
+  "observation_count": 6304,
   "observations_file": "observations.json.gz",
-  "observations_sha256": "4386e63d031c5641f0a0042ebf286a9268ac18176e32e462aab6867301e1a0b6",
+  "observations_sha256": "b49b75433b633a77fd9d84b306aa3769ad26ec549db46ae8f8c7e55c8afc6652",
   "refresh_changes": {
-    "added": 41
+    "added": 28
   },
   "schema": "btc-observatory-ledger-v1",
   "sources": [
     {
       "api_url": "https://api.yukon.org/api/benchmarks/1ffb695a-309b-46b6-a728-2f97d8c7be74/submissions",
       "benchmark_id": "1ffb695a-309b-46b6-a728-2f97d8c7be74",
-      "bytes": 56260512,
+      "bytes": 56455053,
       "complete": true,
-      "etag": "\"083e25366a21cfc80fbb9113f4ce3f48\"",
-      "fetched_at": "2026-12-16T21:13:17.637623Z",
-      "last_successful_at": "2026-12-16T21:13:17.637623Z",
+      "etag": "\"ac45d05f2d9b2a206eb9a690f743f1b4\"",
+      "fetched_at": "2026-12-17T06:05:11.559707Z",
+      "last_successful_at": "2026-12-17T06:05:11.559707Z",
       "normalizer_version": "yukon-observations-v1",
-      "observation_count": 4351,
+      "observation_count": 4376,
       "project": "ecdsafail",
-      "raw_path": "raw/083e25366a21cfc80fbb9113f4ce3f483bcb90cadb1a8017cde079dde2046e47.json.gz",
-      "raw_sha256": "083e25366a21cfc80fbb9113f4ce3f483bcb90cadb1a8017cde079dde2046e47",
+      "raw_path": "raw/ac45d05f2d9b2a206eb9a690f743f1b40e3662799612ef52144493e031d5b113.json.gz",
+      "raw_sha256": "ac45d05f2d9b2a206eb9a690f743f1b40e3662799612ef52144493e031d5b113",
       "source_id": "yukon:1ffb695a-309b-46b6-a728-2f97d8c7be74",
-      "submission_count": 4854,
+      "submission_count": 4879,
       "success": true
     },
     {
       "api_url": "https://api.yukon.org/api/benchmarks/29c9499d-9f4d-47e6-b99f-c8424cc534a5/submissions",
       "benchmark_id": "29c9499d-9f4d-47e6-b99f-c8424cc534a5",
-      "bytes": 18485517,
+      "bytes": 18573373,
       "complete": false,
-      "etag": "\"973057332bf55aa387f1a97ae64678fb\"",
-      "fetched_at": "2026-12-16T21:13:17.638709Z",
+      "etag": "\"342bf610190f6711d50de6c7dbeafa91\"",
+      "fetched_at": "2026-12-17T06:05:11.560653Z",
       "last_successful_at": "2026-12-02T15:11:16.326452Z",
       "normalizer_version": "yukon-observations-v1",
       "observation_count": 288,
       "project": "hashsmash",
-      "raw_path": "raw/973057332bf55aa387f1a97ae64678fb8a35ad2c329e66ecac0b5f99ac5bc1a7.json.gz",
-      "raw_sha256": "973057332bf55aa387f1a97ae64678fb8a35ad2c329e66ecac0b5f99ac5bc1a7",
+      "raw_path": "raw/342bf610190f6711d50de6c7dbeafa918a3915b82edb6d3938e492ad9c202f05.json.gz",
+      "raw_sha256": "342bf610190f6711d50de6c7dbeafa918a3915b82edb6d3938e492ad9c202f05",
       "source_id": "yukon:29c9499d-9f4d-47e6-b99f-c8424cc534a5",
-      "submission_count": 1279,
+      "submission_count": 1285,
       "success": false
     },
     {
       "api_url": "https://api.yukon.org/api/benchmarks/3cd7f30b-4288-4174-b09e-666853c0ca14/submissions",
       "benchmark_id": "3cd7f30b-4288-4174-b09e-666853c0ca14",
-      "bytes": 16594649,
+      "bytes": 16766993,
       "complete": true,
-      "etag": "\"efe0a84c4d4ba208920b45bb40367752\"",
-      "fetched_at": "2026-12-16T21:13:17.638273Z",
-      "last_successful_at": "2026-12-16T21:13:17.638273Z",
+      "etag": "\"12f5d89154dcf10304a7a7b3f4ba1746\"",
+      "fetched_at": "2026-12-17T06:05:11.560039Z",
+      "last_successful_at": "2026-12-17T06:05:11.560039Z",
       "normalizer_version": "yukon-observations-v1",
-      "observation_count": 392,
+      "observation_count": 395,
       "project": "curvesmash",
-      "raw_path": "raw/efe0a84c4d4ba208920b45bb40367752711d6464b6e07979e90febb0c9040b3e.json.gz",
-      "raw_sha256": "efe0a84c4d4ba208920b45bb40367752711d6464b6e07979e90febb0c9040b3e",
+      "raw_path": "raw/12f5d89154dcf10304a7a7b3f4ba1746a9a22f3659d09a5f20ff5cc13633b3b7.json.gz",
+      "raw_sha256": "12f5d89154dcf10304a7a7b3f4ba1746a9a22f3659d09a5f20ff5cc13633b3b7",
       "source_id": "yukon:3cd7f30b-4288-4174-b09e-666853c0ca14",
-      "submission_count": 1216,
+      "submission_count": 1227,
       "success": true
     },
     {
       "api_url": "https://api.yukon.org/api/benchmarks",
-      "bytes": 988580,
+      "bytes": 988808,
       "complete": true,
       "etag": null,
-      "fetched_at": "2026-12-16T21:13:17.405160Z",
-      "last_successful_at": "2026-12-16T21:13:17.405160Z",
-      "raw_path": "raw/2c9d1b1996885d62b13abff98e289da7337c2833a504b8a6428b0f17440d978d.json.gz",
-      "raw_sha256": "2c9d1b1996885d62b13abff98e289da7337c2833a504b8a6428b0f17440d978d",
+      "fetched_at": "2026-12-17T06:05:11.083990Z",
+      "last_successful_at": "2026-12-17T06:05:11.083990Z",
+      "raw_path": "raw/dee16e85d760e32863e6e22db338060d29d7c2e429a0e596216186dc8659b805.json.gz",
+      "raw_sha256": "dee16e85d760e32863e6e22db338060d29d7c2e429a0e596216186dc8659b805",
       "source_id": "yukon:catalog",
       "success": true
     }
   ],
   "status": "partial",
   "status_counts": {
-    "accepted": 742,
-    "ai-qualified": 1912,
-    "evaluated": 3622
+    "accepted": 743,
+    "ai-qualified": 1915,
+    "evaluated": 3646
   },
-  "updated_at": "2026-12-16T21:13:21.541573+00:00"
+  "updated_at": "2026-12-17T06:05:14.810933+00:00"
 }
