@@ -9583,6 +9583,7 @@ z
      <use xlink:href="#ma3f8f15230" x="170.959285" y="478.301136" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.959285" y="560.292455" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.959285" y="484.892539" style="fill: #768c9b; fill-opacity: 0.17"/>
+     <use xlink:href="#ma3f8f15230" x="170.959285" y="482.863909" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.959285" y="484.892449" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.959285" y="482.353696" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.959285" y="566.07149" style="fill: #768c9b; fill-opacity: 0.17"/>
@@ -9591,6 +9592,7 @@ z
      <use xlink:href="#ma3f8f15230" x="170.959285" y="477.611129" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.959285" y="485.777659" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.959285" y="467.866857" style="fill: #768c9b; fill-opacity: 0.17"/>
+     <use xlink:href="#ma3f8f15230" x="170.959285" y="482.935223" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.959285" y="489.766491" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.959285" y="509.157031" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.959285" y="483.055391" style="fill: #768c9b; fill-opacity: 0.17"/>
@@ -9598,7 +9600,10 @@ z
      <use xlink:href="#ma3f8f15230" x="170.959285" y="484.012507" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.959285" y="476.874666" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.959285" y="491.630744" style="fill: #768c9b; fill-opacity: 0.17"/>
+     <use xlink:href="#ma3f8f15230" x="170.959285" y="483.246245" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.959285" y="478.043105" style="fill: #768c9b; fill-opacity: 0.17"/>
+     <use xlink:href="#ma3f8f15230" x="170.959285" y="483.83177" style="fill: #768c9b; fill-opacity: 0.17"/>
+     <use xlink:href="#ma3f8f15230" x="170.959285" y="519.405949" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.959285" y="485.366983" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.959285" y="485.285756" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="170.959285" y="493.534233" style="fill: #768c9b; fill-opacity: 0.17"/>
@@ -10832,7 +10837,7 @@ z
    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #526779" transform="translate(75.6 771.772925)">Absent bands mean insufficient residual history; zero-width bands are uncalibrated, not certainty.</text>
   </g>
   <g id="text_93">
-   <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="75.6" y="779.558813" transform="rotate(-0 75.6 779.558813)">Source snapshot updated 2026-12-17T13:24:41.576835+00:00. Definitions and limitations: docs/FORECAST_METHOD.md and the observatory report.</text>
+   <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="75.6" y="779.558813" transform="rotate(-0 75.6 779.558813)">Source snapshot updated 2026-12-17T22:14:07.216289+00:00. Definitions and limitations: docs/FORECAST_METHOD.md and the observatory report.</text>
   </g>
   <g id="legend_1">
    <g id="line2d_142">

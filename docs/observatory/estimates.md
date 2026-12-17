@@ -269,7 +269,7 @@ An executed circuit-component score. It excludes full Shor, depth, error correct
 **Milestone:** Point-addition qubits × Toffoli gates at most 100 million.
 **Forecast anchor:** 2026-12-17; durations and bootstrap ranges below are measured from this date.
 **Metric:** log2(logical-qubits*Toffoli-gates); current **29.7041475**; normalization baseline **33.3248081**.
-**History:** 4395 selected observations, 174 publication days, 118 frontier dates, 57 frontier dates in the fit window.
+**History:** 4400 selected observations, 174 publication days, 118 frontier dates, 57 frontier dates in the fit window.
 **Cohort:** `ecdsafail:36b91acc044926a252ed8a56`. **Evidence:** executed.
 
 | Scenario | Effective order | Milestone crossing | 90% bootstrap range from anchor | Noncrossing draws |
