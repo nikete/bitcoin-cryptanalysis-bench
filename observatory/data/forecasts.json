@@ -12,10 +12,10 @@
     "Every history is reconstructed from currently valid upstream records; it is not a replay of contemporaneous community beliefs."
   ],
   "config_sha256": "8adff94144a7e34a8b1e5beb3e47a34481145be67d9fd9e136c6928382d9c4c5",
-  "observations_sha256": "b58aeeb3d9eb52f94dfcb5024a3ef463591d42c5d04497583be1c157f3759d8c",
+  "observations_sha256": "14aaa539b2ed86ed2549955a863fc5a4fae8b90987bdc29daa63fbeffb36a37e",
   "schema": "btc-observatory-forecasts-v1",
   "status": "partial",
-  "updated_at": "2026-12-19T12:28:40.629461+00:00",
+  "updated_at": "2026-12-19T21:28:19.572878+00:00",
   "views": [
     {
       "baseline_value": 128,
