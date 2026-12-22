@@ -2,7 +2,7 @@
 
 **A complementary live aggregator of upstream research, with explicit conditional milestone clocks.**
 
-Data checked: **2026-12-21T15:43:58.478270+00:00**. Scenario anchor: **2026-12-21** (UTC publication-day resolution). Snapshot status: **partial**.
+Data checked: **2026-12-22T00:47:01.482228+00:00**. Scenario anchor: **2026-12-22** (UTC publication-day resolution). Snapshot status: **partial**.
 
 Upstream improvements flow into the observation ledger, compatible frontiers, transfer queue and forecasts. The original projects retain credit and authority over their results. Local benchmark scores require separate execution and verification.
 
@@ -12,13 +12,13 @@ Each row names its own success predicate and budget. A finite crossing is what c
 
 | Series / evidence | Current metric | Rate continuation | Acceleration continuation | Jerk continuation |
 |---|---:|---|---|---|
-| Full-size secp256k1 · exploratory claims · target: Full-size ECDLP at 2^80 target-group operations | 122.573 | 2031-06-11 · 4.47 years | No finite crossing | No finite crossing |
+| Full-size secp256k1 · exploratory claims · target: Full-size ECDLP at 2^80 target-group operations | 122.573 | 2031-07-04 · 4.53 years | No finite crossing | No finite crossing |
 | Full-size secp256k1 · human accepted · target: Full-size ECDLP at 2^80 target-group operations | 128 | No finite crossing | No finite crossing | No finite crossing |
 | 39-round SHA-256 · exploratory claims · target: 39-round collision at normalized time-memory cost 2^80 · stale source anchor: 2026-12-02 | 90.671 | 2026-12-16 · 13.0 days | No finite crossing | No finite crossing |
 | 39-round SHA-256 · human accepted · target: 39-round collision at normalized time-memory cost 2^80 · stale source anchor: 2026-12-02 | 94.0866 | 2026-12-25 · 22.5 days | No finite crossing | No finite crossing |
 | 64-round collision · cost ceiling 2^100 · target: 64-round SHA-256 collision with normalized cost at most 2^100 · stale source anchor: 2026-12-02 | 39 | No finite crossing | No finite crossing | No finite crossing |
 | 64-round collision · human accepted · target: 64-round collision with normalized cost at most 2^100 · stale source anchor: 2026-12-02 | 39 | No finite crossing | No finite crossing | No finite crossing |
-| Quantum point addition · component proxy · target: Point-addition qubits × Toffoli gates at most 100 million | 29.7041 | 2029-01-07 · 2.05 years | No finite crossing | 2030-11-18 · 3.91 years |
+| Quantum point addition · component proxy · target: Point-addition qubits × Toffoli gates at most 100 million | 29.7041 | 2029-01-09 · 2.05 years | No finite crossing | 2029-07-15 · 2.56 years |
 | Full SHA256d preimage · no matching feed · target: 256-bit SHA256d preimage at 2^80 classical evaluations | 256 | No finite crossing | No finite crossing | No finite crossing |
 
 Metric definitions, exact thresholds, 90% conditional bootstrap intervals, source versions, record counts, coefficients and window sensitivity are in [the detailed estimates](docs/observatory/estimates.md).

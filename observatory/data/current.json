@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "challenges": [
     {
       "active_evaluation_id": null,
@@ -183,7 +183,7 @@
       "repository": "https://github.com/Layr-Labs/curvesma.sh",
       "source_ref": "8e5f4857888ddefd6fdf646419484abfdb07a651",
       "source_url": "https://api.yukon.org/api/benchmarks/3cd7f30b-4288-4174-b09e-666853c0ca14/submissions",
-      "status": "open",
+      "status": "paused",
       "track": "secp256k1-ecdlp",
       "warnings": []
     }
@@ -2757,7 +2757,7 @@
   },
   "observation_count": 6336,
   "observations_file": "observations.json.gz",
-  "observations_sha256": "fed20d24ee09c0d0edcaeb8f01613b60d0becc6bdfdc7bf7e3b93d9a3ce9f3cd",
+  "observations_sha256": "0e4c22c40df1d32730a437ef3503e25c1d23d14f01b1a9a6588300ebcecef62c",
   "refresh_changes": {},
   "schema": "btc-observatory-ledger-v1",
   "sources": [
@@ -2767,8 +2767,8 @@
       "bytes": 56702520,
       "complete": true,
       "etag": "\"41cb64d17d08d5331d029308f8f33799\"",
-      "fetched_at": "2026-12-21T15:43:55.151314Z",
-      "last_successful_at": "2026-12-21T15:43:55.151314Z",
+      "fetched_at": "2026-12-22T00:46:57.755127Z",
+      "last_successful_at": "2026-12-22T00:46:57.755127Z",
       "normalizer_version": "yukon-observations-v1",
       "observation_count": 4405,
       "project": "ecdsafail",
@@ -2781,18 +2781,18 @@
     {
       "api_url": "https://api.yukon.org/api/benchmarks/29c9499d-9f4d-47e6-b99f-c8424cc534a5/submissions",
       "benchmark_id": "29c9499d-9f4d-47e6-b99f-c8424cc534a5",
-      "bytes": 20805733,
+      "bytes": 21264522,
       "complete": false,
-      "etag": "\"0df6b417c5527abc9b6a1a3876fde327\"",
-      "fetched_at": "2026-12-21T15:43:55.152317Z",
+      "etag": "\"299b9c2fc9438b50b9a3363a7dc35abc\"",
+      "fetched_at": "2026-12-22T00:46:57.756015Z",
       "last_successful_at": "2026-12-02T15:11:16.326452Z",
       "normalizer_version": "yukon-observations-v1",
-      "observation_count": 429,
+      "observation_count": 444,
       "project": "hashsmash",
-      "raw_path": "raw/0df6b417c5527abc9b6a1a3876fde3275779cd879b17ab6e7de6650fb9c4e490.json.gz",
-      "raw_sha256": "0df6b417c5527abc9b6a1a3876fde3275779cd879b17ab6e7de6650fb9c4e490",
+      "raw_path": "raw/299b9c2fc9438b50b9a3363a7dc35abcc83f0ca68c8e4c789cf4c9af55abb0d7.json.gz",
+      "raw_sha256": "299b9c2fc9438b50b9a3363a7dc35abcc83f0ca68c8e4c789cf4c9af55abb0d7",
       "source_id": "yukon:29c9499d-9f4d-47e6-b99f-c8424cc534a5",
-      "submission_count": 1449,
+      "submission_count": 1478,
       "success": false
     },
     {
@@ -2801,8 +2801,8 @@
       "bytes": 17129789,
       "complete": true,
       "etag": "\"f8d112f9b68769a3882f0938d1ca6ee7\"",
-      "fetched_at": "2026-12-21T15:43:55.151706Z",
-      "last_successful_at": "2026-12-21T15:43:55.151706Z",
+      "fetched_at": "2026-12-22T00:46:57.755479Z",
+      "last_successful_at": "2026-12-22T00:46:57.755479Z",
       "normalizer_version": "yukon-observations-v1",
       "observation_count": 398,
       "project": "curvesmash",
@@ -2814,13 +2814,13 @@
     },
     {
       "api_url": "https://api.yukon.org/api/benchmarks",
-      "bytes": 3040830,
+      "bytes": 3039838,
       "complete": true,
       "etag": null,
-      "fetched_at": "2026-12-21T15:43:54.140369Z",
-      "last_successful_at": "2026-12-21T15:43:54.140369Z",
-      "raw_path": "raw/51a6620a60a8bfdf0e7cd002081d6f2a9b9ef846fddd86c91bc3be4eec9bddae.json.gz",
-      "raw_sha256": "51a6620a60a8bfdf0e7cd002081d6f2a9b9ef846fddd86c91bc3be4eec9bddae",
+      "fetched_at": "2026-12-22T00:46:57.446798Z",
+      "last_successful_at": "2026-12-22T00:46:57.446798Z",
+      "raw_path": "raw/503c11067977e6e53e6535ceb52b32dafdcea0ace759162d73a5c73eaf5b0b26.json.gz",
+      "raw_sha256": "503c11067977e6e53e6535ceb52b32dafdcea0ace759162d73a5c73eaf5b0b26",
       "source_id": "yukon:catalog",
       "success": true
     }
@@ -2831,5 +2831,5 @@
     "ai-qualified": 1918,
     "evaluated": 3675
   },
-  "updated_at": "2026-12-21T15:43:58.478270+00:00"
+  "updated_at": "2026-12-22T00:47:01.482228+00:00"
 }
