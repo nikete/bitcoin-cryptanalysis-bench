@@ -10,41 +10,41 @@ Upstream analytical claims, including AI-qualified submissions; no full-size DLP
 
 **Milestone:** Full-size ECDLP at 2^80 target-group operations.
 **Forecast anchor:** 2026-12-22; durations and bootstrap ranges below are measured from this date.
-**Metric:** log2(target-group-operation-equivalents); current **122.57261**; normalization baseline **128**.
-**History:** 109 selected observations, 22 publication days, 20 frontier dates, 20 frontier dates in the fit window.
-**Cohort:** `curvesmash:cda0301c369ef57a81531c89`. **Evidence:** published.
+**Metric:** log2(target-group-operation-equivalents); current **122.516088**; normalization baseline **128**.
+**History:** 3 selected observations, 1 publication days, 1 frontier dates, 1 frontier dates in the fit window.
+**Cohort:** `curvesmash:9fa3e67ac9ace5cba5f54b08`. **Evidence:** published.
 
 | Scenario | Effective order | Milestone crossing | 90% bootstrap range from anchor | Noncrossing draws |
 |---|---:|---|---|---:|
-| Current rate | 1 | 2031-07-04 · 4.53 years | 2.51 years — 8.24 years | 0/1000 |
-| Constant acceleration | 2 | No finite crossing | 8.9 months — ∞ | 894/1000 |
-| Constant jerk | 3 | No finite crossing | ∞ — ∞ | 970/1000 |
+| Current rate | 0 | No finite crossing | Unidentified from this history (no bootstrap interval) | 0/0 |
+| Constant acceleration | 0 | No finite crossing | Unidentified from this history (no bootstrap interval) | 0/0 |
+| Constant jerk | 0 | No finite crossing | Unidentified from this history (no bootstrap interval) | 0/0 |
 
 Derivatives are in oriented metric units per year, year² and year³. Positive means progress. Each model estimates its own derivatives; these are different continuation assumptions.
 
 | Scenario | Rate | Acceleration | Jerk | Rolling predictions | Model MAE | Linear MAE | Persistence MAE | Reliability |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| Current rate | 9.3987 | 0 | 0 | 18 | 0.0419155 | 0.0419155 | 0.0366113 | low |
-| Constant acceleration | 0.491018 | -186.461 | 0 | 17 | 0.0548749 | 0.0443714 | 0.0387517 | low |
-| Constant jerk | -15.9909 | -1094.64 | -19630.7 | 16 | 0.0434201 | 0.0443611 | 0.0383721 | low |
+| Current rate | 0 | 0 | 0 | 0 | Unavailable | Unavailable | Unavailable | low |
+| Constant acceleration | 0 | 0 | 0 | 0 | Unavailable | Unavailable | Unavailable | low |
+| Constant jerk | 0 | 0 | 0 | 0 | Unavailable | Unavailable | Unavailable | low |
 
 ### Window sensitivity
 
 | History window | Rate | Acceleration | Jerk |
 |---|---|---|---|
-| 30 days | 2031-07-26 · 4.59 years | No finite crossing | No finite crossing |
-| 90 days | 2031-07-04 · 4.53 years | No finite crossing | No finite crossing |
-| 180 days | 2031-07-04 · 4.53 years | No finite crossing | No finite crossing |
-| All history | 2031-07-04 · 4.53 years | No finite crossing | No finite crossing |
+| 30 days | No finite crossing | No finite crossing | No finite crossing |
+| 90 days | No finite crossing | No finite crossing | No finite crossing |
+| 180 days | No finite crossing | No finite crossing | No finite crossing |
+| All history | No finite crossing | No finite crossing | No finite crossing |
 
 ### Interpretation limits
 
-- 289 older/incompatible-cohort observations are retained as context, excluded from the fit.
+- 398 older/incompatible-cohort observations are retained as context, excluded from the fit.
 - Extrapolations of a selected metric and threshold; not probabilities or dates of a Bitcoin break
-- A single as-of plateau boundary represents the published frontier; it is not an independent record
-- **Current rate:** Rolling-origin error exceeds persistence; the scenario has no demonstrated predictive advantage over an unchanged frontier.
-- **Constant acceleration:** Higher-order model did not beat the linear model on the available rolling origins; Rolling-origin error exceeds persistence; the scenario has no demonstrated predictive advantage over an unchanged frontier.
-- **Constant jerk:** Rolling-origin error exceeds persistence; the scenario has no demonstrated predictive advantage over an unchanged frontier; Fitted initial pace is negative; the plotted record envelope plateaus until a new maximum.
+- Sparse record dates: unidentifiable acceleration/jerk coefficients are set to zero
+- **Current rate:** Only degree 0 is identifiable; higher derivatives are explicitly zero; Insufficient rolling-origin validation; this scenario lacks held-out support.
+- **Constant acceleration:** Only degree 0 is identifiable; higher derivatives are explicitly zero; Insufficient rolling-origin validation; this scenario lacks held-out support.
+- **Constant jerk:** Only degree 0 is identifiable; higher derivatives are explicitly zero; Insufficient rolling-origin validation; this scenario lacks held-out support.
 
 ## secp256k1: human-accepted bounds
 
@@ -54,7 +54,7 @@ Only human-accepted claims under the selected current evaluator; older policies 
 **Forecast anchor:** 2026-12-22; durations and bootstrap ranges below are measured from this date.
 **Metric:** log2(target-group-operation-equivalents); current **128**; normalization baseline **128**.
 **History:** 0 selected observations, 0 publication days, 1 frontier dates (includes the assumed baseline; no empirical record), 1 frontier dates in the fit window.
-**Cohort:** `curvesmash:cda0301c369ef57a81531c89`. **Evidence:** human.
+**Cohort:** `curvesmash:9fa3e67ac9ace5cba5f54b08`. **Evidence:** human.
 
 | Scenario | Effective order | Milestone crossing | 90% bootstrap range from anchor | Noncrossing draws |
 |---|---:|---|---|---:|
@@ -270,7 +270,7 @@ An executed circuit-component score. It excludes full Shor, depth, error correct
 **Milestone:** Point-addition qubits × Toffoli gates at most 100 million.
 **Forecast anchor:** 2026-12-22; durations and bootstrap ranges below are measured from this date.
 **Metric:** log2(logical-qubits*Toffoli-gates); current **29.7041475**; normalization baseline **33.3248081**.
-**History:** 4408 selected observations, 177 publication days, 118 frontier dates, 57 frontier dates in the fit window.
+**History:** 4411 selected observations, 177 publication days, 118 frontier dates, 57 frontier dates in the fit window.
 **Cohort:** `ecdsafail:36b91acc044926a252ed8a56`. **Evidence:** executed.
 
 | Scenario | Effective order | Milestone crossing | 90% bootstrap range from anchor | Noncrossing draws |
