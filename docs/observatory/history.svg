@@ -1864,7 +1864,7 @@ L 1026.284211 468.278056
 " clip-path="url(#p175085f64a)" style="fill: none; stroke-dasharray: 7.04,1.76,1.1,1.76; stroke-dashoffset: 0; stroke: #8064a2; stroke-opacity: 0.7; stroke-width: 1.1"/>
    </g>
    <g id="text_72">
-    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163246" x="605.781818" y="641.107313" transform="rotate(-0 605.781818 641.107313)">4405 reported entries; 118 record dates. Dots are observations; colored traces are fitted values.</text>
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163246" x="605.781818" y="641.107313" transform="rotate(-0 605.781818 641.107313)">4408 reported entries; 118 record dates. Dots are observations; colored traces are fitted values.</text>
    </g>
    <g id="text_73">
     <text style="font-size: 7.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="605.781818" y="661.305389" transform="rotate(-0 605.781818 661.305389)">An executed circuit-component score. It excludes full Shor, depth, error correction and physical...</text>
@@ -6292,6 +6292,9 @@ z
      <use xlink:href="#ma3f8f15230" x="1022.408612" y="512.714019" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="1022.408612" y="511.385244" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="1024.346411" y="516.930075" style="fill: #768c9b; fill-opacity: 0.17"/>
+     <use xlink:href="#ma3f8f15230" x="1026.284211" y="525.77826" style="fill: #768c9b; fill-opacity: 0.17"/>
+     <use xlink:href="#ma3f8f15230" x="1026.284211" y="532.880613" style="fill: #768c9b; fill-opacity: 0.17"/>
+     <use xlink:href="#ma3f8f15230" x="1026.284211" y="532.456542" style="fill: #768c9b; fill-opacity: 0.17"/>
     </g>
    </g>
    <g id="line2d_101">
@@ -6673,7 +6676,7 @@ L 1026.284211 467.866857
    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #526779" transform="translate(75.6 771.772925)">Absent bands mean insufficient residual history; zero-width bands are uncalibrated, not certainty.</text>
   </g>
   <g id="text_78">
-   <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="75.6" y="779.558813" transform="rotate(-0 75.6 779.558813)">Source snapshot updated 2026-12-22T00:47:01.482228+00:00. Definitions and limitations: docs/FORECAST_METHOD.md and the observatory report.</text>
+   <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="75.6" y="779.558813" transform="rotate(-0 75.6 779.558813)">Source snapshot updated 2026-12-22T14:19:04.658439+00:00. Definitions and limitations: docs/FORECAST_METHOD.md and the observatory report.</text>
   </g>
   <g id="legend_1">
    <g id="line2d_102">
