@@ -668,6 +668,11 @@ z
      <use xlink:href="#m353ab62d8b" x="152.720955" y="222.93913" style="fill: #768c9b; fill-opacity: 0.45"/>
      <use xlink:href="#m353ab62d8b" x="154.060163" y="219.58599" style="fill: #768c9b; fill-opacity: 0.45"/>
      <use xlink:href="#m353ab62d8b" x="154.060163" y="219.589226" style="fill: #768c9b; fill-opacity: 0.45"/>
+     <use xlink:href="#m353ab62d8b" x="154.060163" y="224.092518" style="fill: #768c9b; fill-opacity: 0.45"/>
+     <use xlink:href="#m353ab62d8b" x="154.060163" y="223.929058" style="fill: #768c9b; fill-opacity: 0.45"/>
+     <use xlink:href="#m353ab62d8b" x="154.060163" y="223.958778" style="fill: #768c9b; fill-opacity: 0.45"/>
+     <use xlink:href="#m353ab62d8b" x="154.060163" y="224.345139" style="fill: #768c9b; fill-opacity: 0.45"/>
+     <use xlink:href="#m353ab62d8b" x="154.060163" y="224.374859" style="fill: #768c9b; fill-opacity: 0.45"/>
     </g>
    </g>
    <g id="PathCollection_2">
@@ -6553,7 +6558,7 @@ L 656.118607 748.761141
    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #526779" transform="translate(75.6 1012.432925)">Absent bands mean insufficient residual history; zero-width bands are uncalibrated, not certainty.</text>
   </g>
   <g id="text_141">
-   <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="75.6" y="1025.762813" transform="rotate(-0 75.6 1025.762813)">Source snapshot updated 2026-12-23T14:02:15.703686+00:00. Definitions and limitations: docs/FORECAST_METHOD.md and the observatory report.</text>
+   <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="75.6" y="1025.762813" transform="rotate(-0 75.6 1025.762813)">Source snapshot updated 2026-12-23T23:12:20.563188+00:00. Definitions and limitations: docs/FORECAST_METHOD.md and the observatory report.</text>
   </g>
   <g id="legend_1">
    <g id="line2d_219">

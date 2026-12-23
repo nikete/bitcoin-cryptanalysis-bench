@@ -11,7 +11,7 @@ Upstream analytical claims, including AI-qualified submissions; no full-size DLP
 **Milestone:** Full-size ECDLP at 2^80 target-group operations.
 **Forecast anchor:** 2026-12-23; durations and bootstrap ranges below are measured from this date.
 **Metric:** log2(target-group-operation-equivalents); current **122.497346**; normalization baseline **128**.
-**History:** 5 selected observations, 2 publication days, 2 frontier dates, 2 frontier dates in the fit window.
+**History:** 10 selected observations, 2 publication days, 2 frontier dates, 2 frontier dates in the fit window.
 **Cohort:** `curvesmash:9fa3e67ac9ace5cba5f54b08`. **Evidence:** published.
 
 | Scenario | Effective order | Milestone crossing | 90% bootstrap range from anchor | Noncrossing draws |

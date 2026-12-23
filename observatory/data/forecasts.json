@@ -12,10 +12,10 @@
     "Every history is reconstructed from currently valid upstream records; it is not a replay of contemporaneous community beliefs."
   ],
   "config_sha256": "8adff94144a7e34a8b1e5beb3e47a34481145be67d9fd9e136c6928382d9c4c5",
-  "observations_sha256": "e7bb8127349ce00fcffc913880b38d96dd539fb9b60919825ed03c21d2601e25",
+  "observations_sha256": "dab32f0ef350f95792c8199b0ca7f3c3dff70ed0509fcfafc72f664b4036a1af",
   "schema": "btc-observatory-forecasts-v1",
   "status": "partial",
-  "updated_at": "2026-12-23T14:02:15.703686+00:00",
+  "updated_at": "2026-12-23T23:12:20.563188+00:00",
   "views": [
     {
       "baseline_value": 128,
@@ -2901,6 +2901,36 @@
             "kind": "published",
             "source_id": "0aacc77c7656d476542dbae296347d74aef6c0f311eb1c51bca1c82a0f8bba67",
             "value": 122.49952376121153
+          },
+          {
+            "date": "2026-12-23",
+            "kind": "published",
+            "source_id": "1433dc1ad099c377142e296159ed872cf902c563e489d4a7235f2eb4a96d7540",
+            "value": 125.53
+          },
+          {
+            "date": "2026-12-23",
+            "kind": "published",
+            "source_id": "2745a1e1a6851988aec1933fc4d422e90c5497eddbd15b58964ac5e4607a8f10",
+            "value": 125.42
+          },
+          {
+            "date": "2026-12-23",
+            "kind": "published",
+            "source_id": "586af97cf8b82ababc38af5ece15ef11aeb3871a99a912b92b88743520f02f84",
+            "value": 125.44
+          },
+          {
+            "date": "2026-12-23",
+            "kind": "published",
+            "source_id": "89fd61cb1d08ff8e7928447b04eeda487a9e889d376553e584bc92c2969f4aac",
+            "value": 125.7
+          },
+          {
+            "date": "2026-12-23",
+            "kind": "published",
+            "source_id": "95c0c2ce5e1b9df6182b2fe5a5c72af7c04b9e728d6989ffb74c455322ff7a15",
+            "value": 125.72
           }
         ],
         "policy": {
@@ -8805,6 +8835,11 @@
         "c93b76b1ae872476c3447ff0f44fa94d7266971a9e7594ee858e043f2e14e08c",
         "6df9de7baba1dd90cbb98012e4171c5c723f91242ec4bb5bd446c29288b73723",
         "cb8157ad5b34d5d476a5be3ec14911a4b498594d92c563be82321a340e554f0c",
+        "2745a1e1a6851988aec1933fc4d422e90c5497eddbd15b58964ac5e4607a8f10",
+        "89fd61cb1d08ff8e7928447b04eeda487a9e889d376553e584bc92c2969f4aac",
+        "1433dc1ad099c377142e296159ed872cf902c563e489d4a7235f2eb4a96d7540",
+        "95c0c2ce5e1b9df6182b2fe5a5c72af7c04b9e728d6989ffb74c455322ff7a15",
+        "586af97cf8b82ababc38af5ece15ef11aeb3871a99a912b92b88743520f02f84",
         "0aacc77c7656d476542dbae296347d74aef6c0f311eb1c51bca1c82a0f8bba67",
         "0291fa24172203e76db850a215e5a3e5cb495c74bcd4e71f7c81c3425ff15e76"
       ],
