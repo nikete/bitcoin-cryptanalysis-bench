@@ -10,32 +10,32 @@ Upstream analytical claims, including AI-qualified submissions; no full-size DLP
 
 **Milestone:** Full-size ECDLP at 2^80 target-group operations.
 **Forecast anchor:** 2026-12-23; durations and bootstrap ranges below are measured from this date.
-**Metric:** log2(target-group-operation-equivalents); current **122.499524**; normalization baseline **128**.
-**History:** 4 selected observations, 2 publication days, 2 frontier dates, 2 frontier dates in the fit window.
+**Metric:** log2(target-group-operation-equivalents); current **122.497346**; normalization baseline **128**.
+**History:** 5 selected observations, 2 publication days, 2 frontier dates, 2 frontier dates in the fit window.
 **Cohort:** `curvesmash:9fa3e67ac9ace5cba5f54b08`. **Evidence:** published.
 
 | Scenario | Effective order | Milestone crossing | 90% bootstrap range from anchor | Noncrossing draws |
 |---|---:|---|---|---:|
-| Current rate | 1 | 2034-01-01 · 7.02 years | Unidentified from this history (no bootstrap interval) | 0/0 |
-| Constant acceleration | 1 | 2034-01-01 · 7.02 years | Unidentified from this history (no bootstrap interval) | 0/0 |
-| Constant jerk | 1 | 2034-01-01 · 7.02 years | Unidentified from this history (no bootstrap interval) | 0/0 |
+| Current rate | 1 | 2033-03-09 · 6.21 years | Unidentified from this history (no bootstrap interval) | 0/0 |
+| Constant acceleration | 1 | 2033-03-09 · 6.21 years | Unidentified from this history (no bootstrap interval) | 0/0 |
+| Constant jerk | 1 | 2033-03-09 · 6.21 years | Unidentified from this history (no bootstrap interval) | 0/0 |
 
 Derivatives are in oriented metric units per year, year² and year³. Positive means progress. Each model estimates its own derivatives; these are different continuation assumptions.
 
 | Scenario | Rate | Acceleration | Jerk | Rolling predictions | Model MAE | Linear MAE | Persistence MAE | Reliability |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| Current rate | 6.0498 | 0 | 0 | 0 | Unavailable | Unavailable | Unavailable | low |
-| Constant acceleration | 6.0498 | 0 | 0 | 0 | Unavailable | Unavailable | Unavailable | low |
-| Constant jerk | 6.0498 | 0 | 0 | 0 | Unavailable | Unavailable | Unavailable | low |
+| Current rate | 6.84506 | 0 | 0 | 0 | Unavailable | Unavailable | Unavailable | low |
+| Constant acceleration | 6.84506 | 0 | 0 | 0 | Unavailable | Unavailable | Unavailable | low |
+| Constant jerk | 6.84506 | 0 | 0 | 0 | Unavailable | Unavailable | Unavailable | low |
 
 ### Window sensitivity
 
 | History window | Rate | Acceleration | Jerk |
 |---|---|---|---|
-| 30 days | 2034-01-01 · 7.02 years | 2034-01-01 · 7.02 years | 2034-01-01 · 7.02 years |
-| 90 days | 2034-01-01 · 7.02 years | 2034-01-01 · 7.02 years | 2034-01-01 · 7.02 years |
-| 180 days | 2034-01-01 · 7.02 years | 2034-01-01 · 7.02 years | 2034-01-01 · 7.02 years |
-| All history | 2034-01-01 · 7.02 years | 2034-01-01 · 7.02 years | 2034-01-01 · 7.02 years |
+| 30 days | 2033-03-09 · 6.21 years | 2033-03-09 · 6.21 years | 2033-03-09 · 6.21 years |
+| 90 days | 2033-03-09 · 6.21 years | 2033-03-09 · 6.21 years | 2033-03-09 · 6.21 years |
+| 180 days | 2033-03-09 · 6.21 years | 2033-03-09 · 6.21 years | 2033-03-09 · 6.21 years |
+| All history | 2033-03-09 · 6.21 years | 2033-03-09 · 6.21 years | 2033-03-09 · 6.21 years |
 
 ### Interpretation limits
 
@@ -270,7 +270,7 @@ An executed circuit-component score. It excludes full Shor, depth, error correct
 **Milestone:** Point-addition qubits × Toffoli gates at most 100 million.
 **Forecast anchor:** 2026-12-23; durations and bootstrap ranges below are measured from this date.
 **Metric:** log2(logical-qubits*Toffoli-gates); current **29.7041475**; normalization baseline **33.3248081**.
-**History:** 4412 selected observations, 178 publication days, 118 frontier dates, 57 frontier dates in the fit window.
+**History:** 4415 selected observations, 178 publication days, 118 frontier dates, 57 frontier dates in the fit window.
 **Cohort:** `ecdsafail:36b91acc044926a252ed8a56`. **Evidence:** executed.
 
 | Scenario | Effective order | Milestone crossing | 90% bootstrap range from anchor | Noncrossing draws |
