@@ -12,10 +12,10 @@
     "Every history is reconstructed from currently valid upstream records; it is not a replay of contemporaneous community beliefs."
   ],
   "config_sha256": "8adff94144a7e34a8b1e5beb3e47a34481145be67d9fd9e136c6928382d9c4c5",
-  "observations_sha256": "6466495dd77181b7b449169233dbacce746e42493f32036c49f6e8684d1c03ae",
+  "observations_sha256": "2758cab4cf3046a6279ddc443804acd8cffa5132349efe3c7e2d6b9e1290f2ab",
   "schema": "btc-observatory-forecasts-v1",
   "status": "partial",
-  "updated_at": "2026-12-24T06:21:32.646084+00:00",
+  "updated_at": "2026-12-24T18:54:59.716275+00:00",
   "views": [
     {
       "baseline_value": 128,
@@ -2937,6 +2937,12 @@
             "kind": "published",
             "source_id": "527fd113d0f7932e5ffca381c8ca3f6903d7298cfeb06e8c3b064ec2fda7e311",
             "value": 125.59
+          },
+          {
+            "date": "2026-12-24",
+            "kind": "published",
+            "source_id": "e36c5f5c82e268447109c304bdcb5fa43445739a9f8ef1d8288918a846a0b833",
+            "value": 122.4973463956866
           },
           {
             "date": "2026-12-24",
@@ -8877,6 +8883,7 @@
         "0aacc77c7656d476542dbae296347d74aef6c0f311eb1c51bca1c82a0f8bba67",
         "0291fa24172203e76db850a215e5a3e5cb495c74bcd4e71f7c81c3425ff15e76",
         "e44cd46706385098f7a90a6c814bbe5e93d8b46c0ec863411885bfb299adda18",
+        "e36c5f5c82e268447109c304bdcb5fa43445739a9f8ef1d8288918a846a0b833",
         "527fd113d0f7932e5ffca381c8ca3f6903d7298cfeb06e8c3b064ec2fda7e311"
       ],
       "series_id": "curvesmash:secp256k1-ecdlp:time-log2",
@@ -69182,6 +69189,12 @@
             "kind": "published",
             "source_id": "e43fa53946ee7c8e64beffd5750dd58a2be4b838a0a02a09c922ebbed65bb199",
             "value": 30.120855347400752
+          },
+          {
+            "date": "2026-12-24",
+            "kind": "published",
+            "source_id": "9911e04c9d90b09b99fb1f1f36a6b9aa8be93dd4a4f076e764ad30201b264523",
+            "value": 36.56483276585548
           }
         ],
         "policy": {
@@ -69204,7 +69217,7 @@
           "window_years": 0.24641163062896568
         },
         "progress_fraction": 0.5364431726984238,
-        "publication_days": 178,
+        "publication_days": 179,
         "record_dates": 118,
         "scenario_threshold": 26.575424759098897,
         "scenarios": {
@@ -81025,7 +81038,8 @@
         "e43fa53946ee7c8e64beffd5750dd58a2be4b838a0a02a09c922ebbed65bb199",
         "1d69478d0eb5b713b162ff94f988d3dfc7803fa1a8698dddfdd1877b1ee37df2",
         "2086e3e7f1a8679805526f2faf41c0e21bc4e277ede47c2ad5c9de2168c7984d",
-        "8998e06ce08cb963057794ed3d4a156bfa7f194b66a2fa47cf1009ab83beeafa"
+        "8998e06ce08cb963057794ed3d4a156bfa7f194b66a2fa47cf1009ab83beeafa",
+        "9911e04c9d90b09b99fb1f1f36a6b9aa8be93dd4a4f076e764ad30201b264523"
       ],
       "series_id": "ecdsafail:point-add:log2-qubit-toffoli",
       "short_title": "Quantum point addition · component proxy",
