@@ -239,34 +239,34 @@ z
     <text style="font-size: 7.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="75.6" y="87.536079" transform="rotate(-0 75.6 87.536079)">Published / AI-qualified claims</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 7.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="75.6" y="98.864289" transform="rotate(-0 75.6 98.864289)">Current 122.466 | baseline 128 -&gt; target 80 log2(target-group-operation-equivalents)</text>
+    <text style="font-size: 7.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="75.6" y="98.864289" transform="rotate(-0 75.6 98.864289)">Current 122.463 | baseline 128 -&gt; target 80 log2(target-group-operation-equivalents)</text>
    </g>
    <g id="line2d_22">
-    <path d="M 186.054545 252.563115 
+    <path d="M 186.054545 252.564909 
 L 241.281818 252.533878 
-L 296.509091 252.504641 
-L 351.736364 252.475404 
-L 406.963636 252.446167 
+L 296.509091 252.502848 
+L 351.736364 252.471817 
+L 406.963636 252.440787 
 " clip-path="url(#p549601009a)" style="fill: none; stroke: #0072b2; stroke-opacity: 0.7; stroke-width: 1.1; stroke-linecap: square"/>
    </g>
    <g id="line2d_23">
-    <path d="M 186.054545 252.554041 
-L 241.281818 252.538415 
-L 296.509091 252.513716 
-L 351.736364 252.479942 
-L 406.963636 252.437093 
+    <path d="M 186.054545 252.553273 
+L 241.281818 252.539697 
+L 296.509091 252.514484 
+L 351.736364 252.477635 
+L 406.963636 252.42915 
 " clip-path="url(#p549601009a)" style="fill: none; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #d55e00; stroke-opacity: 0.7; stroke-width: 1.1"/>
    </g>
    <g id="line2d_24">
-    <path d="M 186.054545 252.566914 
-L 241.281818 252.51267 
-L 296.509091 252.513716 
-L 351.736364 252.505687 
-L 406.963636 252.424221 
+    <path d="M 186.054545 252.567042 
+L 241.281818 252.512158 
+L 296.509091 252.514484 
+L 351.736364 252.505174 
+L 406.963636 252.415381 
 " clip-path="url(#p549601009a)" style="fill: none; stroke-dasharray: 7.04,1.76,1.1,1.76; stroke-dashoffset: 0; stroke: #8064a2; stroke-opacity: 0.7; stroke-width: 1.1"/>
    </g>
    <g id="text_17">
-    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; fill: #163246" transform="translate(75.6 335.60496)">24 reported entries; 5 record dates. Dots are observations; colored traces are fitted values. 398</text>
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; fill: #163246" transform="translate(75.6 335.60496)">29 reported entries; 5 record dates. Dots are observations; colored traces are fitted values. 398</text>
     <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; fill: #163246" transform="translate(75.6 345.27026)">context point(s) outside this detail window.</text>
    </g>
    <g id="text_18">
@@ -309,10 +309,15 @@ z
      <use xlink:href="#m353ab62d8b" x="351.736364" y="252.51265" style="fill: #768c9b; fill-opacity: 0.45"/>
      <use xlink:href="#m353ab62d8b" x="406.963636" y="252.455798" style="fill: #768c9b; fill-opacity: 0.45"/>
      <use xlink:href="#m353ab62d8b" x="406.963636" y="270.552006" style="fill: #768c9b; fill-opacity: 0.45"/>
+     <use xlink:href="#m353ab62d8b" x="406.963636" y="269.995248" style="fill: #768c9b; fill-opacity: 0.45"/>
      <use xlink:href="#m353ab62d8b" x="406.963636" y="252.424116" style="fill: #768c9b; fill-opacity: 0.45"/>
      <use xlink:href="#m353ab62d8b" x="406.963636" y="252.43929" style="fill: #768c9b; fill-opacity: 0.45"/>
+     <use xlink:href="#m353ab62d8b" x="406.963636" y="269.995248" style="fill: #768c9b; fill-opacity: 0.45"/>
+     <use xlink:href="#m353ab62d8b" x="406.963636" y="266.748831" style="fill: #768c9b; fill-opacity: 0.45"/>
      <use xlink:href="#m353ab62d8b" x="406.963636" y="252.437236" style="fill: #768c9b; fill-opacity: 0.45"/>
      <use xlink:href="#m353ab62d8b" x="406.963636" y="252.445777" style="fill: #768c9b; fill-opacity: 0.45"/>
+     <use xlink:href="#m353ab62d8b" x="406.963636" y="268.395039" style="fill: #768c9b; fill-opacity: 0.45"/>
+     <use xlink:href="#m353ab62d8b" x="406.963636" y="252.415148" style="fill: #768c9b; fill-opacity: 0.45"/>
      <use xlink:href="#m353ab62d8b" x="406.963636" y="252.496933" style="fill: #768c9b; fill-opacity: 0.45"/>
     </g>
    </g>
@@ -338,7 +343,7 @@ L 296.509091 252.513088
 L 351.736364 252.513088 
 L 351.736364 252.506105 
 L 406.963636 252.506105 
-L 406.963636 252.424116 
+L 406.963636 252.415148 
 " clip-path="url(#p549601009a)" style="fill: none; stroke: #163246; stroke-width: 1.4; stroke-linecap: square"/>
    </g>
    <g id="PathCollection_3">
@@ -360,7 +365,7 @@ z
      <use xlink:href="#m124dfe827a" x="241.281818" y="252.513088" style="fill: #163246; stroke: #ffffff; stroke-width: 0.6"/>
      <use xlink:href="#m124dfe827a" x="296.509091" y="252.513088" style="fill: #163246; stroke: #ffffff; stroke-width: 0.6"/>
      <use xlink:href="#m124dfe827a" x="351.736364" y="252.506105" style="fill: #163246; stroke: #ffffff; stroke-width: 0.6"/>
-     <use xlink:href="#m124dfe827a" x="406.963636" y="252.424116" style="fill: #163246; stroke: #ffffff; stroke-width: 0.6"/>
+     <use xlink:href="#m124dfe827a" x="406.963636" y="252.415148" style="fill: #163246; stroke: #ffffff; stroke-width: 0.6"/>
     </g>
    </g>
    <g id="PathCollection_4">
@@ -373,7 +378,7 @@ z
 " style="stroke: #ffffff; stroke-width: 0.8"/>
     </defs>
     <g clip-path="url(#p549601009a)">
-     <use xlink:href="#m897b8f8f89" x="406.963636" y="252.424116" style="fill: #163246; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m897b8f8f89" x="406.963636" y="252.415148" style="fill: #163246; stroke: #ffffff; stroke-width: 0.8"/>
     </g>
    </g>
   </g>
@@ -1615,7 +1620,7 @@ L 1026.651724 467.549157
 " clip-path="url(#p175085f64a)" style="fill: none; stroke-dasharray: 7.04,1.76,1.1,1.76; stroke-dashoffset: 0; stroke: #8064a2; stroke-opacity: 0.7; stroke-width: 1.1"/>
    </g>
    <g id="text_71">
-    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163246" x="605.781818" y="641.107313" transform="rotate(-0 605.781818 641.107313)">4419 reported entries; 118 record dates. Dots are observations; colored traces are fitted values.</text>
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163246" x="605.781818" y="641.107313" transform="rotate(-0 605.781818 641.107313)">4420 reported entries; 118 record dates. Dots are observations; colored traces are fitted values.</text>
    </g>
    <g id="text_72">
     <text style="font-size: 7.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="605.781818" y="661.305389" transform="rotate(-0 605.781818 661.305389)">An executed circuit-component score. It excludes full Shor, depth, error correction and physical...</text>
@@ -6057,6 +6062,7 @@ z
      <use xlink:href="#ma3f8f15230" x="1024.747335" y="570.043569" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="1024.747335" y="539.657318" style="fill: #768c9b; fill-opacity: 0.17"/>
      <use xlink:href="#ma3f8f15230" x="1024.747335" y="536.522353" style="fill: #768c9b; fill-opacity: 0.17"/>
+     <use xlink:href="#ma3f8f15230" x="1026.651724" y="570.118487" style="fill: #768c9b; fill-opacity: 0.17"/>
     </g>
    </g>
    <g id="line2d_99">
@@ -6438,7 +6444,7 @@ L 1026.651724 467.866857
    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #526779" transform="translate(75.6 771.772925)">Absent bands mean insufficient residual history; zero-width bands are uncalibrated, not certainty.</text>
   </g>
   <g id="text_77">
-   <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="75.6" y="779.558813" transform="rotate(-0 75.6 779.558813)">Source snapshot updated 2026-12-26T13:25:15.277345+00:00. Definitions and limitations: docs/FORECAST_METHOD.md and the observatory report.</text>
+   <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="75.6" y="779.558813" transform="rotate(-0 75.6 779.558813)">Source snapshot updated 2026-12-26T22:00:34.382023+00:00. Definitions and limitations: docs/FORECAST_METHOD.md and the observatory report.</text>
   </g>
   <g id="legend_1">
    <g id="line2d_100">
