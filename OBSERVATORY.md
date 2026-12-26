@@ -2,7 +2,7 @@
 
 **A complementary live aggregator of upstream research, with explicit conditional milestone clocks.**
 
-Data checked: **2026-12-26T06:10:53.135239+00:00**. Scenario anchor: **2026-12-26** (UTC publication-day resolution). Snapshot status: **partial**.
+Data checked: **2026-12-26T13:25:15.277345+00:00**. Scenario anchor: **2026-12-26** (UTC publication-day resolution). Snapshot status: **partial**.
 
 Upstream improvements flow into the observation ledger, compatible frontiers, transfer queue and forecasts. The original projects retain credit and authority over their results. Local benchmark scores require separate execution and verification.
 
@@ -12,7 +12,7 @@ Each row names its own success predicate and budget. A finite crossing is what c
 
 | Series / evidence | Current metric | Rate continuation | Acceleration continuation | Jerk continuation |
 |---|---:|---|---|---|
-| Full-size secp256k1 · exploratory claims · target: Full-size ECDLP at 2^80 target-group operations | 122.472 | 2039-09-16 · 12.72 years | 2027-08-03 · 7.2 months | 2027-01-17 · 21.4 days |
+| Full-size secp256k1 · exploratory claims · target: Full-size ECDLP at 2^80 target-group operations | 122.466 | 2038-05-21 · 11.40 years | 2027-06-03 · 5.2 months | 2027-01-16 · 20.3 days |
 | Full-size secp256k1 · human accepted · target: Full-size ECDLP at 2^80 target-group operations | 128 | No finite crossing | No finite crossing | No finite crossing |
 | 39-round SHA-256 · exploratory claims · target: 39-round collision at normalized time-memory cost 2^80 · stale source anchor: 2026-12-02 | 90.671 | 2026-12-16 · 13.0 days | No finite crossing | No finite crossing |
 | 39-round SHA-256 · human accepted · target: 39-round collision at normalized time-memory cost 2^80 · stale source anchor: 2026-12-02 | 94.0866 | 2026-12-25 · 22.5 days | No finite crossing | No finite crossing |
@@ -45,7 +45,7 @@ This comparison separates exploratory and human-accepted evidence. History-windo
 
 ## What updates automatically
 
-The current archive contains **6,371 observations**. The transfer queue retains **1,995 attributed frontier improvements** across the recorded cohorts. AI claims remain visible; only appropriately qualified evidence receives mathematical transfers.
+The current archive contains **6,374 observations**. The transfer queue retains **1,997 attributed frontier improvements** across the recorded cohorts. AI claims remain visible; only appropriately qualified evidence receives mathematical transfers.
 
 A scheduled GitHub workflow checks the public feeds every six hours and rebuilds these figures. Complete source snapshots supersede earlier statuses, including withdrawals; source failures preserve prior records and show staleness. This workflow never runs upstream solver code.
 

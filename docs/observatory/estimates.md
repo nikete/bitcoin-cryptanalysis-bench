@@ -10,32 +10,32 @@ Upstream analytical claims, including AI-qualified submissions; no full-size DLP
 
 **Milestone:** Full-size ECDLP at 2^80 target-group operations.
 **Forecast anchor:** 2026-12-26; durations and bootstrap ranges below are measured from this date.
-**Metric:** log2(target-group-operation-equivalents); current **122.471601**; normalization baseline **128**.
-**History:** 21 selected observations, 5 publication days, 5 frontier dates, 5 frontier dates in the fit window.
+**Metric:** log2(target-group-operation-equivalents); current **122.466307**; normalization baseline **128**.
+**History:** 24 selected observations, 5 publication days, 5 frontier dates, 5 frontier dates in the fit window.
 **Cohort:** `curvesmash:9fa3e67ac9ace5cba5f54b08`. **Evidence:** published.
 
 | Scenario | Effective order | Milestone crossing | 90% bootstrap range from anchor | Noncrossing draws |
 |---|---:|---|---|---:|
-| Current rate | 1 | 2039-09-16 · 12.72 years | Unidentified from this history (no bootstrap interval) | 0/0 |
-| Constant acceleration | 2 | 2027-08-03 · 7.2 months | Unidentified from this history (no bootstrap interval) | 0/0 |
-| Constant jerk | 3 | 2027-01-17 · 21.4 days | Unidentified from this history (no bootstrap interval) | 0/0 |
+| Current rate | 1 | 2038-05-21 · 11.40 years | Unidentified from this history (no bootstrap interval) | 0/0 |
+| Constant acceleration | 2 | 2027-06-03 · 5.2 months | Unidentified from this history (no bootstrap interval) | 0/0 |
+| Constant jerk | 3 | 2027-01-16 · 20.3 days | Unidentified from this history (no bootstrap interval) | 0/0 |
 
 Derivatives are in oriented metric units per year, year² and year³. Positive means progress. Each model estimates its own derivatives; these are different continuation assumptions.
 
 | Scenario | Rate | Acceleration | Jerk | Rolling predictions | Model MAE | Linear MAE | Persistence MAE | Reliability |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| Current rate | 3.33866 | 0 | 0 | 3 | 0.0142105 | 0.0142105 | 0.0085818 | low |
-| Constant acceleration | 4.54628 | 220.537 | 0 | 2 | 0.0128727 | 0.0119452 | 0.0128727 | low |
-| Constant jerk | 14.9156 | 5505.15 | 965082 | 1 | 0.00274047 | 0.016956 | 0.0233092 | low |
+| Current rate | 3.72534 | 0 | 0 | 3 | 0.015975 | 0.015975 | 0.0103463 | low |
+| Constant acceleration | 6.03777 | 422.299 | 0 | 2 | 0.0155195 | 0.014592 | 0.0155195 | low |
+| Constant jerk | 17.7927 | 6413.08 | 1.09404e+06 | 1 | 0.00255306 | 0.0222495 | 0.0286027 | low |
 
 ### Window sensitivity
 
 | History window | Rate | Acceleration | Jerk |
 |---|---|---|---|
-| 30 days | 2039-09-16 · 12.72 years | 2027-08-03 · 7.2 months | 2027-01-17 · 21.4 days |
-| 90 days | 2039-09-16 · 12.72 years | 2027-08-03 · 7.2 months | 2027-01-17 · 21.4 days |
-| 180 days | 2039-09-16 · 12.72 years | 2027-08-03 · 7.2 months | 2027-01-17 · 21.4 days |
-| All history | 2039-09-16 · 12.72 years | 2027-08-03 · 7.2 months | 2027-01-17 · 21.4 days |
+| 30 days | 2038-05-21 · 11.40 years | 2027-06-03 · 5.2 months | 2027-01-16 · 20.3 days |
+| 90 days | 2038-05-21 · 11.40 years | 2027-06-03 · 5.2 months | 2027-01-16 · 20.3 days |
+| 180 days | 2038-05-21 · 11.40 years | 2027-06-03 · 5.2 months | 2027-01-16 · 20.3 days |
+| All history | 2038-05-21 · 11.40 years | 2027-06-03 · 5.2 months | 2027-01-16 · 20.3 days |
 
 ### Interpretation limits
 
