@@ -2,7 +2,7 @@
 
 **A complementary live aggregator of upstream research, with explicit conditional milestone clocks.**
 
-Data checked: **2026-12-27T13:35:45.774757+00:00**. Scenario anchor: **2026-12-27** (UTC publication-day resolution). Snapshot status: **partial**.
+Data checked: **2026-12-27T22:26:47.146067+00:00**. Scenario anchor: **2026-12-27** (UTC publication-day resolution). Snapshot status: **partial**.
 
 Upstream improvements flow into the observation ledger, compatible frontiers, transfer queue and forecasts. The original projects retain credit and authority over their results. Local benchmark scores require separate execution and verification.
 
@@ -18,7 +18,7 @@ Each row names its own success predicate and budget. A finite crossing is what c
 | 39-round SHA-256 · human accepted · target: 39-round collision at normalized time-memory cost 2^80 · stale source anchor: 2026-12-02 | 94.0866 | 2026-12-25 · 22.5 days | No finite crossing | No finite crossing |
 | 64-round collision · cost ceiling 2^100 · target: 64-round SHA-256 collision with normalized cost at most 2^100 · stale source anchor: 2026-12-02 | 39 | No finite crossing | No finite crossing | No finite crossing |
 | 64-round collision · human accepted · target: 64-round collision with normalized cost at most 2^100 · stale source anchor: 2026-12-02 | 39 | No finite crossing | No finite crossing | No finite crossing |
-| Quantum point addition · component proxy · target: Point-addition qubits × Toffoli gates at most 100 million | 29.704 | 2029-03-27 · 2.25 years | No finite crossing | 2027-03-21 · 2.8 months |
+| Quantum point addition · component proxy · target: Point-addition qubits × Toffoli gates at most 100 million | 29.7026 | 2029-03-26 · 2.24 years | No finite crossing | 2027-03-21 · 2.7 months |
 | Full SHA256d preimage · no matching feed · target: 256-bit SHA256d preimage at 2^80 classical evaluations | 256 | No finite crossing | No finite crossing | No finite crossing |
 
 Metric definitions, exact thresholds, 90% conditional bootstrap intervals, source versions, record counts, coefficients and window sensitivity are in [the detailed estimates](docs/observatory/estimates.md).
@@ -45,7 +45,7 @@ This comparison separates exploratory and human-accepted evidence. History-windo
 
 ## What updates automatically
 
-The current archive contains **6,389 observations**. The transfer queue retains **2,000 attributed frontier improvements** across the recorded cohorts. AI claims remain visible; only appropriately qualified evidence receives mathematical transfers.
+The current archive contains **6,390 observations**. The transfer queue retains **2,001 attributed frontier improvements** across the recorded cohorts. AI claims remain visible; only appropriately qualified evidence receives mathematical transfers.
 
 A scheduled GitHub workflow checks the public feeds every six hours and rebuilds these figures. Complete source snapshots supersede earlier statuses, including withdrawals; source failures preserve prior records and show staleness. This workflow never runs upstream solver code.
 

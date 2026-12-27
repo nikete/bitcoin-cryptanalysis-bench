@@ -268,32 +268,32 @@ An executed circuit-component score. It excludes full Shor, depth, error correct
 
 **Milestone:** Point-addition qubits × Toffoli gates at most 100 million.
 **Forecast anchor:** 2026-12-27; durations and bootstrap ranges below are measured from this date.
-**Metric:** log2(logical-qubits*Toffoli-gates); current **29.7039851**; normalization baseline **33.3248081**.
-**History:** 4426 selected observations, 182 publication days, 119 frontier dates, 55 frontier dates in the fit window.
+**Metric:** log2(logical-qubits*Toffoli-gates); current **29.7025829**; normalization baseline **33.3248081**.
+**History:** 4427 selected observations, 182 publication days, 119 frontier dates, 55 frontier dates in the fit window.
 **Cohort:** `ecdsafail:36b91acc044926a252ed8a56`. **Evidence:** executed.
 
 | Scenario | Effective order | Milestone crossing | 90% bootstrap range from anchor | Noncrossing draws |
 |---|---:|---|---|---:|
-| Current rate | 1 | 2029-03-27 · 2.25 years | 8.2 months — 11.20 years | 1/1000 |
+| Current rate | 1 | 2029-03-26 · 2.24 years | 8.2 months — 11.20 years | 1/1000 |
 | Constant acceleration | 2 | No finite crossing | 3.3 months — ∞ | 857/1000 |
-| Constant jerk | 3 | 2027-03-21 · 2.8 months | 1.4 months — ∞ | 183/1000 |
+| Constant jerk | 3 | 2027-03-21 · 2.7 months | 1.4 months — ∞ | 183/1000 |
 
 Derivatives are in oriented metric units per year, year² and year³. Positive means progress. Each model estimates its own derivatives; these are different continuation assumptions.
 
 | Scenario | Rate | Acceleration | Jerk | Rolling predictions | Model MAE | Linear MAE | Persistence MAE | Reliability |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| Current rate | 1.39314 | 0 | 0 | 117 | 0.0741821 | 0.0741821 | 0.0279033 | low |
-| Constant acceleration | -2.37413 | -27.2766 | 0 | 116 | 0.0365138 | 0.0725674 | 0.023037 | low |
-| Constant jerk | 2.23819 | 53.7603 | 596.064 | 115 | 0.158073 | 0.0671818 | 0.0132065 | low |
+| Current rate | 1.39407 | 0 | 0 | 117 | 0.0741702 | 0.0741702 | 0.0279153 | low |
+| Constant acceleration | -2.36773 | -27.237 | 0 | 116 | 0.0365259 | 0.0725553 | 0.0230491 | low |
+| Constant jerk | 2.26415 | 54.1434 | 598.591 | 115 | 0.158086 | 0.0671696 | 0.0132187 | low |
 
 ### Window sensitivity
 
 | History window | Rate | Acceleration | Jerk |
 |---|---|---|---|
-| 30 days | 2040-03-10 · 13.20 years | 2032-05-01 · 5.34 years | No finite crossing |
-| 90 days | 2029-03-27 · 2.25 years | No finite crossing | 2027-03-21 · 2.8 months |
+| 30 days | 2039-07-25 · 12.57 years | 2029-08-30 · 2.67 years | No finite crossing |
+| 90 days | 2029-03-26 · 2.24 years | No finite crossing | 2027-03-21 · 2.7 months |
 | 180 days | 2028-05-09 · 1.37 years | No finite crossing | No finite crossing |
-| All history | 2028-01-26 · 1.08 years | No finite crossing | 2027-05-10 · 4.4 months |
+| All history | 2028-01-25 · 1.08 years | No finite crossing | 2027-05-10 · 4.4 months |
 
 ### Interpretation limits
 
