@@ -12,10 +12,10 @@
     "Every history is reconstructed from currently valid upstream records; it is not a replay of contemporaneous community beliefs."
   ],
   "config_sha256": "8adff94144a7e34a8b1e5beb3e47a34481145be67d9fd9e136c6928382d9c4c5",
-  "observations_sha256": "aac38170f44fae4fbf4a5bce87f67c6c9aeae7ab17440fc6741e1ee709443880",
+  "observations_sha256": "1f857fc3a7e8d2075dbf3828d2966edd8250c7a9d0c9c4770ab86f090529c0c0",
   "schema": "btc-observatory-forecasts-v1",
   "status": "partial",
-  "updated_at": "2026-12-28T06:54:42.162089+00:00",
+  "updated_at": "2026-12-28T22:41:01.813305+00:00",
   "views": [
     {
       "baseline_value": 128,
@@ -42991,6 +42991,10 @@
             "kind": "published",
             "progress_fraction": 0.5368417356569833,
             "source_ids": [
+              "750ecc08b97abc97b6f54e2aa1d27d2f5e691d3da99bfd27b6f058bcfe1f85a7",
+              "7c5e32664113183d10db045fb6dfd204da7fb3d8a1667f780ed5058710802843",
+              "99544b9c1a81f0a02bdc0dadc1d523be916f295968bf194402fc3ee89550b7fa",
+              "d8752b0a8a01a6f880ca0c16bff055a65b46f58edf0f7b652065659face4be05",
               "e3cb3696cbb8e392ae77cbf43d9dd98f458766ef05eec9346aee3f79276ed8a4",
               "e7b46add012c08b2c7dabd74bc087ca1a5e8885eece3638db882a64810656172"
             ],
@@ -69564,6 +69568,36 @@
           {
             "date": "2026-12-28",
             "kind": "published",
+            "source_id": "750ecc08b97abc97b6f54e2aa1d27d2f5e691d3da99bfd27b6f058bcfe1f85a7",
+            "value": 29.701457431895708
+          },
+          {
+            "date": "2026-12-28",
+            "kind": "published",
+            "source_id": "7c5e32664113183d10db045fb6dfd204da7fb3d8a1667f780ed5058710802843",
+            "value": 29.701457431895708
+          },
+          {
+            "date": "2026-12-28",
+            "kind": "published",
+            "source_id": "99544b9c1a81f0a02bdc0dadc1d523be916f295968bf194402fc3ee89550b7fa",
+            "value": 29.701457431895708
+          },
+          {
+            "date": "2026-12-28",
+            "kind": "published",
+            "source_id": "aee2f3c7bb50dfe83edddf1eb3edb422aec178cef473f8dfc9cb3e5a87cc7689",
+            "value": 39.93190595092006
+          },
+          {
+            "date": "2026-12-28",
+            "kind": "published",
+            "source_id": "d8752b0a8a01a6f880ca0c16bff055a65b46f58edf0f7b652065659face4be05",
+            "value": 29.701457431895708
+          },
+          {
+            "date": "2026-12-28",
+            "kind": "published",
             "source_id": "e3cb3696cbb8e392ae77cbf43d9dd98f458766ef05eec9346aee3f79276ed8a4",
             "value": 29.701457431895708
           },
@@ -71945,6 +71979,10 @@
                 "fitted_value": 29.76903197584747,
                 "kind": "published",
                 "source_ids": [
+                  "750ecc08b97abc97b6f54e2aa1d27d2f5e691d3da99bfd27b6f058bcfe1f85a7",
+                  "7c5e32664113183d10db045fb6dfd204da7fb3d8a1667f780ed5058710802843",
+                  "99544b9c1a81f0a02bdc0dadc1d523be916f295968bf194402fc3ee89550b7fa",
+                  "d8752b0a8a01a6f880ca0c16bff055a65b46f58edf0f7b652065659face4be05",
                   "e3cb3696cbb8e392ae77cbf43d9dd98f458766ef05eec9346aee3f79276ed8a4",
                   "e7b46add012c08b2c7dabd74bc087ca1a5e8885eece3638db882a64810656172"
                 ],
@@ -74324,6 +74362,10 @@
                 "fitted_value": 29.67569110745229,
                 "kind": "published",
                 "source_ids": [
+                  "750ecc08b97abc97b6f54e2aa1d27d2f5e691d3da99bfd27b6f058bcfe1f85a7",
+                  "7c5e32664113183d10db045fb6dfd204da7fb3d8a1667f780ed5058710802843",
+                  "99544b9c1a81f0a02bdc0dadc1d523be916f295968bf194402fc3ee89550b7fa",
+                  "d8752b0a8a01a6f880ca0c16bff055a65b46f58edf0f7b652065659face4be05",
                   "e3cb3696cbb8e392ae77cbf43d9dd98f458766ef05eec9346aee3f79276ed8a4",
                   "e7b46add012c08b2c7dabd74bc087ca1a5e8885eece3638db882a64810656172"
                 ],
@@ -76703,6 +76745,10 @@
                 "fitted_value": 29.605178829010857,
                 "kind": "published",
                 "source_ids": [
+                  "750ecc08b97abc97b6f54e2aa1d27d2f5e691d3da99bfd27b6f058bcfe1f85a7",
+                  "7c5e32664113183d10db045fb6dfd204da7fb3d8a1667f780ed5058710802843",
+                  "99544b9c1a81f0a02bdc0dadc1d523be916f295968bf194402fc3ee89550b7fa",
+                  "d8752b0a8a01a6f880ca0c16bff055a65b46f58edf0f7b652065659face4be05",
                   "e3cb3696cbb8e392ae77cbf43d9dd98f458766ef05eec9346aee3f79276ed8a4",
                   "e7b46add012c08b2c7dabd74bc087ca1a5e8885eece3638db882a64810656172"
                 ],
@@ -81355,7 +81401,12 @@
         "40823c3fb15e2c315f1aed0c628379346d43b9510ed21f4b8c8c63f50f16e15a",
         "04c4b085375b03d035c48e46dc29cf245ee7b4650ab67988d019dd5fdaacae8f",
         "e7b46add012c08b2c7dabd74bc087ca1a5e8885eece3638db882a64810656172",
-        "e3cb3696cbb8e392ae77cbf43d9dd98f458766ef05eec9346aee3f79276ed8a4"
+        "e3cb3696cbb8e392ae77cbf43d9dd98f458766ef05eec9346aee3f79276ed8a4",
+        "750ecc08b97abc97b6f54e2aa1d27d2f5e691d3da99bfd27b6f058bcfe1f85a7",
+        "d8752b0a8a01a6f880ca0c16bff055a65b46f58edf0f7b652065659face4be05",
+        "aee2f3c7bb50dfe83edddf1eb3edb422aec178cef473f8dfc9cb3e5a87cc7689",
+        "99544b9c1a81f0a02bdc0dadc1d523be916f295968bf194402fc3ee89550b7fa",
+        "7c5e32664113183d10db045fb6dfd204da7fb3d8a1667f780ed5058710802843"
       ],
       "series_id": "ecdsafail:point-add:log2-qubit-toffoli",
       "short_title": "Quantum point addition · component proxy",
