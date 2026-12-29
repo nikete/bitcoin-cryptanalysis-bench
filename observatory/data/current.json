@@ -15,7 +15,7 @@
       "pareto_policies": null,
       "project": "ecdsafail",
       "repository": "https://github.com/Layr-Labs/ecdsafail-challenge",
-      "source_ref": "a9e814a216f4c1683667354e23712a5cf8ed4fbc",
+      "source_ref": "a36389ee1105c3bfefa9ba30d1ce08db42b829cd",
       "source_url": "https://api.yukon.org/api/benchmarks/1ffb695a-309b-46b6-a728-2f97d8c7be74/submissions",
       "status": "open",
       "track": "point-add",
@@ -2752,12 +2752,12 @@
   ],
   "evidence_counts": {
     "ai-reviewed-analytic-claim": 1952,
-    "executed-circuit-evaluator": 4434,
+    "executed-circuit-evaluator": 4436,
     "human-reviewed-analytic-claim": 13
   },
-  "observation_count": 6399,
+  "observation_count": 6401,
   "observations_file": "observations.json.gz",
-  "observations_sha256": "5ce29a673a4626b0a20b0fdba7b5279138bd8a2f97851454682e24a9aad549a7",
+  "observations_sha256": "4fff48f7752944df9b77def829b282b343fa273aefe25b8d8a07fee35de84543",
   "refresh_changes": {
     "added": 2
   },
@@ -2766,35 +2766,35 @@
     {
       "api_url": "https://api.yukon.org/api/benchmarks/1ffb695a-309b-46b6-a728-2f97d8c7be74/submissions",
       "benchmark_id": "1ffb695a-309b-46b6-a728-2f97d8c7be74",
-      "bytes": 57048354,
+      "bytes": 57069147,
       "complete": true,
-      "etag": "\"77c4d09c9af2d0740d2ad8162302e775\"",
-      "fetched_at": "2026-12-29T07:22:03.452398Z",
-      "last_successful_at": "2026-12-29T07:22:03.452398Z",
+      "etag": "\"d2a246b7dc5f9ca4a45e0b898caed231\"",
+      "fetched_at": "2026-12-29T20:07:46.768050Z",
+      "last_successful_at": "2026-12-29T20:07:46.768050Z",
       "normalizer_version": "yukon-observations-v1",
-      "observation_count": 4434,
+      "observation_count": 4436,
       "project": "ecdsafail",
-      "raw_path": "raw/77c4d09c9af2d0740d2ad8162302e775544d3abc59dc316de7b28f144c26d823.json.gz",
-      "raw_sha256": "77c4d09c9af2d0740d2ad8162302e775544d3abc59dc316de7b28f144c26d823",
+      "raw_path": "raw/d2a246b7dc5f9ca4a45e0b898caed2312f1ffb8659583bf8a40fad47cf4b0d4f.json.gz",
+      "raw_sha256": "d2a246b7dc5f9ca4a45e0b898caed2312f1ffb8659583bf8a40fad47cf4b0d4f",
       "source_id": "yukon:1ffb695a-309b-46b6-a728-2f97d8c7be74",
-      "submission_count": 4941,
+      "submission_count": 4943,
       "success": true
     },
     {
       "api_url": "https://api.yukon.org/api/benchmarks/29c9499d-9f4d-47e6-b99f-c8424cc534a5/submissions",
       "benchmark_id": "29c9499d-9f4d-47e6-b99f-c8424cc534a5",
-      "bytes": 30471172,
+      "bytes": 31679145,
       "complete": false,
-      "etag": "\"9226fe15cf11653751def0793fcd3a71\"",
-      "fetched_at": "2026-12-29T07:22:03.453310Z",
+      "etag": "\"ae4682ebc0fe9b40a0f55b44741f2150\"",
+      "fetched_at": "2026-12-29T20:07:46.769034Z",
       "last_successful_at": "2026-12-02T15:11:16.326452Z",
       "normalizer_version": "yukon-observations-v1",
-      "observation_count": 996,
+      "observation_count": 1038,
       "project": "hashsmash",
-      "raw_path": "raw/9226fe15cf11653751def0793fcd3a71ee29bfc3dd8fc9fdb600690da477cfec.json.gz",
-      "raw_sha256": "9226fe15cf11653751def0793fcd3a71ee29bfc3dd8fc9fdb600690da477cfec",
+      "raw_path": "raw/ae4682ebc0fe9b40a0f55b44741f2150515dc770b3264bb94128c794338d3655.json.gz",
+      "raw_sha256": "ae4682ebc0fe9b40a0f55b44741f2150515dc770b3264bb94128c794338d3655",
       "source_id": "yukon:29c9499d-9f4d-47e6-b99f-c8424cc534a5",
-      "submission_count": 2174,
+      "submission_count": 2253,
       "success": false
     },
     {
@@ -2803,8 +2803,8 @@
       "bytes": 17988353,
       "complete": true,
       "etag": "\"0bda6376570af5078c4fa701281b4e1c\"",
-      "fetched_at": "2026-12-29T07:22:03.452793Z",
-      "last_successful_at": "2026-12-29T07:22:03.452793Z",
+      "fetched_at": "2026-12-29T20:07:46.768556Z",
+      "last_successful_at": "2026-12-29T20:07:46.768556Z",
       "normalizer_version": "yukon-observations-v1",
       "observation_count": 432,
       "project": "curvesmash",
@@ -2816,22 +2816,22 @@
     },
     {
       "api_url": "https://api.yukon.org/api/benchmarks",
-      "bytes": 3041293,
+      "bytes": 3040266,
       "complete": true,
       "etag": null,
-      "fetched_at": "2026-12-29T07:22:02.887733Z",
-      "last_successful_at": "2026-12-29T07:22:02.887733Z",
-      "raw_path": "raw/6945534de459203ad6253a1b020e89f758b0b81060f48e6f46816bad601b08fe.json.gz",
-      "raw_sha256": "6945534de459203ad6253a1b020e89f758b0b81060f48e6f46816bad601b08fe",
+      "fetched_at": "2026-12-29T20:07:45.370613Z",
+      "last_successful_at": "2026-12-29T20:07:45.370613Z",
+      "raw_path": "raw/04bdbaa63d3044acf7952a00aa9297e6e7f8b87bdaaa74071eee55352f4fa2e8.json.gz",
+      "raw_sha256": "04bdbaa63d3044acf7952a00aa9297e6e7f8b87bdaaa74071eee55352f4fa2e8",
       "source_id": "yukon:catalog",
       "success": true
     }
   ],
   "status": "partial",
   "status_counts": {
-    "accepted": 746,
+    "accepted": 747,
     "ai-qualified": 1952,
-    "evaluated": 3701
+    "evaluated": 3702
   },
-  "updated_at": "2026-12-29T07:22:06.998633+00:00"
+  "updated_at": "2026-12-29T20:07:50.435102+00:00"
 }
