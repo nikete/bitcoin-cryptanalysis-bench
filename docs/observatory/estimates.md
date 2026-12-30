@@ -10,38 +10,37 @@ Upstream analytical claims, including AI-qualified submissions; no full-size DLP
 
 **Milestone:** Full-size ECDLP at 2^80 target-group operations.
 **Forecast anchor:** 2026-12-30; durations and bootstrap ranges below are measured from this date.
-**Metric:** log2(target-group-operation-equivalents); current **122.456584**; normalization baseline **128**.
-**History:** 34 selected observations, 8 publication days, 7 frontier dates, 7 frontier dates in the fit window.
+**Metric:** log2(target-group-operation-equivalents); current **122.45658**; normalization baseline **128**.
+**History:** 40 selected observations, 9 publication days, 8 frontier dates, 8 frontier dates in the fit window.
 **Cohort:** `curvesmash:9fa3e67ac9ace5cba5f54b08`. **Evidence:** published.
 
 | Scenario | Effective order | Milestone crossing | 90% bootstrap range from anchor | Noncrossing draws |
 |---|---:|---|---|---:|
-| Current rate | 1 | 2041-05-24 · 14.40 years | 11.18 years — 27.15 years | 0/1000 |
-| Constant acceleration | 2 | No finite crossing | 1.33 years — ∞ | 945/1000 |
-| Constant jerk | 3 | No finite crossing | 2.1 months — ∞ | 820/1000 |
+| Current rate | 1 | 2041-05-23 · 14.40 years | 8.00 years — 28.33 years | 0/1000 |
+| Constant acceleration | 2 | No finite crossing | 5.8 months — ∞ | 722/1000 |
+| Constant jerk | 3 | No finite crossing | 1.5 months — ∞ | 645/1000 |
 
 Derivatives are in oriented metric units per year, year² and year³. Positive means progress. Each model estimates its own derivatives; these are different continuation assumptions.
 
 | Scenario | Rate | Acceleration | Jerk | Rolling predictions | Model MAE | Linear MAE | Persistence MAE | Reliability |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| Current rate | 2.94921 | 0 | 0 | 5 | 0.0131965 | 0.0131965 | 0.00815256 | low |
-| Constant acceleration | 0.558901 | -214.036 | 0 | 4 | 0.0158342 | 0.0118103 | 0.0101907 | low |
-| Constant jerk | -2.69271 | -1024.46 | -74548.9 | 3 | 0.033844 | 0.0134356 | 0.0127755 | low |
+| Current rate | 2.94933 | 0 | 0 | 6 | 0.0143655 | 0.0143655 | 0.00679443 | low |
+| Constant acceleration | 0.559409 | -214.001 | 0 | 5 | 0.016628 | 0.0134904 | 0.00815331 | low |
+| Constant jerk | -2.69176 | -1024.32 | -74538.6 | 4 | 0.0258492 | 0.0151294 | 0.00958259 | low |
 
 ### Window sensitivity
 
 | History window | Rate | Acceleration | Jerk |
 |---|---|---|---|
-| 30 days | 2041-05-24 · 14.40 years | No finite crossing | No finite crossing |
-| 90 days | 2041-05-24 · 14.40 years | No finite crossing | No finite crossing |
-| 180 days | 2041-05-24 · 14.40 years | No finite crossing | No finite crossing |
-| All history | 2041-05-24 · 14.40 years | No finite crossing | No finite crossing |
+| 30 days | 2041-05-23 · 14.40 years | No finite crossing | No finite crossing |
+| 90 days | 2041-05-23 · 14.40 years | No finite crossing | No finite crossing |
+| 180 days | 2041-05-23 · 14.40 years | No finite crossing | No finite crossing |
+| All history | 2041-05-23 · 14.40 years | No finite crossing | No finite crossing |
 
 ### Interpretation limits
 
 - 398 older/incompatible-cohort observations are retained as context, excluded from the fit.
 - Extrapolations of a selected metric and threshold; not probabilities or dates of a Bitcoin break
-- A single as-of plateau boundary represents the published frontier; it is not an independent record
 - **Current rate:** Rolling-origin error exceeds persistence; the scenario has no demonstrated predictive advantage over an unchanged frontier.
 - **Constant acceleration:** Higher-order model did not beat the linear model on the available rolling origins; Rolling-origin error exceeds persistence; the scenario has no demonstrated predictive advantage over an unchanged frontier.
 - **Constant jerk:** Higher-order model did not beat the linear model on the available rolling origins; Rolling-origin error exceeds persistence; the scenario has no demonstrated predictive advantage over an unchanged frontier; Fitted initial pace is negative; the plotted record envelope plateaus until a new maximum.
@@ -270,7 +269,7 @@ An executed circuit-component score. It excludes full Shor, depth, error correct
 **Milestone:** Point-addition qubits × Toffoli gates at most 100 million.
 **Forecast anchor:** 2026-12-30; durations and bootstrap ranges below are measured from this date.
 **Metric:** log2(logical-qubits*Toffoli-gates); current **29.7004839**; normalization baseline **33.3248081**.
-**History:** 4436 selected observations, 184 publication days, 121 frontier dates, 54 frontier dates in the fit window.
+**History:** 4437 selected observations, 185 publication days, 121 frontier dates, 54 frontier dates in the fit window.
 **Cohort:** `ecdsafail:36b91acc044926a252ed8a56`. **Evidence:** executed.
 
 | Scenario | Effective order | Milestone crossing | 90% bootstrap range from anchor | Noncrossing draws |
