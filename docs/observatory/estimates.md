@@ -10,38 +10,37 @@ Upstream analytical claims, including AI-qualified submissions; no full-size DLP
 
 **Milestone:** Full-size ECDLP at 2^80 target-group operations.
 **Forecast anchor:** 2026-12-31; durations and bootstrap ranges below are measured from this date.
-**Metric:** log2(target-group-operation-equivalents); current **122.45658**; normalization baseline **128**.
-**History:** 40 selected observations, 9 publication days, 8 frontier dates, 8 frontier dates in the fit window.
+**Metric:** log2(target-group-operation-equivalents); current **122.45655**; normalization baseline **128**.
+**History:** 43 selected observations, 10 publication days, 9 frontier dates, 9 frontier dates in the fit window.
 **Cohort:** `curvesmash:9fa3e67ac9ace5cba5f54b08`. **Evidence:** published.
 
 | Scenario | Effective order | Milestone crossing | 90% bootstrap range from anchor | Noncrossing draws |
 |---|---:|---|---|---:|
-| Current rate | 1 | 2043-12-25 · 16.98 years | 8.28 years — 42.03 years | 0/1000 |
-| Constant acceleration | 2 | No finite crossing | 7.5 months — ∞ | 809/1000 |
-| Constant jerk | 3 | No finite crossing | 2.1 months — ∞ | 736/1000 |
+| Current rate | 1 | 2043-12-24 · 16.98 years | 8.61 years — 48.89 years | 0/1000 |
+| Constant acceleration | 2 | No finite crossing | 8.2 months — ∞ | 809/1000 |
+| Constant jerk | 3 | No finite crossing | 2.1 months — ∞ | 704/1000 |
 
 Derivatives are in oriented metric units per year, year² and year³. Positive means progress. Each model estimates its own derivatives; these are different continuation assumptions.
 
 | Scenario | Rate | Acceleration | Jerk | Rolling predictions | Model MAE | Linear MAE | Persistence MAE | Reliability |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| Current rate | 2.49997 | 0 | 0 | 6 | 0.0143655 | 0.0143655 | 0.00679443 | low |
-| Constant acceleration | -0.388272 | -236.356 | 0 | 5 | 0.016628 | 0.0134904 | 0.00815331 | low |
-| Constant jerk | -3.1447 | -829.003 | -47757.7 | 4 | 0.0258492 | 0.0151294 | 0.00958259 | low |
+| Current rate | 2.50067 | 0 | 0 | 7 | 0.0134626 | 0.0134626 | 0.00582808 | low |
+| Constant acceleration | -0.385442 | -236.181 | 0 | 6 | 0.0139735 | 0.0125828 | 0.00679943 | low |
+| Constant jerk | -3.13784 | -827.961 | -47687.8 | 5 | 0.0206854 | 0.0137125 | 0.00767208 | low |
 
 ### Window sensitivity
 
 | History window | Rate | Acceleration | Jerk |
 |---|---|---|---|
-| 30 days | 2043-12-25 · 16.98 years | No finite crossing | No finite crossing |
-| 90 days | 2043-12-25 · 16.98 years | No finite crossing | No finite crossing |
-| 180 days | 2043-12-25 · 16.98 years | No finite crossing | No finite crossing |
-| All history | 2043-12-25 · 16.98 years | No finite crossing | No finite crossing |
+| 30 days | 2043-12-24 · 16.98 years | No finite crossing | No finite crossing |
+| 90 days | 2043-12-24 · 16.98 years | No finite crossing | No finite crossing |
+| 180 days | 2043-12-24 · 16.98 years | No finite crossing | No finite crossing |
+| All history | 2043-12-24 · 16.98 years | No finite crossing | No finite crossing |
 
 ### Interpretation limits
 
 - 398 older/incompatible-cohort observations are retained as context, excluded from the fit.
 - Extrapolations of a selected metric and threshold; not probabilities or dates of a Bitcoin break
-- A single as-of plateau boundary represents the published frontier; it is not an independent record
 - **Current rate:** Rolling-origin error exceeds persistence; the scenario has no demonstrated predictive advantage over an unchanged frontier.
 - **Constant acceleration:** Higher-order model did not beat the linear model on the available rolling origins; Rolling-origin error exceeds persistence; the scenario has no demonstrated predictive advantage over an unchanged frontier; Fitted initial pace is negative; the plotted record envelope plateaus until a new maximum.
 - **Constant jerk:** Higher-order model did not beat the linear model on the available rolling origins; Rolling-origin error exceeds persistence; the scenario has no demonstrated predictive advantage over an unchanged frontier; Fitted initial pace is negative; the plotted record envelope plateaus until a new maximum.
